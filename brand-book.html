@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixt — Charte couleurs</title>
+
+<link rel="icon" type="image/x-icon" href="./favicons/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./favicons/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicons/apple-touch-icon.png">
+<link rel="manifest" href="./favicons/site.webmanifest">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --deep: #361822; --rich: #6B3D32; --violet: #5E3A6E; --violet-dark: #462858;
+    --warm: #B07460; --blush: #D4A08A; --cream: #F5E6DA; --base: #FFF8F2;
+    --violet-light: #C0A8CC; --violet-bg: #F0EAF4;
+    --accent: #C85A4A;
+    --text: #1A1210; --text-2: #6B5B52; --text-3: #9A8A80; --border: rgba(0,0,0,0.06); --r: 6px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Geist',-apple-system,sans-serif; background:var(--base); color:var(--text); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+
+  /* Banner + Nav */
+  nav { position:fixed; top:0; left:0; right:0; z-index:100; background:var(--base); border-bottom:1px solid var(--border); height:56px; padding:0 40px; display:flex; align-items:center; justify-content:space-between; overflow:hidden; }
+  .nav-logo { font-family:'Fraunces',serif; font-size:28px; font-weight:500; font-variation-settings:'opsz' 144,'WONK' 0,'SOFT' 0; color:var(--text); text-decoration:none; }
+  .nav-right { display:flex; align-items:center; gap:24px; }
+  .nav-right a { font-size:13px; font-weight:450; color:var(--text-2); text-decoration:none; }
+  .nav-right a:hover { color:var(--text); }
+
+  /* Page content */
+  .page-content { max-width:960px; margin:0 auto; padding:80px 24px 60px; }
+  .page-title { font-family:'Geist',sans-serif; font-size:36px; font-weight:400; line-height:1.15; letter-spacing:-0.03em; margin-bottom:6px; }
+  .page-title em { font-family:'Newsreader',serif; font-style:italic; font-weight:400; font-size:1.05em; }
+  .page-sub { font-size:14px; color:var(--text-2); margin-bottom:48px; }
+
+  /* Sections */
+  .section { margin-bottom:52px; }
+  .section-title { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:var(--text-3); margin-bottom:20px; padding-bottom:8px; border-bottom:1px solid var(--border); }
+  .row { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:16px; }
+  .swatch { border-radius:8px; overflow:hidden; }
+  .swatch-color { height:72px; position:relative; }
+  .swatch-color.light { border:1px solid rgba(0,0,0,0.08); }
+  .swatch-gradient { height:72px; border-radius:8px 8px 0 0; }
+  .swatch-info { padding:12px 14px; background:#fff; border:1px solid var(--border); border-top:none; border-radius:0 0 8px 8px; }
+  .swatch-name { font-size:14px; font-weight:600; margin-bottom:2px; }
+  .swatch-var { font-size:11px; color:var(--text-3); font-family:'Geist Mono',monospace; }
+  .swatch-hex { font-size:11px; color:var(--text-2); font-family:'Geist Mono',monospace; margin-top:2px; }
+  .swatch-rgb { font-size:10px; color:var(--text-3); font-family:'Geist Mono',monospace; }
+  .swatch-usage { font-size:11px; color:var(--text-3); margin-top:6px; line-height:1.4; }
+  .swatch-usage strong { color:var(--text-2); font-weight:600; text-transform:uppercase; font-size:10px; letter-spacing:0.04em; }
+
+  .summary { display:grid; grid-template-columns:repeat(9,1fr); gap:0; border-radius:12px; overflow:hidden; margin-bottom:48px; height:56px; }
+  .summary-swatch { height:100%; }
+
+  .opacity-row { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .opacity-swatch { border-radius:8px; overflow:hidden; }
+  .opacity-color { height:48px; display:flex; align-items:center; justify-content:center; }
+  .opacity-color span { font-size:12px; font-weight:600; }
+
+  /* Footer */
+  .footer-brand { background:var(--deep); padding:80px 40px 40px; position:relative; overflow:hidden; }
+  .footer-brand-logo { font-family:'Fraunces',serif; font-size:22vw; font-weight:500; color:rgba(255,255,255,0.04); position:absolute; bottom:-5vw; left:50%; transform:translateX(-50%); white-space:nowrap; pointer-events:none; font-variation-settings:'opsz' 144; line-height:0.85; }
+  .footer-inner { position:relative; z-index:2; max-width:1100px; margin:0 auto; }
+  .footer-top { display:flex; justify-content:space-between; margin-bottom:48px; }
+  .footer-left .fl-logo { font-family:'Fraunces',serif; font-size:26px; font-weight:500; color:#fff; margin-bottom:6px; font-variation-settings:'opsz' 144; }
+  .footer-left .fl-tagline { font-size:14px; color:rgba(255,255,255,0.4); }
+  .footer-cols { display:flex; gap:56px; }
+  .footer-col h4 { font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:0.12em; color:var(--blush); margin-bottom:14px; }
+  .footer-col a { display:block; font-size:14px; color:rgba(255,255,255,0.55); text-decoration:none; margin-bottom:8px; }
+  .footer-col a:hover { color:#fff; }
+  .footer-bottom { display:flex; justify-content:space-between; padding-top:20px; }
+  .footer-bottom span { font-size:12px; color:rgba(255,255,255,0.3); }
+
+  @media (max-width:768px) {
+    nav { padding:0 16px; }
+    .nav-right a:not(:last-child) { display:none; } .nav-right { gap:0; }
+    .page-content { padding:100px 20px 40px; }
+    .footer-brand { padding:60px 20px 30px; }
+    .footer-top { flex-direction:column; gap:32px; }
+    .footer-cols { flex-direction:column; gap:24px; }
+    .footer-bottom { flex-direction:column; gap:6px; align-items:flex-start; }
+  }
+</style>
+</head>
+<body>
+
+
+<nav>
+  <a href="index.html" class="nav-logo">mixt</a>
+  <div class="nav-right">
+    <a href="ui-kit.html">UI Kit</a>
+    <a href="index.html">Retour au site</a>
+  </div>
+</nav>
+
+<div class="page-content">
+
+<h1 class="page-title">Charte <em>couleurs</em></h1>
+<p class="page-sub">Palette, surfaces et opacités</p>
+
+<!-- ============ BANDE RÉSUMÉ ============ -->
+<div class="summary">
+  <div class="summary-swatch" style="background:#361822;"></div>
+  <div class="summary-swatch" style="background:#6B3D32;"></div>
+  <div class="summary-swatch" style="background:#B07460;"></div>
+  <div class="summary-swatch" style="background:#5E3A6E;"></div>
+  <div class="summary-swatch" style="background:#C85A4A;"></div>
+  <div class="summary-swatch" style="background:#D4A08A;"></div>
+  <div class="summary-swatch" style="background:#F5E6DA;"></div>
+  <div class="summary-swatch" style="background:#F0EAF4; border:1px solid rgba(0,0,0,0.06);"></div>
+  <div class="summary-swatch" style="background:#FFF8F2; border:1px solid rgba(0,0,0,0.06);"></div>
+</div>
+
+<!-- ============ COULEURS PRINCIPALES ============ -->
+<div class="section">
+  <div class="section-title">Couleurs principales</div>
+  <div class="row">
+    <div class="swatch">
+      <div class="swatch-color" style="background:#361822;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Deep (Bordeaux)</div>
+        <div class="swatch-var">--deep</div>
+        <div class="swatch-hex">#361822</div>
+        <div class="swatch-rgb">rgb(54, 24, 34)</div>
+        <div class="swatch-usage"><strong>Problem space</strong> — Hero dark, bandeau stats, CTA primary, nav CTA, tabs actifs, section CTA final, footer bg</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#6B3D32;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Rich</div>
+        <div class="swatch-var">--rich</div>
+        <div class="swatch-hex">#6B3D32</div>
+        <div class="swatch-rgb">rgb(107, 61, 50)</div>
+        <div class="swatch-usage"><strong>Praticiens</strong> — Section praticiens (gradient start)</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#B07460;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Warm</div>
+        <div class="swatch-var">--warm</div>
+        <div class="swatch-hex">#B07460</div>
+        <div class="swatch-rgb">rgb(176, 116, 96)</div>
+        <div class="swatch-usage"><strong>Respiration / statement</strong> — Section citation (aplat), label line pricing/founder/comité</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#5E3A6E;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Violet</div>
+        <div class="swatch-var">--violet</div>
+        <div class="swatch-hex">#5E3A6E</div>
+        <div class="swatch-rgb">rgb(94, 58, 110)</div>
+        <div class="swatch-usage"><strong>Solution / approche</strong> — Section approche (gradient start), parcours (how), labels pathologies, bandeau info (violet-bg)</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#462858;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Violet Dark</div>
+        <div class="swatch-var">--violet-dark</div>
+        <div class="swatch-hex">#462858</div>
+        <div class="swatch-rgb">rgb(70, 40, 88)</div>
+        <div class="swatch-usage">Section approche & parcours (gradient end)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ACCENT ============ -->
+<div class="section">
+  <div class="section-title">Accent (pointes vives)</div>
+  <div class="row">
+    <div class="swatch">
+      <div class="swatch-color" style="background:#C85A4A;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Terracotta</div>
+        <div class="swatch-var">--accent</div>
+        <div class="swatch-hex">#C85A4A</div>
+        <div class="swatch-rgb">rgb(200, 90, 74)</div>
+        <div class="swatch-usage">Labels étapes, barres trust items, icône bouclier, lien données de santé</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FONDS CLAIRS ============ -->
+<div class="section">
+  <div class="section-title">Fonds & neutres clairs</div>
+  <div class="row">
+    <div class="swatch">
+      <div class="swatch-color light" style="background:#FFF8F2;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Base</div>
+        <div class="swatch-var">--base</div>
+        <div class="swatch-hex">#FFF8F2</div>
+        <div class="swatch-rgb">rgb(255, 248, 242)</div>
+        <div class="swatch-usage"><strong>Sections standards</strong> — Nav bg (opaque), conditions, pricing, comité, body bg</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color light" style="background:#F5E6DA;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Cream</div>
+        <div class="swatch-var">--cream</div>
+        <div class="swatch-hex">#F5E6DA</div>
+        <div class="swatch-rgb">rgb(245, 230, 218)</div>
+        <div class="swatch-usage"><strong>Empathie / identification</strong> — Steps, identification, proof, founder, bandeau réassurance, condition tags bg</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color light" style="background:#D4A08A;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Blush</div>
+        <div class="swatch-var">--blush</div>
+        <div class="swatch-hex">#D4A08A</div>
+        <div class="swatch-rgb">rgb(212, 160, 138)</div>
+        <div class="swatch-usage">Labels sur dark (deep + violet), active step border, footer h4, input focus border dark</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color light" style="background:#C0A8CC;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Violet Light</div>
+        <div class="swatch-var">--violet-light</div>
+        <div class="swatch-hex">#C0A8CC</div>
+        <div class="swatch-rgb">rgb(192, 168, 204)</div>
+        <div class="swatch-usage">Séparateur bandeau construction</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color light" style="background:#F0EAF4;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Violet Bg</div>
+        <div class="swatch-var">--violet-bg</div>
+        <div class="swatch-hex">#F0EAF4</div>
+        <div class="swatch-rgb">rgb(240, 234, 244)</div>
+        <div class="swatch-usage"><strong>Alerte / info</strong> — Bandeau construction, alertes système</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TEXTES ============ -->
+<div class="section">
+  <div class="section-title">Textes</div>
+  <div class="row">
+    <div class="swatch">
+      <div class="swatch-color" style="background:#1A1210;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Text Primary</div>
+        <div class="swatch-var">--text</div>
+        <div class="swatch-hex">#1A1210</div>
+        <div class="swatch-rgb">rgb(26, 18, 16)</div>
+        <div class="swatch-usage">Titres, body text, nav links hover</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#6B5B52;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Text Secondary</div>
+        <div class="swatch-var">--text-2</div>
+        <div class="swatch-hex">#6B5B52</div>
+        <div class="swatch-rgb">rgb(107, 91, 82)</div>
+        <div class="swatch-usage">Sous-titres, descriptions, paragraphes, nav links</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#9A8A80;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Text Light</div>
+        <div class="swatch-var">--text-3</div>
+        <div class="swatch-hex">#9A8A80</div>
+        <div class="swatch-rgb">rgb(154, 138, 128)</div>
+        <div class="swatch-usage">Rôles équipe, métadonnées discrètes</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ GRADIENTS ============ -->
+<div class="section">
+  <div class="section-title">Gradients (sections dark)</div>
+  <div class="row">
+    <div class="swatch">
+      <div class="swatch-gradient" style="background:linear-gradient(180deg,#361822,#260E16);"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Hero Dark / Stats</div>
+        <div class="swatch-hex">#361822 → #260E16</div>
+        <div class="swatch-usage">Hero problem space, bandeau stats</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-gradient" style="background:linear-gradient(180deg,#5E3A6E,#462858);"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Approche + Parcours</div>
+        <div class="swatch-hex">#5E3A6E → #462858</div>
+        <div class="swatch-usage">Section approche médicale, parcours (how)</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-gradient" style="background:linear-gradient(180deg,#6B3D32,#522A20);"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Praticiens</div>
+        <div class="swatch-hex">#6B3D32 → #522A20</div>
+        <div class="swatch-usage">Section "Vous êtes médecin ?"</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-gradient" style="background:linear-gradient(180deg,#361822,#1A0B10);"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">CTA Final + Footer</div>
+        <div class="swatch-hex">#361822 → #1A0B10</div>
+        <div class="swatch-usage">Section pré-inscription, footer bg</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-gradient" style="background:#B07460;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Statement</div>
+        <div class="swatch-hex">#B07460 (aplat)</div>
+        <div class="swatch-usage">Section citation "fait pour vous"</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ OPACITÉS SUR DARK ============ -->
+<div class="section">
+  <div class="section-title">Opacités texte sur fond dark</div>
+  <div class="opacity-row">
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:#fff;">100%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 100%</div>
+        <div class="swatch-hex">rgba(255,255,255,1)</div>
+        <div class="swatch-usage">Titres h2, stats chiffres, CTA texte</div>
+      </div>
+    </div>
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:rgba(255,255,255,0.85);">85%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 85%</div>
+        <div class="swatch-hex">rgba(255,255,255,0.85)</div>
+        <div class="swatch-usage">Doctor quote (Newsreader italic)</div>
+      </div>
+    </div>
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:rgba(255,255,255,0.55);">55%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 55%</div>
+        <div class="swatch-hex">rgba(255,255,255,0.55)</div>
+        <div class="swatch-usage">Body text dark (sub, pillar desc, how step desc, footer links, doctor title)</div>
+      </div>
+    </div>
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:rgba(255,255,255,0.5);">50%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 50%</div>
+        <div class="swatch-hex">rgba(255,255,255,0.5)</div>
+        <div class="swatch-usage">Stat descriptions, labels rich surface</div>
+      </div>
+    </div>
+  </div>
+  <div class="opacity-row" style="margin-top:16px;">
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:rgba(255,255,255,0.3);">30%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 30%</div>
+        <div class="swatch-hex">rgba(255,255,255,0.3)</div>
+        <div class="swatch-usage">Footer copyright, label lines rich</div>
+      </div>
+    </div>
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:rgba(255,255,255,0.2);">20%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 20%</div>
+        <div class="swatch-hex">rgba(255,255,255,0.2)</div>
+        <div class="swatch-usage">Footer mention tiny</div>
+      </div>
+    </div>
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.08); padding:1px 4px; border-radius:2px;">8%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 8%</div>
+        <div class="swatch-hex">rgba(255,255,255,0.08)</div>
+        <div class="swatch-usage">Card borders dark</div>
+      </div>
+    </div>
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:rgba(255,255,255,0.06);">6%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 6%</div>
+        <div class="swatch-hex">rgba(255,255,255,0.06)</div>
+        <div class="swatch-usage">Cards/pillars bg, input bg, watermark</div>
+      </div>
+    </div>
+  </div>
+  <div class="opacity-row" style="margin-top:16px;">
+    <div class="opacity-swatch">
+      <div class="opacity-color" style="background:#361822;"><span style="color:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.12); padding:1px 4px; border-radius:2px;">12%</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White 12%</div>
+        <div class="swatch-hex">rgba(255,255,255,0.12)</div>
+        <div class="swatch-usage">Input borders dark</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ UTILITAIRES ============ -->
+<div class="section">
+  <div class="section-title">Utilitaires</div>
+  <div class="row">
+    <div class="swatch">
+      <div class="swatch-color light" style="background:#FFF8F2; border:1px solid rgba(0,0,0,0.06); display:flex; align-items:center; justify-content:center;"><span style="font-size:11px; color:#9A8A80; font-family:monospace;">rgba(0,0,0,0.06)</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Border</div>
+        <div class="swatch-var">--border</div>
+        <div class="swatch-usage">Séparateurs, bordures steps, nav bottom</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#361822; display:flex; align-items:center; justify-content:center;"><span style="font-size:11px; color:rgba(255,255,255,0.06); font-family:monospace; border:1px solid rgba(255,255,255,0.12); padding:2px 6px; border-radius:3px;">0.08 / 0.12</span></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Border (dark)</div>
+        <div class="swatch-usage">Bordures cards dark, input borders, grid overlay</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color light" style="background:#fff;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White</div>
+        <div class="swatch-hex">#FFFFFF</div>
+        <div class="swatch-usage">CTA sur dark, hover btn-white</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HOVER STATES ============ -->
+<div class="section">
+  <div class="section-title">Hover states (dérivés)</div>
+  <div class="row">
+    <div class="swatch">
+      <div class="swatch-color" style="background:#2B1018;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">Deep hover</div>
+        <div class="swatch-hex">#2B1018</div>
+        <div class="swatch-usage">btn-dark:hover</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color light" style="background:#f5f5f5;"></div>
+      <div class="swatch-info">
+        <div class="swatch-name">White hover</div>
+        <div class="swatch-hex">#F5F5F5</div>
+        <div class="swatch-usage">btn-white:hover</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /.page-content -->
+
+<footer class="footer-brand">
+  <div class="footer-brand-logo">mixt</div>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-left"><div class="fl-logo">mixt</div><div class="fl-tagline">Votre peau mérite mieux.</div></div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Produit</h4><a href="index.html#how">Comment ça marche</a><a href="index.html#approach">Notre approche</a><a href="index.html#conditions">Pathologies</a></div>
+        <div class="footer-col"><h4>Entreprise</h4><a href="index.html">Comité scientifique</a><a href="mailto:contact@mixt.care">Contact</a><a href="index.html">Presse</a></div>
+        <div class="footer-col"><h4>Légal</h4><a href="#">Mentions légales</a><a href="politique-de-confidentialite.html">Données personnelles</a><a href="conditions-generales.html">CGU</a></div>
+        <div class="footer-col"><h4>Design</h4><a href="brand-book.html">Charte couleurs</a><a href="ui-kit.html">UI Kit</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2025 Mixt. Tous droits réservés.</span><span>Fait avec soin à Paris.</span></div>
+  </div>
+</footer>
+
+</body>
+</html>

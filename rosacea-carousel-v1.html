@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mixt Social — Rosacea Triggers Carousel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --deep: #361822;
+      --rich: #6B3D32;
+      --warm: #B07460;
+      --violet: #5E3A6E;
+      --violet-dark: #462858;
+      --blush: #D4A08A;
+      --cream: #F5E6DA;
+      --base: #FFF8F2;
+      --accent: #C85A4A;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #f0f0f0;
+      font-family: 'Geist', sans-serif;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .post-label {
+      font-family: 'Geist', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .post-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .post {
+      width: 1080px;
+      height: 1080px;
+      position: relative;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .it { font-family: 'Newsreader', serif; font-style: italic; font-weight: 500; }
+
+    .logo-br {
+      position: absolute;
+      bottom: 52px;
+      right: 72px;
+      font-family: 'Fraunces', serif;
+      font-variation-settings: 'opsz' 144;
+      font-size: 44px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.5);
+    }
+
+    /* ============================================
+       SLIDE 1 — COVER
+       Violet gradient, dark editorial
+       ============================================ */
+    .s1 {
+      background: linear-gradient(160deg, var(--violet), var(--violet-dark));
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 86px;
+    }
+
+    .s1-tag {
+      font-size: 28px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--blush);
+      margin-bottom: 32px;
+    }
+
+    .s1-headline {
+      font-size: 96px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+
+    .s1-headline strong {
+      display: block;
+      font-size: 120px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .s1-subline {
+      font-size: 44px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.7);
+      margin-top: 40px;
+      line-height: 1.3;
+    }
+
+    .s1-bar {
+      width: 200px;
+      height: 6px;
+      background: var(--blush);
+      margin-top: 48px;
+      border-radius: 3px;
+    }
+
+    /* ============================================
+       SLIDE 2 — WHAT IS A TRIGGER
+       Off-white base, light breathable
+       ============================================ */
+    .s2 {
+      background: var(--base);
+      display: flex;
+      flex-direction: column;
+      padding: 80px 80px 64px;
+    }
+
+    .s2-headline {
+      font-size: 72px;
+      font-weight: 700;
+      color: var(--deep);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin-bottom: 56px;
+    }
+
+    .s2-headline .it {
+      font-size: 80px;
+      color: var(--deep);
+      display: block;
+    }
+
+    .s2-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      flex: 1;
+    }
+
+    .s2-row {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .s2-dot {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .s2-dot--rouge { background: var(--accent); }
+    .s2-dot--brulure { background: var(--warm); }
+    .s2-dot--sec { background: var(--blush); }
+    .s2-dot--inflam { background: var(--violet); }
+
+    .s2-row-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .s2-row-title {
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--deep);
+    }
+
+    .s2-row-desc {
+      font-size: 32px;
+      font-weight: 400;
+      color: var(--warm);
+    }
+
+    .s2-footer {
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 38px;
+      color: var(--warm);
+      margin-top: auto;
+      padding-top: 40px;
+    }
+
+    .s2 .logo-br {
+      color: var(--deep);
+      opacity: 0.2;
+    }
+
+    /* ============================================
+       SLIDE 3 — CUMULATIVE
+       Deep bordeaux gradient, dark dramatic
+       ============================================ */
+    .s3 {
+      background: linear-gradient(160deg, #361822, #1A0B10);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 86px;
+    }
+
+    .s3-headline {
+      font-size: 88px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+
+    .s3-headline .it {
+      font-size: 96px;
+      color: #fff;
+      display: block;
+    }
+
+    .s3-equation {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 56px;
+      flex-wrap: wrap;
+    }
+
+    .s3-pill {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 100px;
+      padding: 16px 36px;
+      font-size: 36px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .s3-plus, .s3-equals {
+      font-size: 44px;
+      font-weight: 700;
+      color: var(--blush);
+    }
+
+    .s3-pill--result {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .s3-card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 36px 40px;
+      margin-top: 48px;
+    }
+
+    .s3-card-text {
+      font-size: 36px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.4;
+    }
+
+    .s3-card-text strong {
+      color: var(--blush);
+      font-weight: 700;
+    }
+
+    /* ============================================
+       SLIDE 4 — INDIVIDUAL
+       Cream warm, empathetic
+       ============================================ */
+    .s4 {
+      background: var(--cream);
+      display: flex;
+      flex-direction: column;
+      padding: 80px;
+    }
+
+    .s4-tag {
+      font-size: 28px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--violet);
+      margin-bottom: 28px;
+    }
+
+    .s4-headline {
+      font-size: 84px;
+      font-weight: 700;
+      color: var(--deep);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+
+    .s4-headline .it {
+      font-size: 92px;
+      color: var(--deep);
+      display: block;
+    }
+
+    .s4-card {
+      background: rgba(255,255,255,0.6);
+      border-radius: 20px;
+      padding: 40px 44px;
+      margin-top: 48px;
+    }
+
+    .s4-card-quote {
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 40px;
+      color: var(--deep);
+      line-height: 1.3;
+      margin-bottom: 20px;
+    }
+
+    .s4-card-body {
+      font-size: 32px;
+      font-weight: 400;
+      color: var(--rich);
+      line-height: 1.4;
+    }
+
+    .s4-bottom {
+      margin-top: auto;
+      padding-top: 40px;
+    }
+
+    .s4-statement {
+      font-size: 56px;
+      font-weight: 800;
+      color: var(--violet);
+      letter-spacing: -0.02em;
+    }
+
+    .s4 .logo-br {
+      color: var(--deep);
+      opacity: 0.2;
+    }
+
+    /* ============================================
+       SLIDE 5 — CONTROL = DATA
+       Violet gradient, dark authoritative
+       ============================================ */
+    .s5 {
+      background: linear-gradient(160deg, var(--violet), var(--violet-dark));
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 86px;
+    }
+
+    .s5-headline {
+      font-size: 96px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+
+    .s5-headline .it {
+      font-size: 100px;
+      color: #fff;
+      display: block;
+    }
+
+    .s5-list {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin-top: 56px;
+    }
+
+    .s5-item {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .s5-check {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--blush);
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .s5-check::after {
+      content: '';
+      position: absolute;
+      top: 13px;
+      left: 17px;
+      width: 14px;
+      height: 8px;
+      border-left: 3px solid #fff;
+      border-bottom: 3px solid #fff;
+      transform: rotate(-45deg);
+    }
+
+    .s5-item-text {
+      font-size: 40px;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    /* ============================================
+       SLIDE 6 — THE DIARY / 60 JOURS
+       Off-white base, stat-driven
+       ============================================ */
+    .s6 {
+      background: var(--base);
+      display: flex;
+      flex-direction: column;
+      padding: 72px 80px;
+    }
+
+    .s6-hero {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+    }
+
+    .s6-num {
+      font-size: 280px;
+      font-weight: 800;
+      color: var(--deep);
+      line-height: 0.85;
+      letter-spacing: -0.04em;
+    }
+
+    .s6-unit {
+      font-size: 72px;
+      font-weight: 700;
+      color: var(--warm);
+      letter-spacing: -0.02em;
+    }
+
+    .s6-subtitle {
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 40px;
+      color: var(--warm);
+      margin-top: 16px;
+      line-height: 1.3;
+    }
+
+    .s6-card {
+      background: var(--cream);
+      border-radius: 20px;
+      padding: 36px 0;
+      margin-top: 40px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .s6-item {
+      display: flex;
+      align-items: center;
+      padding: 14px 40px 14px 0;
+      border-left: 5px solid transparent;
+      margin-left: 0;
+      padding-left: 36px;
+    }
+
+    .s6-item:nth-child(1) { border-left-color: var(--accent); }
+    .s6-item:nth-child(2) { border-left-color: var(--warm); }
+    .s6-item:nth-child(3) { border-left-color: var(--blush); }
+    .s6-item:nth-child(4) { border-left-color: var(--violet); }
+    .s6-item:nth-child(5) { border-left-color: var(--rich); }
+    .s6-item:nth-child(6) { border-left-color: var(--deep); }
+    .s6-item:nth-child(7) { border-left-color: var(--violet-dark); }
+
+    .s6-item-text {
+      font-size: 34px;
+      font-weight: 500;
+      color: var(--deep);
+    }
+
+    .s6 .logo-br {
+      color: var(--deep);
+      opacity: 0.2;
+    }
+
+    /* ============================================
+       SLIDE 7 — TOP TRIGGERS
+       Terracotta warm flat, bold
+       ============================================ */
+    .s7 {
+      background: var(--warm);
+      display: flex;
+      flex-direction: column;
+      padding: 80px;
+    }
+
+    .s7-headline {
+      font-size: 72px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+
+    .s7-headline .it {
+      font-size: 80px;
+      color: #fff;
+      display: block;
+    }
+
+    .s7-cards {
+      display: flex;
+      gap: 28px;
+      margin-top: 48px;
+      flex: 1;
+    }
+
+    .s7-card {
+      flex: 1;
+      background: rgba(255,255,255,0.12);
+      border-radius: 20px;
+      padding: 40px 36px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .s7-card-title {
+      font-size: 38px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 28px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .s7-card-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .s7-card-item {
+      font-size: 32px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.9);
+      line-height: 1.35;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .s7-card-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 12px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--blush);
+    }
+
+    .s7-footer {
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 36px;
+      color: rgba(255,255,255,0.85);
+      margin-top: auto;
+      padding-top: 36px;
+    }
+
+    .s7 .logo-br {
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ============================================
+       SLIDE 8 — CTA QUIZ
+       Deep bordeaux gradient, conversion
+       ============================================ */
+    .s8 {
+      background: linear-gradient(160deg, #361822, #1A0B10);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px;
+    }
+
+    .s8-logo-top {
+      font-family: 'Fraunces', serif;
+      font-variation-settings: 'opsz' 144;
+      font-size: 52px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.15);
+      position: absolute;
+      top: 56px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .s8-headline {
+      font-size: 80px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 56px;
+    }
+
+    .s8-headline .it {
+      font-size: 92px;
+      color: #fff;
+    }
+
+    .s8-cta {
+      background: #fff;
+      color: var(--deep);
+      font-size: 44px;
+      font-weight: 800;
+      padding: 32px 72px;
+      border-radius: 100px;
+      display: inline-block;
+    }
+
+    .s8-sub {
+      font-size: 36px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.6);
+      margin-top: 36px;
+      line-height: 1.4;
+    }
+
+    .s8-domain {
+      position: absolute;
+      bottom: 52px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 32px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 0.06em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== SLIDE 1 — COVER ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Slide 1 — Cover (violet gradient)</div>
+    <div class="post s1">
+      <div class="s1-tag">Guide rosacee</div>
+      <div class="s1-headline">
+        Identifiez vos<strong>declencheurs.</strong>
+      </div>
+      <div class="s1-subline">Vos poussees ne sont pas aleatoires.</div>
+      <div class="s1-bar"></div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+  <!-- ===================== SLIDE 2 — WHAT IS A TRIGGER ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Slide 2 — C'est quoi un declencheur ? (off-white)</div>
+    <div class="post s2">
+      <div class="s2-headline">
+        C'est quoi un<span class="it">declencheur ?</span>
+      </div>
+      <div class="s2-rows">
+        <div class="s2-row">
+          <div class="s2-dot s2-dot--rouge"></div>
+          <div class="s2-row-text">
+            <span class="s2-row-title">Rougeurs</span>
+            <span class="s2-row-desc">Vasodilatation cutanee</span>
+          </div>
+        </div>
+        <div class="s2-row">
+          <div class="s2-dot s2-dot--brulure"></div>
+          <div class="s2-row-text">
+            <span class="s2-row-title">Brulures</span>
+            <span class="s2-row-desc">Sensibilite neurovasculaire</span>
+          </div>
+        </div>
+        <div class="s2-row">
+          <div class="s2-dot s2-dot--sec"></div>
+          <div class="s2-row-text">
+            <span class="s2-row-title">Secheresse</span>
+            <span class="s2-row-desc">Barriere cutanee alteree</span>
+          </div>
+        </div>
+        <div class="s2-row">
+          <div class="s2-dot s2-dot--inflam"></div>
+          <div class="s2-row-text">
+            <span class="s2-row-title">Inflammation</span>
+            <span class="s2-row-desc">Cascades inflammatoires</span>
+          </div>
+        </div>
+      </div>
+      <div class="s2-footer">Chaque peau reagit differemment.</div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+  <!-- ===================== SLIDE 3 — CUMULATIVE ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Slide 3 — Les declencheurs s'accumulent (bordeaux)</div>
+    <div class="post s3">
+      <div class="s3-headline">
+        Les declencheurs<span class="it">s'accumulent.</span>
+      </div>
+      <div class="s3-equation">
+        <span class="s3-pill">Soleil</span>
+        <span class="s3-plus">+</span>
+        <span class="s3-pill">Vin</span>
+        <span class="s3-plus">+</span>
+        <span class="s3-pill">Chaleur</span>
+        <span class="s3-equals">=</span>
+        <span class="s3-pill s3-pill--result">Poussee</span>
+      </div>
+      <div class="s3-card">
+        <div class="s3-card-text">
+          Reaction differee : les symptomes s'aggravent souvent <strong>6 a 24h apres l'exposition.</strong>
+        </div>
+      </div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+  <!-- ===================== SLIDE 4 — INDIVIDUAL ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Slide 4 — Vos declencheurs sont uniques (cream)</div>
+    <div class="post s4">
+      <div class="s4-tag">Rosacee</div>
+      <div class="s4-headline">
+        Vos declencheurs<span class="it">sont uniques.</span>
+      </div>
+      <div class="s4-card">
+        <div class="s4-card-quote">Il n'existe aucune liste universelle.</div>
+        <div class="s4-card-body">Soleil, chaleur, alcool, stress sont frequents — mais chaque peau a un seuil vasculaire propre. L'identification individualisee remplace l'evitement aveugle.</div>
+      </div>
+      <div class="s4-bottom">
+        <div class="s4-statement">Precision > restriction.</div>
+      </div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+  <!-- ===================== SLIDE 5 — CONTROL = DATA ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Slide 5 — Controler = comprendre (violet)</div>
+    <div class="post s5">
+      <div class="s5-headline">
+        Controler<span class="it">= comprendre.</span>
+      </div>
+      <div class="s5-list">
+        <div class="s5-item">
+          <div class="s5-check"></div>
+          <span class="s5-item-text">Poussees diminuent</span>
+        </div>
+        <div class="s5-item">
+          <div class="s5-check"></div>
+          <span class="s5-item-text">Traitements plus efficaces</span>
+        </div>
+        <div class="s5-item">
+          <div class="s5-check"></div>
+          <span class="s5-item-text">Moins de rougeurs de fond</span>
+        </div>
+        <div class="s5-item">
+          <div class="s5-check"></div>
+          <span class="s5-item-text">Moins de medicaments d'urgence</span>
+        </div>
+        <div class="s5-item">
+          <div class="s5-check"></div>
+          <span class="s5-item-text">Stabilite long terme</span>
+        </div>
+      </div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+  <!-- ===================== SLIDE 6 — THE DIARY / 60 JOURS ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Slide 6 — 60 jours (off-white, stat-driven)</div>
+    <div class="post s6">
+      <div class="s6-hero">
+        <span class="s6-num">60</span>
+        <span class="s6-unit">jours.</span>
+      </div>
+      <div class="s6-subtitle">Notez tout. Les patterns apparaitront.</div>
+      <div class="s6-card">
+        <div class="s6-item"><span class="s6-item-text">Alimentation & alcool</span></div>
+        <div class="s6-item"><span class="s6-item-text">Soleil & meteo</span></div>
+        <div class="s6-item"><span class="s6-item-text">Exercice</span></div>
+        <div class="s6-item"><span class="s6-item-text">Stress</span></div>
+        <div class="s6-item"><span class="s6-item-text">Skincare</span></div>
+        <div class="s6-item"><span class="s6-item-text">Medicaments</span></div>
+        <div class="s6-item"><span class="s6-item-text">Severite</span></div>
+      </div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+  <!-- ===================== SLIDE 7 — TOP TRIGGERS ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Slide 7 — Les plus frequents (terracotta)</div>
+    <div class="post s7">
+      <div class="s7-headline">
+        Les plus<span class="it">frequents.</span>
+      </div>
+      <div class="s7-cards">
+        <div class="s7-card">
+          <div class="s7-card-title">Environnement</div>
+          <div class="s7-card-list">
+            <div class="s7-card-item">UV</div>
+            <div class="s7-card-item">Chaleur</div>
+            <div class="s7-card-item">Vent froid</div>
+            <div class="s7-card-item">Changements de temperature</div>
+          </div>
+        </div>
+        <div class="s7-card">
+          <div class="s7-card-title">Alimentation</div>
+          <div class="s7-card-list">
+            <div class="s7-card-item">Alcool</div>
+            <div class="s7-card-item">Plats epices</div>
+            <div class="s7-card-item">Boissons chaudes</div>
+            <div class="s7-card-item">Aliments riches en histamine</div>
+          </div>
+        </div>
+      </div>
+      <div class="s7-footer">La protection solaire est non-negociable.</div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+  <!-- ===================== SLIDE 8 — CTA QUIZ ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Slide 8 — CTA Quiz (bordeaux)</div>
+    <div class="post s8">
+      <div class="s8-logo-top">mixt</div>
+      <div class="s8-headline">
+        Votre rosacee<br>merite un vrai<br><span class="it">diagnostic.</span>
+      </div>
+      <div class="s8-cta">Faire le diagnostic →</div>
+      <div class="s8-sub">2 minutes. Gratuit. Confidentiel.</div>
+      <div class="s8-domain">mixt.care</div>
+    </div>
+  </div>
+
+</body>
+</html>

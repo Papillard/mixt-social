@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mixt Social — Challenge Posts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --deep: #361822;
+      --rich: #6B3D32;
+      --warm: #B07460;
+      --violet: #5E3A6E;
+      --violet-dark: #462858;
+      --blush: #D4A08A;
+      --cream: #F5E6DA;
+      --base: #FFF8F2;
+      --accent: #C85A4A;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #f0f0f0;
+      font-family: 'Geist', sans-serif;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .post-label {
+      font-family: 'Geist', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .post-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .post {
+      width: 1080px;
+      height: 1080px;
+      position: relative;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    /* ============================================
+       POST 1 — CTA "Traitez vos taches"
+       Ref: Methodiq yellow CTA
+       ============================================ */
+    .c1 {
+      background: var(--cream);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 0;
+    }
+
+    .c1-text {
+      padding: 86px 0 0 86px;
+      padding-right: 80px;
+    }
+
+    .c1-text h1 {
+      font-family: 'Geist', sans-serif;
+      font-size: 134px;
+      font-weight: 800;
+      line-height: 1.02;
+      color: var(--deep);
+      letter-spacing: -0.03em;
+    }
+
+    .c1-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding: 0 72px 56px 72px;
+    }
+
+    .c1-footer .tagline {
+      font-family: 'Geist', sans-serif;
+      font-size: 36px;
+      font-weight: 400;
+      color: var(--deep);
+      opacity: 0.5;
+      line-height: 1.3;
+    }
+
+    .c1-footer .logo {
+      font-family: 'Fraunces', serif;
+      font-variation-settings: 'opsz' 144;
+      font-size: 64px;
+      font-weight: 400;
+      color: var(--deep);
+    }
+
+    /* ============================================
+       POST 2 — Stat "6 mois"
+       Ref: Skin & Out "48%"
+       ============================================ */
+    .c2 {
+      background: #000;
+    }
+
+    .c2 .bg-photo {
+      position: absolute;
+      inset: 0;
+      background: url('images/hyperpigmentation.jpg') center center / cover no-repeat;
+    }
+
+    .c2 .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.75) 100%);
+    }
+
+    .c2 .content {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 80px;
+      text-align: center;
+    }
+
+    .c2 .stat {
+      font-family: 'Geist', sans-serif;
+      font-size: 220px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1;
+      margin-bottom: 24px;
+    }
+
+    .c2 .subtext {
+      font-family: 'Geist', sans-serif;
+      font-size: 44px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.3;
+      max-width: 780px;
+    }
+
+    .c2 .source {
+      position: absolute;
+      bottom: 56px;
+      left: 72px;
+      font-family: 'Geist', sans-serif;
+      font-size: 28px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.4);
+    }
+
+    .c2 .logo-br {
+      position: absolute;
+      bottom: 52px;
+      right: 72px;
+      font-family: 'Fraunces', serif;
+      font-variation-settings: 'opsz' 144;
+      font-size: 44px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.5);
+    }
+
+    /* ============================================
+       POST 3 — Éducatif "Les actifs clés"
+       Ref: Rosacea Clinic pipette
+       ============================================ */
+    .c3 {
+      background: var(--base);
+      display: flex;
+      flex-direction: row;
+    }
+
+    .c3 .logo-tr {
+      position: absolute;
+      top: 56px;
+      right: 64px;
+      font-family: 'Fraunces', serif;
+      font-variation-settings: 'opsz' 144;
+      font-size: 44px;
+      font-weight: 400;
+      color: var(--deep);
+      opacity: 0.3;
+    }
+
+    .c3 .left {
+      width: 44%;
+      padding: 160px 0 80px 72px;
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .c3 .left h2 {
+      font-family: 'Geist', sans-serif;
+      font-size: 64px;
+      font-weight: 700;
+      color: var(--deep);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .c3 .left h2 em {
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 64px;
+    }
+
+    .c3 .right {
+      width: 56%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 120px 72px 80px 40px;
+      gap: 36px;
+    }
+
+    .c3 .ingredient {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .c3 .ingredient .dot {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .c3 .ingredient .name {
+      font-family: 'Geist', sans-serif;
+      font-size: 40px;
+      font-weight: 500;
+      color: var(--deep);
+    }
+
+    /* Gradient dots from blush to deep */
+    .c3 .dot-1 { background: var(--blush); }
+    .c3 .dot-2 { background: #C49480; }
+    .c3 .dot-3 { background: var(--warm); }
+    .c3 .dot-4 { background: var(--accent); }
+    .c3 .dot-5 { background: var(--rich); }
+    .c3 .dot-6 { background: var(--deep); }
+
+    /* Connecting line between dots */
+    .c3 .right {
+      position: relative;
+    }
+
+    .c3 .right::before {
+      content: '';
+      position: absolute;
+      left: 57px;
+      top: 156px;
+      bottom: 116px;
+      width: 3px;
+      background: linear-gradient(180deg, var(--blush), var(--deep));
+      opacity: 0.2;
+    }
+
+    /* ============================================
+       POST 4 — Carousel cover "Au-delà des taches"
+       Ref: "Beyond dark spots" face grid
+       ============================================ */
+    .c4 {
+      background: #000;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+    }
+
+    .c4 .grid-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .c4 .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+    }
+
+    .c4 .content {
+      position: absolute;
+      inset: 0;
+      padding: 48px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .c4 .tag {
+      font-family: 'Geist', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+    }
+
+    .c4 .headline {
+      font-family: 'Geist', sans-serif;
+      font-size: 76px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      max-width: 820px;
+    }
+
+    .c4 .headline em {
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 76px;
+    }
+
+    .c4 .logo-br {
+      position: absolute;
+      bottom: 48px;
+      right: 64px;
+      font-family: 'Fraunces', serif;
+      font-variation-settings: 'opsz' 144;
+      font-size: 44px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.5);
+    }
+
+    /* ============================================
+       POST 5 — Stat "1 sur 4"
+       Ref: "8.5%" The Landscape
+       ============================================ */
+    .c5 {
+      background: var(--base);
+      display: flex;
+      flex-direction: column;
+      padding: 72px 80px;
+    }
+
+    .c5 .top-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .c5 .top-label span {
+      font-family: 'Geist', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--warm);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .c5 .top-label .arrow {
+      font-size: 28px;
+      color: var(--warm);
+    }
+
+    .c5 .description {
+      font-family: 'Geist', sans-serif;
+      font-size: 44px;
+      font-weight: 500;
+      color: var(--deep);
+      line-height: 1.3;
+      max-width: 800px;
+      margin-bottom: auto;
+    }
+
+    .c5 .big-stat-area {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .c5 .halo {
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--blush) 0%, transparent 70%);
+      opacity: 0.3;
+    }
+
+    .c5 .big-number {
+      font-family: 'Geist', sans-serif;
+      font-size: 240px;
+      font-weight: 800;
+      color: var(--deep);
+      line-height: 1;
+      position: relative;
+      z-index: 1;
+    }
+
+    .c5 .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .c5 .source {
+      font-family: 'Geist', sans-serif;
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--warm);
+    }
+
+    .c5 .logo-br {
+      font-family: 'Fraunces', serif;
+      font-variation-settings: 'opsz' 144;
+      font-size: 44px;
+      font-weight: 400;
+      color: var(--deep);
+      opacity: 0.3;
+    }
+
+    /* ============================================
+       POST 6 — Comparaison Mélasma vs PIH
+       Ref: "Melasma vs Post-inflammatory"
+       ============================================ */
+    .c6 {
+      background: var(--base);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .c6 .header {
+      text-align: center;
+      padding: 56px 64px 0;
+    }
+
+    .c6 .header h3 {
+      font-family: 'Geist', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--deep);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .c6 .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      margin-top: 32px;
+      padding: 0 64px;
+    }
+
+    .c6 .tab {
+      font-family: 'Geist', sans-serif;
+      font-size: 36px;
+      font-weight: 600;
+      padding: 16px 48px;
+      border: 2px solid var(--cream);
+      color: var(--deep);
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .c6 .tab:first-child {
+      border-radius: 60px 0 0 60px;
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .c6 .tab:last-child {
+      border-radius: 0 60px 60px 0;
+    }
+
+    .c6 .images {
+      flex: 1;
+      display: flex;
+      gap: 0;
+      padding: 40px 64px 0;
+      position: relative;
+      min-height: 0;
+    }
+
+    .c6 .img-half {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+    }
+
+    .c6 .img-half:first-child {
+      margin-right: 8px;
+    }
+
+    .c6 .img-half:last-child {
+      margin-left: 8px;
+    }
+
+    .c6 .img-half img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .c6 .img-half .img-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.4) 100%);
+    }
+
+    .c6 .img-half .img-label {
+      position: absolute;
+      bottom: 20px;
+      left: 24px;
+      font-family: 'Geist', sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .c6 .compare-text {
+      display: flex;
+      gap: 32px;
+      padding: 36px 64px 56px;
+    }
+
+    .c6 .compare-col {
+      flex: 1;
+    }
+
+    .c6 .compare-col p {
+      font-family: 'Geist', sans-serif;
+      font-size: 36px;
+      font-weight: 400;
+      color: var(--deep);
+      line-height: 1.35;
+    }
+
+    /* ============================================
+       POST 7 — Témoignage citation
+       Ref: Vintage phone quote
+       ============================================ */
+    .c7 {
+      background: #000;
+    }
+
+    .c7 .bg-photo {
+      position: absolute;
+      inset: 0;
+      background: url('images/derm-teleconsult.jpg') center center / cover no-repeat;
+    }
+
+    .c7 .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(176, 116, 96, 0.15);
+    }
+
+    .c7 .content {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 80px;
+    }
+
+    .c7 .quote-card {
+      background: rgba(255,255,255,0.92);
+      border-radius: 16px;
+      padding: 48px 56px;
+      text-align: center;
+      max-width: 860px;
+      position: relative;
+    }
+
+    .c7 .quote-mark {
+      font-family: 'Fraunces', serif;
+      font-size: 120px;
+      font-weight: 300;
+      color: var(--blush);
+      line-height: 0.5;
+      position: absolute;
+      top: 32px;
+      left: 40px;
+      opacity: 0.5;
+    }
+
+    .c7 .quote-text {
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 52px;
+      color: var(--deep);
+      line-height: 1.25;
+      position: relative;
+      z-index: 1;
+    }
+
+    .c7 .logo-br {
+      position: absolute;
+      bottom: 52px;
+      right: 72px;
+      font-family: 'Fraunces', serif;
+      font-variation-settings: 'opsz' 144;
+      font-size: 44px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.6);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== POST 1 — CTA ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Post 1 — CTA (réf. Methodiq)</div>
+    <div class="post c1">
+      <div class="c1-text">
+        <h1>Traitez vos taches.<br>Faites le diagnostic.</h1>
+      </div>
+      <div class="c1-footer">
+        <span class="tagline">Votre peau mérite un vrai traitement · mixt.care</span>
+        <span class="logo">mixt</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== POST 2 — Stat photo ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Post 2 — Stat photo (réf. Skin & Out)</div>
+    <div class="post c2">
+      <div class="bg-photo"></div>
+      <div class="overlay"></div>
+      <div class="content">
+        <div class="stat">6 mois</div>
+        <div class="subtext">C'est le délai moyen pour voir un dermatologue en France.</div>
+      </div>
+      <div class="source">Source : DREES 2023</div>
+      <div class="logo-br">mixt</div>
+    </div>
+  </div>
+
+  <!-- ===================== POST 3 — Éducatif ingrédients ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Post 3 — Éducatif (réf. Rosacea Clinic)</div>
+    <div class="post c3">
+      <span class="logo-tr">mixt</span>
+      <div class="left">
+        <h2>Les actifs clés contre la <em>rosacée</em></h2>
+      </div>
+      <div class="right">
+        <div class="ingredient">
+          <div class="dot dot-1"></div>
+          <span class="name">Acide azélaïque</span>
+        </div>
+        <div class="ingredient">
+          <div class="dot dot-2"></div>
+          <span class="name">Niacinamide</span>
+        </div>
+        <div class="ingredient">
+          <div class="dot dot-3"></div>
+          <span class="name">Métronidazole</span>
+        </div>
+        <div class="ingredient">
+          <div class="dot dot-4"></div>
+          <span class="name">Ivermectine</span>
+        </div>
+        <div class="ingredient">
+          <div class="dot dot-5"></div>
+          <span class="name">Céramides</span>
+        </div>
+        <div class="ingredient">
+          <div class="dot dot-6"></div>
+          <span class="name">Acide hyaluronique</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== POST 4 — Carousel cover grille ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Post 4 — Carousel cover (réf. Beyond dark spots)</div>
+    <div class="post c4">
+      <img class="grid-img" src="images/laetitia-before.png" alt="">
+      <img class="grid-img" src="images/laetitia-after.png" alt="">
+      <img class="grid-img" src="images/hyperpigmentation.jpg" alt="">
+      <img class="grid-img" src="images/melanie-before.png" alt="">
+      <img class="grid-img" src="images/melanie-after.png" alt="">
+      <img class="grid-img" src="images/rosacea.jpg" alt="">
+      <div class="overlay"></div>
+      <div class="content">
+        <div class="tag">Éducation</div>
+        <div class="headline">Au-delà des taches : <em>comprendre</em> l'hyper&shy;pigmentation</div>
+      </div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+  <!-- ===================== POST 5 — Stat "1 sur 4" ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Post 5 — Stat (réf. The Landscape)</div>
+    <div class="post c5">
+      <div class="top-label">
+        <span>Le saviez-vous</span>
+        <span class="arrow">→</span>
+      </div>
+      <div class="description">L'hyperpigmentation touche 1 femme sur 4 après 25 ans.</div>
+      <div class="big-stat-area">
+        <div class="halo"></div>
+        <div class="big-number">1 sur 4</div>
+      </div>
+      <div class="bottom">
+        <span class="source">Source : SFD</span>
+        <span class="logo-br">mixt</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== POST 6 — Comparaison ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Post 6 — Comparaison (réf. Melasma vs PIH)</div>
+    <div class="post c6">
+      <div class="header">
+        <h3>Mélasma vs. taches post-inflammatoires</h3>
+      </div>
+      <div class="tabs">
+        <div class="tab">Mélasma</div>
+        <div class="tab">Taches PIH</div>
+      </div>
+      <div class="images">
+        <div class="img-half">
+          <img src="images/hyperpigmentation.jpg" alt="">
+          <div class="img-overlay"></div>
+          <span class="img-label">Mélasma</span>
+        </div>
+        <div class="img-half">
+          <img src="images/rosacea.jpg" alt="">
+          <div class="img-overlay"></div>
+          <span class="img-label">PIH</span>
+        </div>
+      </div>
+      <div class="compare-text">
+        <div class="compare-col">
+          <p>Taches irrégulières sur le visage, causées par le soleil et les variations hormonales.</p>
+        </div>
+        <div class="compare-col">
+          <p>Décoloration liée à l'acné ou une blessure, qui peut foncer après cicatrisation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== POST 7 — Témoignage ===================== -->
+  <div class="post-wrapper">
+    <div class="post-label">Post 7 — Témoignage (réf. Phone quote)</div>
+    <div class="post c7">
+      <div class="bg-photo"></div>
+      <div class="overlay"></div>
+      <div class="content">
+        <div class="quote-card">
+          <span class="quote-mark">"</span>
+          <p class="quote-text">Comme avoir un dermatologue qui connaît vraiment ma peau</p>
+        </div>
+      </div>
+      <span class="logo-br">mixt</span>
+    </div>
+  </div>
+
+</body>
+</html>

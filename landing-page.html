@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixt — Votre peau mérite un vrai traitement | Rosacée, Hyperpigmentation, Acné, Eczéma</title>
+
+<!-- Meta -->
+<meta name="description" content="Rosacée, hyperpigmentation, acné, eczéma : un médecin analyse votre peau en téléconsultation et prescrit une formulation magistrale personnalisée, préparée en pharmacie. Suivi dermatologique continu et ajustement mensuel du traitement.">
+<meta name="keywords" content="dermatologue en ligne, téléconsultation dermatologie, rosacée traitement, hyperpigmentation traitement, acné adulte, eczéma traitement, formulation magistrale, préparation en pharmacie, suivi dermatologique, soin peau personnalisé, crème sur-mesure, dermatologie personnalisée">
+<meta name="theme-color" content="#361822">
+<meta name="author" content="Mixt">
+<link rel="canonical" href="https://mixt.care">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mixt.care">
+<meta property="og:title" content="Mixt — Votre peau mérite un vrai traitement">
+<meta property="og:description" content="Rosacée, hyperpigmentation, acné, eczéma. Un médecin prescrit votre formulation magistrale en pharmacie. Suivi continu, ajustement mensuel.">
+<meta property="og:image" content="https://mixt.care/images/og-image.png">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Mixt">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mixt — Votre peau mérite un vrai traitement">
+<meta name="twitter:description" content="Rosacée, hyperpigmentation, acné, eczéma. Un médecin prescrit votre formulation magistrale en pharmacie. Suivi continu.">
+<meta name="twitter:image" content="https://mixt.care/images/og-image.png">
+
+<link rel="icon" type="image/x-icon" href="./favicons/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./favicons/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicons/apple-touch-icon.png">
+<link rel="manifest" href="./favicons/site.webmanifest">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --deep: #361822; --rich: #6B3D32; --violet: #5E3A6E; --violet-dark: #462858;
+    --warm: #B07460; --blush: #D4A08A; --cream: #F5E6DA; --base: #FFF8F2;
+    --violet-light: #C0A8CC; --violet-bg: #F0EAF4;
+    --accent: #C85A4A;
+    --text: #1A1210; --text-2: #6B5B52; --text-3: #9A8A80; --border: rgba(0,0,0,0.06); --r: 6px;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { font-family:'Geist',-apple-system,sans-serif; background:var(--base); color:var(--text); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+
+  nav { position:fixed; top:0; left:0; right:0; z-index:100; background:var(--base); border-bottom:1px solid var(--border); height:56px; padding:0 40px; display:flex; align-items:center; justify-content:space-between; overflow:hidden; }
+  .nav-logo { font-family:'Fraunces',serif; font-size:28px; font-weight:500; font-variation-settings:'opsz' 144,'WONK' 0,'SOFT' 0; }
+  .nav-right { display:flex; align-items:center; gap:24px; }
+  .nav-right a { font-size:14px; font-weight:450; color:var(--text-2); text-decoration:none; transition:color 0.2s; }
+  .nav-right a:hover { color:#000; }
+
+  .btn { display:inline-flex; align-items:center; font-family:inherit; font-weight:600; text-decoration:none; cursor:pointer; border:none; border-radius:var(--r); transition:all 0.2s; }
+  .btn-sm { padding:8px 16px; font-size:12px; }
+  .btn-lg { padding:14px 30px; font-size:15px; }
+  .btn-dark { background:var(--deep); color:#fff !important; }
+  .btn-dark:hover { background:#2B1018; }
+  .btn-white { background:#fff; color:var(--text) !important; }
+  .btn-white:hover { background:#f5f5f5; }
+  .btn-ghost { background:transparent; color:var(--text) !important; border:1px solid rgba(0,0,0,0.12); }
+  .btn-ghost:hover { border-color:var(--warm); }
+  .btn-ghost-light { background:transparent; color:#fff !important; border:1px solid rgba(255,255,255,0.2); }
+  .btn-ghost-light:hover { border-color:rgba(255,255,255,0.5); }
+  .inner { max-width:1100px; margin:0 auto; }
+
+  /* HERO */
+  .hero-scroll { position:relative; padding:calc(56px + 82px) 40px 100px; }
+  .hero-scroll-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:70px; }
+  .hero-left { padding:0; }
+  .hero-text { padding-bottom:40px; }
+  .hero-text h1 { font-size:48px; font-weight:400; line-height:1.2; letter-spacing:-0.035em; margin-bottom:20px; }
+  .hero-text h1 em { font-family:'Newsreader',serif; font-style:italic; font-weight:400; font-size:1.05em; }
+  .hero-sub { font-size:18px; line-height:1.6; color:var(--text-2); max-width:420px; margin-bottom:28px; }
+  .hero-ctas { display:flex; gap:10px; }
+  .trust-block { padding:24px 0; margin-bottom:60px; }
+  .trust-items { display:flex; flex-direction:column; gap:14px; }
+  .trust-item { padding:0 0 0 14px; border-left:2px solid var(--accent); font-size:15px; font-weight:500; line-height:1.4; }
+
+  .problem-block { padding:100px 0 80px; color:#fff; }
+  .problem-block h2 { margin-bottom:14px; color:#fff; }
+  .problem-block .sub { font-size:18px; line-height:1.6; color:rgba(255,255,255,0.55); margin-bottom:40px; }
+  .problem-stats { display:flex; flex-direction:column; gap:28px; }
+  .problem-stat .num { font-size:48px; font-weight:500; letter-spacing:-0.04em; line-height:1; margin-bottom:4px; color:#fff; }
+  .problem-stat .desc { font-size:15px; color:rgba(255,255,255,0.5); }
+
+  .hero-dark-bg { position:absolute; left:0; right:0; background:linear-gradient(180deg,var(--deep) 0%,#260E16 100%); z-index:-2; }
+  .hero-dark-bg::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px); background-size:120px 120px; mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,0.5) 15%,rgba(0,0,0,0.5) 85%,transparent 100%); pointer-events:none; }
+  .hero-right { padding:0; position:relative; }
+  .hero-visual-wrap { position:sticky; top:130px; }
+  .hero-visual { width:92%; margin:0 auto; aspect-ratio:3/4; max-height:90vh; border-radius:10px; overflow:hidden; position:relative; background:linear-gradient(160deg,var(--cream),var(--blush)); background-size:cover; background-position:center top; display:flex; align-items:center; justify-content:center; font-size:13px; color:var(--text-3); }
+  .hero-visual .layer-after { position:absolute; inset:0; background-size:cover; background-position:center top; clip-path:inset(0 calc(100% - var(--reveal,0%)) 0 0); }
+  .hero-visual .slider-line { position:absolute; top:0; bottom:0; left:var(--reveal,0%); width:2px; background:#fff; z-index:5; }
+
+  .label { font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:18px; display:flex; align-items:center; gap:10px; }
+  .label::before { content:''; width:24px; height:1px; }
+  h2 { font-size:44px; font-weight:400; line-height:1.15; letter-spacing:-0.03em; max-width:620px; }
+  h2 em { font-family:'Newsreader',serif; font-style:italic; font-weight:400; font-size:1.1em; }
+
+  /* STEPS (cream) */
+  .s-cream { background:var(--cream); padding:100px 40px; }
+  .s-cream h2 { margin-bottom:56px; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--border); }
+  .step { padding:36px 28px; border-right:1px solid var(--border); opacity:0; transform:translateY(20px); transition:opacity 0.6s,transform 0.6s; }
+  .step.visible { opacity:1; transform:translateY(0); }
+  .step:nth-child(2) { transition-delay:0.12s; }
+  .step:nth-child(3) { transition-delay:0.24s; }
+  .step:last-child { border-right:none; }
+  .step-num { font-size:12px; font-weight:700; color:var(--accent); margin-bottom:12px; letter-spacing:0.04em; text-transform:uppercase; }
+  .step h3 { font-size:19px; font-weight:600; margin-bottom:8px; }
+  .step p { font-size:15px; line-height:1.6; color:var(--text-2); }
+
+  /* STATEMENT (warm) */
+  .s-warm { padding:80px 40px; text-align:center; background:var(--warm); color:#fff; position:relative; overflow:hidden; }
+  .s-warm::before { content:'mixt'; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-family:'Fraunces',serif; font-size:22vw; font-weight:500; color:rgba(255,255,255,0.06); pointer-events:none; white-space:nowrap; font-variation-settings:'opsz' 144; }
+  .s-warm h2 { max-width:750px; margin:0 auto; text-align:center; color:#fff; position:relative; z-index:2; }
+
+  /* APPROACH (violet) */
+  .s-violet { padding:100px 40px; color:#fff; background:linear-gradient(180deg,var(--violet) 0%,var(--violet-dark) 100%); position:relative; overflow:hidden; }
+  .s-violet::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px); background-size:120px 120px; mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,0.5) 20%,rgba(0,0,0,0.5) 80%,transparent 100%); pointer-events:none; }
+  .s-violet .inner { position:relative; z-index:2; }
+  .s-violet h2 { margin-bottom:56px; }
+  .pillars { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .pillar { padding:32px 24px; border-radius:var(--r); background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.08); transition:all 0.25s; }
+  .pillar:hover { background:rgba(255,255,255,0.1); transform:translateY(-2px); }
+  .pillar h3 { font-size:18px; font-weight:600; margin-bottom:8px; color:#fff; }
+  .pillar p { font-size:15px; line-height:1.6; color:rgba(255,255,255,0.55); }
+
+  /* CONDITIONS (base) */
+  .s-conditions { padding:100px 40px; background:var(--base); }
+  .s-conditions h2 { margin-bottom:40px; }
+  .condition-tabs { display:flex; gap:8px; margin-bottom:28px; }
+  .condition-tab { font-family:inherit; font-size:14px; font-weight:500; color:var(--text-2); background:none; border:1px solid var(--border); padding:9px 22px; border-radius:100px; cursor:pointer; transition:all 0.2s; }
+  .condition-tab:hover { border-color:var(--deep); color:var(--text); }
+  .condition-tab.active { color:#fff; background:var(--deep); border-color:var(--deep); font-weight:600; }
+
+  .condition-content { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+  .condition-text h3 { font-size:24px; font-weight:400; letter-spacing:-0.02em; margin-bottom:14px; line-height:1.3; }
+  .condition-text h3 em { font-family:'Newsreader',serif; font-style:italic; font-size:1.1em; }
+  .condition-text p { font-size:15px; line-height:1.7; color:var(--text-2); margin-bottom:18px; }
+  .condition-tags { display:flex; gap:6px; flex-wrap:wrap; }
+  .condition-tag { font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.06em; padding:5px 12px; background:var(--cream); color:var(--deep); border-radius:3px; }
+  .condition-visual { aspect-ratio:4/3; border-radius:var(--r); background:linear-gradient(160deg,var(--cream),var(--blush)); }
+  .condition-panel { display:none; }
+  .condition-panel.active { display:grid; }
+
+  /* FIX 3: Séparateur données de santé — bandeau de réassurance centré */
+  .s-protection { padding:28px 40px; background:var(--base); }
+  .s-protection .inner { display:flex; align-items:center; justify-content:center; gap:12px; padding:18px 24px; background:var(--cream); border-radius:var(--r); }
+  .prot-icon { width:20px; height:20px; color:var(--accent); flex-shrink:0; }
+  .prot-icon svg { width:100%; height:100%; stroke:currentColor; fill:none; stroke-width:1.5; stroke-linecap:round; }
+  .prot-text { font-size:14px; font-weight:500; color:var(--text-2); }
+  .prot-sep { width:1px; height:16px; background:rgba(0,0,0,0.1); margin:0 8px; }
+  .prot-link { font-size:14px; font-weight:600; color:var(--accent); text-decoration:none; }
+  .prot-link:hover { text-decoration:underline; }
+
+  /* COMITE (cream) */
+  .s-comite { padding:100px 40px; background:var(--base); }
+  .s-comite h2 { margin-bottom:14px; }
+  .comite-sub { font-size:16px; line-height:1.6; color:var(--text-2); max-width:500px; margin-bottom:56px; }
+  .comite-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .comite-photo { width:100%; aspect-ratio:1; border-radius:var(--r); overflow:hidden; margin-bottom:16px; background:linear-gradient(135deg,var(--blush),var(--warm)); }
+  .comite-name { font-size:17px; font-weight:600; margin-bottom:2px; }
+  .comite-role { font-size:14px; color:var(--text-2); line-height:1.4; }
+
+  /* TEAM */
+  .s-team { padding:0 40px 60px; background:var(--base); }
+  .s-team .inner { display:flex; align-items:center; gap:48px; padding:36px; background:var(--cream); border-radius:var(--r); }
+  .team-intro { flex:1; }
+  .team-intro h3 { font-size:20px; font-weight:500; margin-bottom:4px; letter-spacing:-0.02em; }
+  .team-intro h3 em { font-family:'Newsreader',serif; font-style:italic; font-size:1.1em; }
+  .team-intro p { font-size:14px; color:var(--text-2); line-height:1.5; }
+  .team-members { display:flex; gap:24px; }
+  .team-member { text-align:center; }
+  .team-avatar { width:68px; height:68px; border-radius:50%; overflow:hidden; margin:0 auto 6px; background:linear-gradient(135deg,var(--blush),var(--warm)); }
+  .team-avatar img { width:100%; height:100%; object-fit:cover; }
+  .team-name { font-size:14px; font-weight:600; }
+  .team-role2 { font-size:12px; color:var(--text-3); }
+
+  /* DOCTOR (rich) */
+  .s-rich { padding:100px 40px; color:#fff; background:linear-gradient(180deg,var(--rich),#522A20); position:relative; overflow:hidden; }
+  .s-rich::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px); background-size:120px 120px; mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,0.5) 20%,rgba(0,0,0,0.5) 80%,transparent 100%); pointer-events:none; }
+  .s-rich .inner { position:relative; z-index:2; }
+  .s-rich h2 { margin-bottom:14px; }
+  .s-rich .sub { font-size:17px; line-height:1.6; color:rgba(255,255,255,0.55); margin-bottom:28px; }
+
+  /* CTA FINAL (deep) */
+  .s-cta { padding:120px 40px; text-align:center; color:#fff; background:linear-gradient(180deg,var(--deep),#1A0B10); position:relative; overflow:hidden; }
+  .s-cta::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px); background-size:120px 120px; mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,0.5) 20%,rgba(0,0,0,0.5) 80%,transparent 100%); pointer-events:none; }
+  .s-cta .inner { position:relative; z-index:2; }
+  .s-cta h2 { max-width:550px; margin:0 auto 14px; }
+  .s-cta .sub { font-size:17px; color:rgba(255,255,255,0.55); max-width:420px; margin:0 auto 32px; text-align:center; }
+  .email-form { display:flex; gap:8px; max-width:420px; margin:0 auto; }
+  .email-form input { flex:1; padding:14px 18px; font-size:15px; font-family:inherit; border:1px solid rgba(255,255,255,0.12); border-radius:var(--r); background:rgba(255,255,255,0.06); color:#fff; outline:none; }
+  .email-form input::placeholder { color:rgba(255,255,255,0.3); }
+  .email-form input:focus { border-color:var(--blush); }
+
+  /* FIX 2: FOOTER — border-top supprimé de footer-bottom pour ne pas couper le watermark */
+  .footer-brand { background:var(--deep); padding:80px 40px 40px; position:relative; overflow:hidden; }
+  .footer-brand-logo { font-family:'Fraunces',serif; font-size:22vw; font-weight:500; color:rgba(255,255,255,0.04); position:absolute; bottom:-5vw; left:50%; transform:translateX(-50%); white-space:nowrap; pointer-events:none; font-variation-settings:'opsz' 144; line-height:0.85; }
+  .footer-inner { position:relative; z-index:2; max-width:1100px; margin:0 auto; }
+  .footer-top { display:flex; justify-content:space-between; margin-bottom:48px; }
+  .footer-left .fl-logo { font-family:'Fraunces',serif; font-size:26px; font-weight:500; color:#fff; margin-bottom:6px; font-variation-settings:'opsz' 144; }
+  .footer-left .fl-tagline { font-size:14px; color:rgba(255,255,255,0.4); }
+  .footer-cols { display:flex; gap:56px; }
+  .footer-col h4 { font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:0.12em; color:var(--blush); margin-bottom:14px; }
+  .footer-col a { display:block; font-size:14px; color:rgba(255,255,255,0.55); text-decoration:none; margin-bottom:8px; }
+  .footer-col a:hover { color:#fff; }
+  .footer-bottom { display:flex; justify-content:space-between; padding-top:20px; }
+  .footer-bottom span { font-size:12px; color:rgba(255,255,255,0.3); }
+
+  /* IDENTIFICATION (cream, 3 images sticky scroll) */
+  .s-identify { padding:100px 40px; background:var(--cream); }
+  .identify-top { margin-bottom:48px; }
+  .identify-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .identify-card img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); margin-bottom:16px; }
+  .identify-card h3 { font-size:18px; font-weight:600; margin-bottom:8px; letter-spacing:-0.02em; line-height:1.3; }
+  .identify-card p { font-size:15px; line-height:1.6; color:var(--text-2); }
+
+  /* PROMISE (base/cream) */
+  .s-promise { padding:100px 40px; background:var(--base); }
+  .s-promise h2 { margin-bottom:48px; }
+  .promise-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .promise-card { padding:36px 28px; background:var(--cream); border:1px solid var(--border); border-radius:var(--r); transition:all 0.25s; }
+  .promise-card:hover { background:var(--cream); transform:translateY(-2px); }
+  .promise-card h3 { font-size:19px; font-weight:600; margin-bottom:8px; }
+  .promise-card p { font-size:15px; line-height:1.6; color:var(--text-2); }
+
+  /* HOW (violet section) */
+  .s-how-violet { padding:100px 40px; color:#fff; background:linear-gradient(180deg,var(--violet),var(--violet-dark)); position:relative; }
+  .s-how-violet::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px); background-size:120px 120px; mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,0.5) 20%,rgba(0,0,0,0.5) 80%,transparent 100%); pointer-events:none; overflow:hidden; }
+  .s-how-violet .inner { position:relative; z-index:2; }
+  .s-how-violet h2 { margin-bottom:56px; }
+  .how-layout-dark { display:grid; grid-template-columns:1fr 1fr; gap:64px; margin-top:32px; }
+  .how-steps-dark { display:flex; flex-direction:column; }
+  .how-step-dark { padding:200px 0; border-bottom:1px solid rgba(255,255,255,0.08); transition:opacity 0.4s ease; }
+  .how-step-dark.dimmed { opacity:0.3; }
+  .how-step-dark:first-child { padding-top:80px; }
+  .how-step-dark:last-child { border-bottom:none; }
+  .how-step-dark-content { padding-left:20px; border-left:2px solid transparent; transition:border-color 0.5s ease; }
+  .how-step-dark.active .how-step-dark-content { border-left-color:var(--blush); }
+  .how-step-num-dark { font-size:16px; font-weight:700; color:var(--blush); letter-spacing:0.04em; text-transform:uppercase; margin-bottom:12px; display:flex; align-items:center; gap:10px; }
+  .how-step-dark h3 { font-size:28px; font-weight:600; margin-bottom:14px; letter-spacing:-0.02em; color:#fff; }
+  .how-step-dark p { font-size:18px; line-height:1.7; color:rgba(255,255,255,0.55); }
+  .how-sticky-dark { position:sticky; top:10vh; align-self:start; }
+  .how-visual-dark { width:100%; position:relative; }
+  .how-visual-dark .how-slide { position:absolute; inset:0; padding:0 10%; opacity:0; transition:opacity 0.3s ease; display:flex; align-items:start; }
+  .how-visual-dark .how-slide:first-child { position:relative; }
+  .how-visual-dark .how-slide.active { opacity:1; }
+  .how-visual-dark .how-slide .phone { aspect-ratio:9/17; max-height:75vh; width:auto; }
+
+  /* PHONE MOCKUP */
+  .phone { width:100%; aspect-ratio:9/19; max-height:80vh; background:#fff; border-radius:32px; box-shadow:0 12px 48px rgba(0,0,0,0.18); padding:28px; font-family:inherit; color:var(--text); display:flex; flex-direction:column; overflow:hidden; }
+  .phone-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; padding-bottom:10px; border-bottom:1px solid rgba(0,0,0,0.06); }
+  .phone-brand { font-family:'Fraunces',serif; font-size:22px; font-weight:500; font-variation-settings:'opsz' 144; }
+  .phone-progress { display:flex; align-items:center; gap:8px; font-size:13px; color:var(--text-3); }
+  .phone-progress-bar { width:80px; height:5px; background:rgba(0,0,0,0.06); border-radius:3px; overflow:hidden; }
+  .phone-progress-fill { width:33%; height:100%; background:var(--warm); border-radius:3px; }
+  .phone-title { font-size:20px; font-weight:600; margin-bottom:18px; }
+  .phone-q { font-size:14px; font-weight:600; color:var(--text-2); margin-bottom:10px; margin-top:18px; }
+  .phone-radios { display:flex; flex-wrap:wrap; gap:8px; }
+  .phone-radio { font-size:13px; padding:7px 14px; border-radius:100px; border:1px solid var(--border); color:var(--text-2); }
+  .phone-radio.checked { background:var(--deep); color:#fff; border-color:var(--deep); font-weight:600; }
+  .phone-checks { display:flex; flex-wrap:wrap; gap:8px; }
+  .phone-check { font-size:13px; padding:7px 14px; border-radius:100px; border:1px solid var(--border); color:var(--text-2); }
+  .phone-check.checked { background:var(--violet); color:#fff; border-color:var(--violet); font-weight:600; }
+  .phone-photos { display:flex; gap:10px; margin-top:18px; }
+  .phone-photo { flex:1; aspect-ratio:1; background:rgba(0,0,0,0.03); border-radius:10px; border:1px dashed rgba(0,0,0,0.1); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; font-size:12px; color:var(--text-3); }
+  .phone-photo svg { width:20px; height:20px; stroke:currentColor; fill:none; stroke-width:1.5; }
+  .phone-btn { margin-top:auto; width:100%; padding:14px; background:var(--deep); color:#fff; border:none; border-radius:var(--r); font-family:inherit; font-size:15px; font-weight:600; cursor:default; text-align:center; }
+
+  /* PHONE TRACKING SCREEN */
+  .phone-badge { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; padding:4px 12px; border-radius:100px; background:#E8F5E9; color:#2E7D32; }
+  .phone-user { font-size:15px; color:var(--text-2); margin-bottom:10px; }
+  .phone-user strong { color:var(--text); font-weight:600; font-size:16px; }
+  .phone-section { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--text-3); margin-top:12px; margin-bottom:8px; }
+  .phone-compare { display:flex; gap:10px; }
+  .phone-thumb { flex:1; background:rgba(0,0,0,0.03); border-radius:10px; overflow:hidden; aspect-ratio:3/4; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .phone-thumb-label { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--text-3); margin-bottom:2px; }
+  .phone-thumb-date { font-size:12px; color:var(--text-3); }
+  .phone-metric { padding:14px 16px; background:rgba(0,0,0,0.02); border-radius:10px; margin-bottom:8px; }
+  .phone-metric-label { font-size:12px; color:var(--text-3); margin-bottom:3px; }
+  .phone-metric-value { font-size:16px; font-weight:600; }
+  .phone-metric-value .down { color:#2E7D32; font-size:13px; }
+  .phone-goal { margin-top:14px; padding:14px 16px; background:#E8F5E9; border-radius:10px; font-size:14px; color:#2E7D32; font-weight:600; line-height:1.6; }
+  .phone-next { margin-top:10px; font-size:13px; color:var(--text-3); }
+  .phone-metrics { display:flex; gap:8px; }
+  .phone-metrics .phone-metric { flex:1; }
+  .phone-footer-dark { margin:auto -28px -28px; padding:16px 24px; background:var(--deep); border-radius:0 0 28px 28px; }
+  .phone-footer-dark .phone-goal { margin:0 0 6px; background:rgba(255,255,255,0.1); color:#fff; }
+  .phone-footer-dark .phone-goal .check { color:#66BB6A; }
+  .phone-footer-dark .phone-next { margin:0; color:rgba(255,255,255,0.45); }
+
+  /* HOW — Scroll vertical sticky */
+  .s-how { padding:100px 40px; background:var(--cream); }
+  .s-how h2 { margin-bottom:48px; }
+  .how-layout { display:grid; grid-template-columns:1fr 1fr; gap:64px; }
+  .how-steps { display:flex; flex-direction:column; }
+  .how-step { padding:48px 0; border-bottom:1px solid var(--border); }
+  .how-step:first-child { padding-top:0; }
+  .how-step:last-child { border-bottom:none; }
+  .how-step-num { font-size:12px; font-weight:700; color:var(--accent); letter-spacing:0.04em; text-transform:uppercase; margin-bottom:12px; }
+  .how-step h3 { font-size:22px; font-weight:600; margin-bottom:10px; letter-spacing:-0.02em; }
+  .how-step p { font-size:15px; line-height:1.7; color:var(--text-2); }
+  .how-sticky { position:sticky; top:130px; }
+  .how-visual { width:100%; aspect-ratio:4/5; border-radius:var(--r); overflow:hidden; background:linear-gradient(160deg,var(--base),var(--blush)); display:flex; align-items:center; justify-content:center; font-size:13px; color:var(--text-3); }
+
+  /* "JE NE SAIS PAS" tab */
+  .condition-tab.special { border-style:dashed; }
+  .condition-tab.special.active { border-style:solid; }
+  .condition-help { padding:32px; background:var(--cream); border-radius:var(--r); min-height:300px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; }
+  .condition-help h3 { font-size:22px; font-weight:400; letter-spacing:-0.02em; margin-bottom:12px; }
+  .condition-help h3 em { font-family:'Newsreader',serif; font-style:italic; font-size:1.1em; }
+  .condition-help p { font-size:15px; line-height:1.7; color:var(--text-2); margin-bottom:20px; }
+
+  /* PROOF + COMMUNITY */
+  .s-proof { padding:100px 40px; background:var(--cream); }
+  .proof-top { text-align:center; margin-bottom:56px; }
+  .proof-top h2 { max-width:550px; margin:0 auto; }
+  .proof-stories { display:grid; grid-template-columns:1fr 1fr; gap:150px; margin-bottom:64px; }
+  .proof-story { background:#fff; border-radius:16px; padding:40px 36px; overflow:visible; }
+  .proof-photos { position:relative; height:340px; margin-bottom:32px; margin-top:-80px; margin-left:-60px; margin-right:-60px; }
+  .proof-photo { position:absolute; width:240px; aspect-ratio:3/4; border-radius:var(--r); overflow:hidden; box-shadow:0 8px 32px rgba(54,24,34,0.25); }
+  .proof-photo-placeholder { width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-size:12px; color:var(--text-3); text-align:center; padding:12px; }
+  .proof-photo.before { background:linear-gradient(160deg,#E8D8CC,#C8A898); left:0; top:20px; transform:rotate(-8deg) translateY(20px); opacity:0; z-index:1; transition:transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94), opacity 0.6s ease; }
+  .proof-photo.after { background:linear-gradient(160deg,var(--cream),var(--blush)); right:0; top:0; transform:rotate(8deg) translateY(20px); opacity:0; z-index:2; transition:transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94) 0.15s, opacity 0.6s ease 0.15s; }
+  .proof-story.in-view .proof-photo.before { transform:rotate(-2deg) translateY(0); opacity:1; }
+  .proof-story.in-view .proof-photo.after { transform:rotate(1.5deg) translateY(0); opacity:1; }
+  .proof-condition { margin-top:8px; }
+  .proof-condition { font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); margin-bottom:10px; }
+  .proof-meta { font-size:22px; font-weight:600; margin-bottom:10px; }
+  .proof-meta span { color:var(--text-3); font-weight:400; font-size:18px; }
+  .proof-quote { font-size:18px; line-height:1.7; color:var(--text-2); font-style:italic; }
+  .community-block { text-align:center; padding:48px; background:var(--base); border-radius:var(--r); }
+  .community-block h3 { font-size:26px; font-weight:400; letter-spacing:-0.02em; margin-bottom:10px; }
+  .community-block h3 em { font-family:'Newsreader',serif; font-style:italic; font-size:1.1em; }
+  .community-block p { font-size:16px; line-height:1.6; color:var(--text-2); max-width:460px; margin:0 auto 24px; }
+  .community-faces { display:flex; justify-content:center; margin-bottom:20px; }
+  .community-face { width:44px; height:44px; border-radius:50%; border:2px solid var(--base); margin-left:-10px; overflow:hidden; }
+  .community-face img { width:100%; height:100%; object-fit:cover; }
+  .community-face:first-child { margin-left:0; }
+
+  /* DOCTOR SPOTLIGHT (inside violet) */
+  .doctor-spotlight { margin-top:48px; display:flex; gap:32px; align-items:center; padding:36px; background:rgba(255,255,255,0.06); border-radius:var(--r); border:1px solid rgba(255,255,255,0.08); }
+  .doctor-photo { width:100px; height:100px; border-radius:50%; flex-shrink:0; overflow:hidden; background:linear-gradient(135deg,var(--blush),var(--warm)); display:flex; align-items:center; justify-content:center; font-size:11px; color:var(--text-3); }
+  .doctor-quote { font-size:18px; line-height:1.5; color:rgba(255,255,255,0.8); font-style:italic; margin-bottom:12px; font-family:'Newsreader',serif; }
+  .doctor-name { font-size:17px; font-weight:600; color:#fff; margin-bottom:3px; }
+  .doctor-title { font-size:14px; color:rgba(255,255,255,0.55); }
+
+  /* PRICING */
+  .s-pricing { padding:100px 40px; background:var(--base); }
+  .pricing-layout { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; }
+  .pricing-text h2 { margin-bottom:20px; }
+  .pricing-text p { font-size:16px; line-height:1.7; color:var(--text-2); }
+  .pricing-card { background:var(--cream); border-radius:16px; box-shadow:0 4px 24px rgba(54,24,34,0.06); overflow:hidden; }
+  .pricing-card-top { padding:32px 32px 28px; }
+  .pricing-card-brand { font-family:'Fraunces',serif; font-size:32px; font-weight:500; font-variation-settings:'opsz' 144; margin-bottom:4px; }
+  .pricing-card-label { font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--text-3); margin-bottom:28px; }
+  .pricing-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:14px; }
+  .pricing-list li { font-size:15px; line-height:1.5; color:var(--text); display:flex; align-items:baseline; gap:10px; }
+  .pricing-list li::before { content:'✓'; color:var(--warm); font-weight:700; flex-shrink:0; }
+  .pricing-card-bottom { padding:24px 32px; background:var(--deep); border-radius:0 0 16px 16px; }
+  .pricing-card-launch { font-size:15px; color:var(--cream); font-weight:600; text-align:center; }
+
+  /* REASSURANCE PHARMA */
+  .s-pharma { padding:100px 40px; background:var(--base); }
+  .pharma-layout { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+  .pharma-text h3 { font-size:24px; font-weight:600; letter-spacing:-0.02em; margin-bottom:14px; line-height:1.3; }
+  .pharma-text p { font-size:16px; line-height:1.7; color:var(--text-2); margin-bottom:20px; }
+  .pharma-logo { height:36px; width:auto; object-fit:contain; opacity:0.45; }
+  .ordo-wrap { display:flex; justify-content:center; }
+  .ordo { background:#fff; border-radius:8px; padding:36px 36px 32px; width:340px; box-shadow:0 6px 28px rgba(54,24,34,0.08); transform:rotate(-5deg); transition:transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94); }
+  .ordo.in-view { transform:rotate(-2deg); }
+  .ordo-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:20px; padding-bottom:14px; border-bottom:1px solid rgba(0,0,0,0.06); }
+  .ordo-brand { font-family:'Fraunces',serif; font-size:16px; font-weight:500; font-variation-settings:'opsz' 144; }
+  .ordo-meta { text-align:right; }
+  .ordo-meta div:first-child { font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.06em; color:var(--text-2); }
+  .ordo-meta div:last-child { font-size:11px; color:var(--text-3); }
+  .ordo-patient { font-size:14px; font-weight:600; margin-bottom:24px; }
+  .ordo-lines { display:flex; flex-direction:column; gap:10px; margin-bottom:28px; }
+  .ordo-line { height:7px; background:rgba(0,0,0,0.04); border-radius:4px; }
+  .ordo-line:nth-child(1) { width:100%; }
+  .ordo-line:nth-child(2) { width:90%; }
+  .ordo-line:nth-child(3) { width:75%; }
+  .ordo-line:nth-child(4) { width:100%; }
+  .ordo-line:nth-child(5) { width:85%; }
+  .ordo-line:nth-child(6) { width:55%; }
+  .ordo-line:nth-child(7) { width:70%; }
+  .ordo-doctor { font-size:12px; color:var(--text-3); padding-top:18px; border-top:1px solid rgba(0,0,0,0.06); }
+
+  /* FOUNDER STORY */
+  .s-founder { padding:100px 40px; background:var(--cream); }
+  .founder-grid { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+  .founder-photo { width:100%; aspect-ratio:1; border-radius:var(--r); overflow:hidden; background:linear-gradient(160deg,var(--cream),var(--blush)); display:flex; align-items:center; justify-content:center; font-size:13px; color:var(--text-3); }
+  .founder-text h3 { font-size:30px; font-weight:400; line-height:1.25; letter-spacing:-0.02em; margin-bottom:20px; }
+  .founder-text h3 em { font-family:'Newsreader',serif; font-style:italic; font-size:1.1em; }
+  .founder-text p { font-size:16px; line-height:1.7; color:var(--text-2); margin-bottom:16px; }
+  .founder-sig { margin-top:28px; }
+  .founder-name { font-size:18px; font-weight:600; margin-bottom:4px; }
+  .founder-role { font-size:14px; color:var(--text-3); }
+
+  /* CTA TESTIMONIAL */
+  .cta-testimonial { font-size:15px; font-style:italic; color:rgba(255,255,255,0.5); max-width:400px; margin:24px auto 0; }
+  .cta-testimonial strong { color:rgba(255,255,255,0.7); font-style:normal; font-weight:600; }
+
+  @media (max-width:768px) {
+    nav { padding:0 16px; } .nav-right a:not(.btn) { display:none; } .nav-right { gap:0; }
+    .hero-scroll-inner { grid-template-columns:1fr; gap:0; }
+    .hero-scroll { padding:calc(56px + 26px) 20px 0; } .hero-left { padding:0; } .hero-text h1 { font-size:42px; line-height:1.15; }
+    .hero-sub { max-width:100%; } .hero-ctas { flex-direction:column; }
+    .hero-ctas .btn { width:100%; justify-content:center; }
+    .hero-right { padding:32px 0 0; margin:0 -20px; }
+    .hero-visual-wrap { position:relative; top:auto; }
+    .hero-visual { aspect-ratio:3/4; max-height:none; border-radius:0; width:100%; }
+    .problem-block { padding:60px 0 40px; } .problem-stat .num { font-size:36px; }
+    .s-cream,.s-violet,.s-conditions,.s-warm,.s-comite,.s-rich,.s-identify,.s-promise,.s-how,.s-proof,.s-founder,.s-how-violet { padding:80px 20px; }
+    h2 { font-size:30px; } .steps,.pillars,.promise-cards { grid-template-columns:1fr; }
+    .label span, .label::before { display:none; }
+    .step { border-right:none; border-bottom:1px solid var(--border); opacity:1; transform:none; }
+    .step:last-child { border-bottom:none; }
+    .identify-cards,.identify-grid,.identify-layout,.how-layout,.how-layout-dark,.founder-grid,.proof-stories,.pricing-layout,.conditions-intro { grid-template-columns:1fr !important; gap:16px !important; }
+    .how-sticky,.how-sticky-dark { display:none; }
+    .how-step-dark { padding:32px 0; }
+    .how-step-dark:first-child { padding-top:0; }
+    .proof-stories { gap:80px !important; }
+    .proof-photos { height:220px; margin-left:-20px; margin-right:-20px; } .proof-photo { width:160px; }
+    .doctor-spotlight { flex-direction:column; text-align:center; }
+    .s-pharma { padding:40px 20px; }
+    .pharma-layout { grid-template-columns:1fr; gap:40px; }
+    .ordo { width:280px; }
+    .condition-tabs { flex-wrap:wrap; gap:6px; }
+    .condition-content { grid-template-columns:1fr; gap:24px; }
+    .s-protection { padding:16px 20px; }
+    .s-protection .inner { flex-direction:column; gap:10px; }
+    .prot-sep { display:none; }
+    .comite-grid { grid-template-columns:1fr; gap:32px; }
+    .s-team { padding:0 20px 40px; }
+    .s-team .inner { flex-direction:column; gap:20px; text-align:center; }
+    .s-cta { padding:80px 20px; } .email-form { flex-direction:column; }
+    .email-form .btn { width:100%; justify-content:center; }
+    .footer-brand { padding:60px 20px 30px; }
+    .footer-top { flex-direction:column; gap:32px; }
+    .footer-cols { flex-direction:column; gap:24px; }
+    .footer-bottom { flex-direction:column; gap:6px; align-items:flex-start; }
+  }
+  @media (max-width:480px) { .hero-text h1 { font-size:28px; } h2 { font-size:26px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo" style="text-decoration:none;color:inherit;">mixt</a>
+  <div class="nav-right">
+    <a href="#parcours">Comment ça marche</a>
+    <a href="#resultats">Résultats</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-sm">Diagnostic peau →</a>
+  </div>
+</nav>
+
+<section class="hero-scroll" id="heroScroll">
+  <div class="hero-dark-bg" id="heroDarkBg"></div>
+  <div class="hero-scroll-inner">
+    <div class="hero-left">
+      <div class="hero-text">
+        <h1>Votre peau mérite un <br>vrai <em>traitement.</em></h1>
+        <p class="hero-sub">Rougeurs, taches, irritations chroniques. Un médecin analyse votre peau en vidéo et prescrit une formulation magistrale, préparée en pharmacie.</p>
+        <div class="hero-ctas">
+          <a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg">Commencer mon diagnostic →</a>
+        </div>
+        <!-- prix retiré du hero — la valeur doit être comprise avant d'afficher le tarif -->
+      </div>
+      <div class="trust-block">
+        <div class="trust-items">
+          <div class="trust-item">Prescrit par des médecins formés à la dermatologie</div>
+          <div class="trust-item">Formulations magistrales préparées en pharmacie</div>
+          <div class="trust-item">Suivi continu et ajustement mensuel</div>
+        </div>
+      </div>
+      <div class="problem-block" id="problemBlock">
+        <div class="label" style="color:var(--blush);"><span style="width:24px;height:1px;background:var(--blush);display:inline-block;margin-right:10px;"></span>Pourquoi rien n'a marché</div>
+        <h2>Un parcours de soin <em>qui ne fonctionne pas.</em></h2>
+        <p class="sub">Les crèmes à 80€. L'attente de 6 mois pour un dermatologue. L'ordonnance générique. Et aucun suivi entre les rendez-vous.</p>
+        <div class="problem-stats">
+          <div class="problem-stat"><div class="num">6 mois</div><div class="desc">Délai moyen pour un RDV dermatologue en France</div></div>
+          <div class="problem-stat"><div class="num">53%</div><div class="desc">des patients abandonnent leur traitement dermatologique</div></div>
+          <div class="problem-stat"><div class="num">16M</div><div class="desc">de Français touchés par une maladie de peau chronique</div></div>
+        </div>
+        <a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-white btn-lg" style="margin-top:36px;">Commencer mon parcours →</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-visual-wrap">
+        <div class="hero-visual" id="heroVisual" style="background-image:url('images/test-before.jpg');">
+          <div class="layer-after" style="background-image:url('images/test-after.jpg');"></div>
+          <div class="slider-line"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. IDENTIFICATION — Split layout -->
+<section class="s-identify">
+  <div class="inner">
+    <div class="identify-top">
+      <div class="label" style="color:var(--text);"><span style="width:24px;height:1px;background:var(--accent);display:inline-block;margin-right:10px;"></span>Vous vous reconnaissez ?</div>
+      <h2>Ce que vous vivez <em>au quotidien</em></h2>
+    </div>
+    <div class="identify-cards">
+      <div class="identify-card">
+        <img src="images/1-embarrassed.jpg" alt="Femme embarrassée par sa peau">
+        <h3>Des rougeurs imprévisibles</h3>
+        <p>En réunion, au restaurant, sans déclencheur identifié. La rosacée ne prévient pas — et le parcours de soin classique ne la suit pas non plus.</p>
+      </div>
+      <div class="identify-card">
+        <img src="images/2-lost.jpg" alt="Femme perdue face à ses problèmes de peau">
+        <h3>Un teint irrégulier qui persiste</h3>
+        <p>Les cosmétiques atténuent, mais ne traitent pas la cause. Les taches reviennent, le teint reste irrégulier.</p>
+      </div>
+      <div class="identify-card">
+        <img src="images/3-alone.jpg" alt="Femme seule avec ses problèmes de peau">
+        <h3>Une charge mentale quotidienne</h3>
+        <p>Adapter son maquillage, anticiper les crises, éviter certaines situations. Votre peau ne devrait pas dicter votre quotidien.</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:64px; max-width:620px; margin-left:auto; margin-right:auto;">
+      <h2 style="margin-bottom:20px;">Votre peau a besoin d'un protocole <em>médical adapté.</em></h2>
+      <p style="font-size:18px; line-height:1.6; color:var(--text-2); margin-bottom:32px;">Les cosmétiques ne suffisent pas pour les conditions chroniques. Ce qu'il faut, c'est un protocole médical, adapté à votre peau et ajusté dans le temps.</p>
+      <a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg">Identifier ma condition de peau →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. PROMISE + HOW — Merged dark section -->
+<section class="s-promise" id="how">
+  <div class="inner">
+    <div class="label" style="color:var(--text);"><span style="width:24px;height:1px;background:var(--warm);display:inline-block;margin-right:10px;"></span>Notre approche</div>
+    <h2>Un soin continu, <em>pas une ordonnance isolée</em></h2>
+    <div class="promise-cards">
+      <div class="promise-card"><h3>Un médecin qui connaît votre peau</h3><p>Formé à nos protocoles dermatologiques, il prend le temps de comprendre votre historique et votre quotidien.</p></div>
+      <div class="promise-card"><h3>Une formulation préparée pour vous</h3><p>Préparée en pharmacie sur ordonnance, avec des principes actifs dosés spécifiquement pour votre condition.</p></div>
+      <div class="promise-card"><h3>Un suivi qui dure</h3><p>Votre traitement évolue avec votre peau. Votre médecin analyse vos progrès et ajuste votre formulation.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARCOURS (violet) -->
+<section class="s-how-violet" id="parcours">
+  <div class="inner">
+    <div class="label" style="color:var(--blush);"><span style="width:24px;height:1px;background:var(--blush);display:inline-block;margin-right:10px;"></span>Comment ça marche</div>
+    <h2 style="color:#fff;">Votre parcours de soin, <em>étape par étape</em></h2>
+    <div class="how-layout-dark">
+      <div class="how-steps-dark">
+        <div class="how-step-dark" data-how-img="0"><div class="how-step-dark-content"><div class="how-step-num-dark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--blush)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><line x1="9" y1="10" x2="15" y2="10"/><line x1="9" y1="14" x2="15" y2="14"/><line x1="9" y1="18" x2="13" y2="18"/></svg> Étape 01</div><h3>Décrivez votre peau</h3><p>Répondez à quelques questions sur vos symptômes, vos antécédents et les traitements déjà essayés. Votre médecin prépare la consultation en amont.</p></div></div>
+        <div class="how-step-dark" data-how-img="1"><div class="how-step-dark-content"><div class="how-step-num-dark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--blush)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg> Étape 02</div><h3>Votre téléconsultation</h3><p>Un médecin Mixt vous reçoit en vidéo. Il analyse votre peau, pose un diagnostic et définit votre protocole de traitement.</p></div></div>
+        <div class="how-step-dark" data-how-img="2"><div class="how-step-dark-content"><div class="how-step-num-dark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--blush)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg> Étape 03</div><h3>Recevez votre traitement</h3><p>Votre formulation magistrale est préparée en pharmacie sur ordonnance et livrée chez vous. Principes actifs pharmaceutiques, dosés pour votre condition.</p></div></div>
+        <div class="how-step-dark" data-how-img="3"><div class="how-step-dark-content"><div class="how-step-num-dark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--blush)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> Étape 04</div><h3>Suivez vos progrès</h3><p>Prenez une photo chaque mois. L'app documente l'évolution de votre peau et votre médecin ajuste la formulation selon vos progrès.</p></div></div>
+        <div style="padding:80px 0 0;"><a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-white btn-lg">Commencer mon parcours →</a></div>
+      </div>
+      <div class="how-sticky-dark">
+        <div class="how-visual-dark" id="howVisualDark">
+          <!-- Slide 0: Questionnaire -->
+          <div class="how-slide active">
+            <div class="phone">
+              <div class="phone-header">
+                <div class="phone-brand">mixt</div>
+                <div class="phone-progress"><div class="phone-progress-bar"><div class="phone-progress-fill"></div></div>1/3</div>
+              </div>
+              <div class="phone-title">Votre profil peau</div>
+              <div class="phone-q">Quel est votre principal problème de peau ?</div>
+              <div class="phone-radios">
+                <span class="phone-radio">Rougeurs</span>
+                <span class="phone-radio">Taches</span>
+                <span class="phone-radio checked">Acné</span>
+                <span class="phone-radio">Eczéma</span>
+              </div>
+              <div class="phone-q">Depuis combien de temps ?</div>
+              <div class="phone-radios">
+                <span class="phone-radio">Moins d'un an</span>
+                <span class="phone-radio">1–2 ans</span>
+                <span class="phone-radio checked">Plus de 2 ans</span>
+              </div>
+              <div class="phone-q">Zone(s) concernée(s) ?</div>
+              <div class="phone-checks">
+                <span class="phone-check checked">Joues</span>
+                <span class="phone-check checked">Front</span>
+                <span class="phone-check">Menton</span>
+                <span class="phone-check">Nez</span>
+              </div>
+              <div class="phone-photos">
+                <div class="phone-photo"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>Joue gauche</div>
+                <div class="phone-photo"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>Joue droite</div>
+              </div>
+              <div class="phone-btn">Continuer →</div>
+            </div>
+          </div>
+          <!-- Slide 1: Téléconsultation visio -->
+          <div class="how-slide">
+            <div class="phone" style="padding:0; position:relative; overflow:hidden;">
+              <img src="images/derm-teleconsult.jpg" alt="Téléconsultation dermatologue" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:32px;">
+              <!-- Overlay top -->
+              <div style="position:absolute; top:0; left:0; right:0; padding:20px 24px; display:flex; justify-content:space-between; align-items:center; background:linear-gradient(180deg,rgba(0,0,0,0.5),transparent); border-radius:32px 32px 0 0;">
+                <div style="color:#fff; font-size:14px; font-weight:600;">Dre. Camille Martin</div>
+                <div style="color:#fff; font-size:13px; font-weight:500; opacity:0.8;">12:34</div>
+              </div>
+              <!-- Self view (PiP) -->
+              <div style="position:absolute; bottom:80px; right:16px; width:80px; aspect-ratio:3/4; background:linear-gradient(135deg,var(--blush),var(--warm)); border-radius:12px; border:2px solid rgba(255,255,255,0.3); display:flex; align-items:center; justify-content:center;">
+                <span style="color:#fff; font-size:11px; font-weight:600;">Vous</span>
+              </div>
+              <!-- Controls bar -->
+              <div style="position:absolute; bottom:0; left:0; right:0; padding:16px 24px; display:flex; justify-content:center; gap:20px; align-items:center; background:linear-gradient(0deg,rgba(0,0,0,0.5),transparent); border-radius:0 0 32px 32px;">
+                <div style="width:44px; height:44px; border-radius:50%; background:rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+                </div>
+                <div style="width:56px; height:56px; border-radius:50%; background:#E53935; display:flex; align-items:center; justify-content:center;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.68 13.31a16 16 0 0 0 3.41 2.6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7 2 2 0 0 1 1.72 2v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+                </div>
+                <div style="width:44px; height:44px; border-radius:50%; background:rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2: Préparation pharmacie -->
+          <div class="how-slide">
+            <div class="phone" style="padding:0;">
+              <img src="images/prep.png" alt="Préparation en laboratoire" style="width:100%; flex:1; object-fit:cover; display:block; border-radius:32px;">
+            </div>
+          </div>
+          <!-- Slide 3: Tracking -->
+          <div class="how-slide">
+            <div class="phone">
+              <div class="phone-header">
+                <div class="phone-brand">mixt</div>
+                <span class="phone-badge">ON TRACK</span>
+              </div>
+              <div class="phone-user"><strong>Laetitia</strong><br><span style="font-weight:400;font-size:12px;opacity:0.7;">41 ans — Membre depuis juin 2025</span></div>
+              <div class="phone-section">Progrès</div>
+              <div class="phone-compare">
+                <div class="phone-thumb" style="position:relative;">
+                  <img src="images/laetitia-before.png" alt="Avant" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;position:absolute;top:0;left:0;">
+                  <div class="phone-thumb-label" style="position:relative;z-index:1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,0.5);margin-top:auto;padding-bottom:4px;">Avant</div>
+                  <div class="phone-thumb-date" style="position:relative;z-index:1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,0.5);padding-bottom:8px;">16 juin</div>
+                </div>
+                <div class="phone-thumb" style="position:relative;">
+                  <img src="images/laetitia-after.png" alt="Actuel" style="width:100%;height:100%;object-fit:cover;object-position:center 15%;position:absolute;top:0;left:0;">
+                  <div class="phone-thumb-label" style="position:relative;z-index:1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,0.5);margin-top:auto;padding-bottom:4px;">Actuel</div>
+                  <div class="phone-thumb-date" style="position:relative;z-index:1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,0.5);padding-bottom:8px;">14 oct</div>
+                </div>
+              </div>
+              <div class="phone-section">Skin Metrics</div>
+              <div class="phone-metrics">
+                <div class="phone-metric">
+                  <div class="phone-metric-label">Sévérité</div>
+                  <div class="phone-metric-value">Modérée <span class="down">↓ Sévère</span></div>
+                </div>
+                <div class="phone-metric">
+                  <div class="phone-metric-label">Zone touchée</div>
+                  <div class="phone-metric-value">32% <span class="down">↓ 12%</span></div>
+                </div>
+              </div>
+              <div class="phone-footer-dark">
+                <div class="phone-goal">Objectif réduction : 40%<br><span class="check">✓</span> Atteint en 4 semaines</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. STATEMENT — Transition warm → cream -->
+<section class="s-warm">
+  <h2>Un traitement qui évolue avec votre peau. <em>C'est ce qui change tout.</em></h2>
+</section>
+
+<!-- 6. CONDITIONS — Tabs + "je ne sais pas" -->
+<section class="s-conditions" id="conditions">
+  <div class="inner">
+    <div class="label" style="color:var(--violet);"><span style="width:24px;height:1px;background:var(--violet);display:inline-block;margin-right:10px;"></span>Pathologies traitées</div>
+    <div class="conditions-intro" style="display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; margin-bottom:40px;">
+      <h2 style="margin-bottom:0;">Nous traitons les problèmes de peau <em>chroniques</em></h2>
+      <p style="font-size:16px; line-height:1.7; color:var(--text-2); margin:0;">Ce sont des conditions chroniques. Elles ne disparaissent pas, mais avec un protocole adapté, elles se contrôlent durablement. C'est pour ça que votre formulation évolue avec votre peau.</p>
+    </div>
+    <div class="condition-tabs">
+      <button class="condition-tab active" onclick="switchCondition(0)">Rosacée</button>
+      <button class="condition-tab" onclick="switchCondition(1)">Hyperpigmentation</button>
+      <button class="condition-tab" onclick="switchCondition(2)">Acné</button>
+      <button class="condition-tab" onclick="switchCondition(3)">Eczéma</button>
+      <button class="condition-tab special" onclick="switchCondition(4)">Je ne sais pas →</button>
+    </div>
+    <div class="condition-panel active"><div class="condition-content"><div class="condition-text"><h3>Rougeurs, flush, sensations de brûlure. Ce sont les signes d'une rosacée.</h3><p>Rougeurs soudaines, peau qui chauffe sans raison apparente. La rosacée est une condition chronique, pas une simple sensibilité. Nos formulations renforcent la barrière cutanée et réduisent l'inflammation en profondeur.</p><div class="condition-tags"><span class="condition-tag">Érythème</span><span class="condition-tag">Couperose</span><span class="condition-tag">Papulo-pustuleuse</span><span class="condition-tag">Flush</span></div><a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg" style="margin-top:24px;">Commencer mon diagnostic →</a></div><div class="condition-visual"><img src="images/rosacea.jpg" alt="Rosacée" style="width:100%;height:100%;object-fit:cover;border-radius:var(--r);"></div></div></div>
+    <div class="condition-panel"><div class="condition-content"><div class="condition-text"><h3>Taches brunes, teint inégal malgré les soins. C'est de l'hyperpigmentation.</h3><p>La mélanine surproduit, les taches s'installent et résistent aux cosmétiques. Nos formulations agissent sur la cause avec des actifs dosés avec précision.</p><div class="condition-tags"><span class="condition-tag">Mélasma</span><span class="condition-tag">Taches solaires</span><span class="condition-tag">Post-inflammatoire</span></div><a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg" style="margin-top:24px;">Commencer mon diagnostic →</a></div><div class="condition-visual"><img src="images/hyperpigmentation.jpg" alt="Hyperpigmentation" style="width:100%;height:100%;object-fit:cover;border-radius:var(--r);"></div></div></div>
+    <div class="condition-panel"><div class="condition-content"><div class="condition-text"><h3>Boutons, inflammations, peau qui ne se calme pas. C'est de l'acné.</h3><p>L'acné adulte est fréquente et sous-traitée. Hormonale, inflammatoire ou kystique — nos formulations ciblent le mécanisme, pas seulement les symptômes.</p><div class="condition-tags"><span class="condition-tag">Hormonale</span><span class="condition-tag">Inflammatoire</span><span class="condition-tag">Kystique</span><span class="condition-tag">Tardive</span></div><a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg" style="margin-top:24px;">Commencer mon diagnostic →</a></div><div class="condition-visual"><img src="images/acne.jpg" alt="Acné" style="width:100%;height:100%;object-fit:cover;border-radius:var(--r);"></div></div></div>
+    <div class="condition-panel"><div class="condition-content"><div class="condition-text"><h3>Démangeaisons, plaques sèches, crises récurrentes. C'est de l'eczéma.</h3><p>La barrière cutanée est fragilisée, l'inflammation revient par cycles. Nos formulations restaurent cette barrière et réduisent l'inflammation chronique durablement.</p><div class="condition-tags"><span class="condition-tag">Atopique</span><span class="condition-tag">De contact</span><span class="condition-tag">Séborrhéique</span></div><a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg" style="margin-top:24px;">Commencer mon diagnostic →</a></div><div class="condition-visual"><img src="images/eczema.jpg" alt="Eczéma" style="width:100%;height:100%;object-fit:cover;border-radius:var(--r);"></div></div></div>
+    <div class="condition-panel"><div class="condition-content"><div class="condition-help"><h3>Vous ne savez pas exactement ce que vous avez ?</h3><p>Beaucoup de conditions de peau chroniques ne sont jamais diagnostiquées. Notre questionnaire médical vous aide à y voir plus clair, et votre médecin posera le diagnostic.</p><a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg">Commencer mon diagnostic →</a></div><div class="condition-visual" style="background:none;"></div></div></div>
+    <div style="margin-top:56px; padding-top:24px; border-top:1px solid var(--cream); text-align:center;">
+      <span class="prot-text">Vos données de santé sont protégées et soumises au secret médical</span>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PREUVES + COMMUNAUTÉ -->
+<section class="s-proof" id="resultats">
+  <div class="inner">
+    <div class="proof-top">
+      <div class="label" style="color:var(--text);justify-content:center;"><span style="width:24px;height:1px;background:var(--accent);display:inline-block;margin-right:10px;"></span>Résultats réels</div>
+      <h2>Des résultats visibles, <em>documentés</em></h2>
+    </div>
+    <div class="proof-stories">
+      <div class="proof-story">
+        <div class="proof-photos">
+          <div class="proof-photo before"><img src="images/laetitia-before.png" alt="Laetitia avant traitement" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="proof-photo after"><img src="images/laetitia-after.png" alt="Laetitia après traitement" style="width:100%;height:100%;object-fit:cover;"></div>
+        </div>
+        <div class="proof-condition">Hyperpigmentation · 4 mois avec Mixt</div>
+        <div class="proof-meta">Laetitia <span>· 41 ans</span></div>
+        <div class="proof-quote">« Pendant 10 ans j'ai cherché une solution pour ma peau. Aujourd'hui quand je vois les photos d'avant, je n'en reviens pas. »</div>
+      </div>
+      <div class="proof-story">
+        <div class="proof-photos">
+          <div class="proof-photo before"><img src="images/melanie-before.png" alt="Mélanie avant traitement" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div class="proof-photo after"><img src="images/melanie-after.png" alt="Mélanie après traitement" style="width:100%;height:100%;object-fit:cover;"></div>
+        </div>
+        <div class="proof-condition">Rosacée · 3 mois avec Mixt</div>
+        <div class="proof-meta">Mélanie <span>· 45 ans</span></div>
+        <div class="proof-quote">« Je ne sortais plus sans fond de teint. Maintenant j'ose le visage nu — ça ne m'était pas arrivé depuis des années. »</div>
+      </div>
+    </div>
+    <div class="community-block">
+      <div class="community-faces">
+        <div class="community-face"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Membre de la communauté"></div>
+        <div class="community-face"><img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Membre de la communauté"></div>
+        <div class="community-face"><img src="https://randomuser.me/api/portraits/women/25.jpg" alt="Membre de la communauté"></div>
+        <div class="community-face"><img src="https://randomuser.me/api/portraits/women/90.jpg" alt="Membre de la communauté"></div>
+        <div class="community-face"><img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Membre de la communauté"></div>
+      </div>
+      <h3>Vous n'êtes <em>pas seule</em></h3>
+      <p>Échangez avec des femmes qui vivent les mêmes conditions. Partagez vos progrès, posez vos questions.</p>
+      <a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg">Rejoindre la communauté →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="s-pricing" id="tarifs">
+  <div class="inner">
+    <div class="pricing-layout">
+      <div class="pricing-text">
+        <div class="label" style="color:var(--text);"><span style="width:24px;height:1px;background:var(--warm);display:inline-block;margin-right:10px;"></span>Votre parcours</div>
+        <h2>Votre parcours <em>Mixt</em></h2>
+        <p>Consultation médicale, formulation personnalisée livrée tous les 2 mois, app de suivi et ajustements du protocole. Tout est inclus.</p>
+        <a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-dark btn-lg" style="margin-top:28px;">Commencer mon diagnostic →</a>
+        <p style="font-size:13px; color:var(--text-3); margin-top:12px;">100 places disponibles — inscrivez-vous pour accéder à l'offre de lancement</p>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-card-top">
+          <div class="pricing-card-brand">mixt</div>
+          <div class="pricing-card-label">Parcours complet</div>
+          <ul class="pricing-list">
+            <li>Téléconsultation médicale initiale</li>
+            <li>Formulation personnalisée livrée tous les 2 mois</li>
+            <li>Application de suivi photo</li>
+            <li>Ajustements du protocole selon l'évolution</li>
+            <li>Support continu avec l'équipe médicale</li>
+          </ul>
+        </div>
+        <div class="pricing-card-bottom">
+          <div class="pricing-card-launch" style="font-size:28px; margin-bottom:4px;">
+            <span style="text-decoration:line-through; opacity:0.5; font-size:18px;">199€</span> 99€
+          </div>
+          <div style="font-size:13px; color:rgba(255,255,255,0.5); text-align:center;">
+            Votre premier parcours : consultation + préparation 2 mois + app
+          </div>
+          <div style="font-size:13px; color:rgba(255,255,255,0.5); text-align:center; margin-top:6px;">
+            Offre de lancement pour nos 100 premières patientes
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REASSURANCE PHARMA -->
+<section class="s-pharma">
+  <div class="inner">
+    <div class="pharma-layout">
+      <div class="ordo-wrap">
+        <div class="ordo">
+          <div class="ordo-header">
+            <div class="ordo-brand">mixt</div>
+            <div class="ordo-meta">
+              <div>Ordonnance médicale</div>
+              <div>12 mars 2026</div>
+            </div>
+          </div>
+          <div class="ordo-patient">Mme Sophie Martin</div>
+          <div class="ordo-lines">
+            <div class="ordo-line"></div>
+            <div class="ordo-line"></div>
+            <div class="ordo-line"></div>
+            <div class="ordo-line"></div>
+            <div class="ordo-line"></div>
+            <div class="ordo-line"></div>
+            <div class="ordo-line"></div>
+          </div>
+          <div class="ordo-doctor">Dre. Sophie Laurent — Médecin prescriptrice Mixt</div>
+          <img src="images/delpech.png" alt="Pharmacie Delpech" style="height:32px; width:auto; object-fit:contain; margin-top:16px;">
+        </div>
+      </div>
+      <div class="pharma-text">
+        <h2>Préparé en pharmacie, <em>sur ordonnance médicale</em></h2>
+        <p>Chaque formulation est préparée par des pharmaciens diplômés dans un cadre réglementé. Principes actifs pharmaceutiques, traçabilité complète.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. APPROCHE MÉDICALE (violet) -->
+<section class="s-violet" id="approach">
+  <div class="inner">
+    <div class="label" style="color:var(--blush);"><span style="width:24px;height:1px;background:var(--blush);display:inline-block;margin-right:10px;"></span>Notre approche médicale</div>
+    <h2>Une dermatologie rigoureuse, <em>accessible à toutes</em></h2>
+    <div class="pillars">
+      <div class="pillar"><h3>Protocoles dermatologiques</h3><p>Conçus avec des dermatologues, appliqués par des médecins formés à nos protocoles. Chaque prescription est validée médicalement.</p></div>
+      <div class="pillar"><h3>Formulations magistrales</h3><p>Préparées en pharmacie sur ordonnance. Des principes actifs dosés spécifiquement pour votre condition de peau.</p></div>
+      <div class="pillar"><h3>Suivi augmenté par l'IA</h3><p>Notre technologie documente l'évolution de votre peau et aide votre médecin à ajuster le protocole en continu.</p></div>
+    </div>
+    <!-- doctor-spotlight masqué en attendant recrutement -->
+    <!--<div class="doctor-spotlight">
+      <div class="doctor-photo"></div>
+      <div class="doctor-info">
+        <div class="doctor-quote">Chaque protocole Mixt est conçu par un médecin, personnalisé selon votre peau et ajusté dans le temps grâce au suivi continu.</div>
+        <div class="doctor-name">Recrutement en cours</div>
+        <div class="doctor-title">Dermatologue — Directrice scientifique Mixt</div>
+      </div>
+    </div>-->
+    <a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-white btn-lg" style="margin-top:36px;">Commencer mon diagnostic →</a>
+  </div>
+</section>
+
+<!-- 9. STORY FOUNDER -->
+
+<!-- Comité scientifique — masqué en attendant recrutement -->
+<!--<section class="s-comite">
+  <div class="inner">
+    <div class="label" style="color:var(--text);"><span style="width:24px;height:1px;background:var(--warm);display:inline-block;margin-right:10px;"></span>Comité scientifique</div>
+    <h2>Une équipe médicale <em>à vos côtés</em></h2>
+    <p class="comite-sub">Nos protocoles sont conçus et supervisés par des experts en dermatologie, pharmacie et data médicale.</p>
+    <div class="comite-grid">
+      <div><div class="comite-photo"></div><div class="comite-name">Recrutement en cours</div><div class="comite-role">Dermatologue — Directrice scientifique. Spécialiste des pathologies inflammatoires cutanées.</div></div>
+      <div><div class="comite-photo"></div><div class="comite-name">Recrutement en cours</div><div class="comite-role">Pharmacien préparateur — Expert en formulations magistrales et principes actifs dermatologiques.</div></div>
+      <div><div class="comite-photo"></div><div class="comite-name">Recrutement en cours</div><div class="comite-role">Data & IA médicale — Responsable des algorithmes de suivi et d'ajustement des traitements.</div></div>
+    </div>
+  </div>
+</section>-->
+
+<!-- 10. STORY FOUNDER -->
+<section class="s-founder">
+  <div class="inner">
+    <div class="founder-grid">
+      <div class="founder-photo"><img src="images/laetitia-after.png" alt="Laetitia Payan, fondatrice de Mixt" style="width:100%;height:100%;object-fit:cover;object-position:top;"></div>
+      <div class="founder-text">
+        <div class="label" style="color:var(--text-2);"><span style="width:24px;height:1px;background:var(--warm);display:inline-block;margin-right:10px;"></span>Pourquoi Mixt existe</div>
+        <h3>« Pendant 10 ans, personne n'a su traiter <em>mon hyperpigmentation.</em> »</h3>
+        <p>Des cosmétiques inadaptés, des rendez-vous espacés de mois, des prescriptions standardisées. Mon problème de peau était chronique, mais mon suivi ne l'était pas.</p>
+        <p>J'ai créé Mixt pour proposer ce qui m'a manqué : un traitement adapté, un suivi continu, et un médecin qui ajuste au fil du temps.</p>
+        <div class="founder-sig">
+          <div class="founder-name">Laetitia Payan</div>
+          <div class="founder-role">CEO & Co-fondatrice · Patiente zéro Mixt</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Praticiens -->
+<section class="s-rich">
+  <div class="inner">
+    <div class="label" style="color:rgba(255,255,255,0.5);"><span style="width:24px;height:1px;background:rgba(255,255,255,0.3);display:inline-block;margin-right:10px;"></span>Praticiens</div>
+    <h2>Vous êtes dermatologue ou <em>médecin</em> ?</h2>
+    <p class="sub">Rejoignez notre réseau de praticiens et participez à l'avenir de la dermatologie personnalisée.</p>
+    <a href="mailto:laetitia@mixt.care" class="btn btn-white btn-lg">Nous contacter →</a>
+  </div>
+</section>
+
+<!-- 11. CTA FINAL -->
+<section class="s-cta" id="cta">
+  <div class="inner">
+    <h2 style="text-align:center;">Commencez votre parcours <em>de soin</em></h2>
+    <p class="sub">Inscrivez-vous pour accéder en avant-première à un suivi dermatologique continu et personnalisé.</p>
+    <a href="javascript:void(0)" onclick="openQuiz()" class="btn btn-white btn-lg">Commencer mon diagnostic →</a>
+    <p style="font-size:14px; color:rgba(255,255,255,0.4); margin-top:12px;">Offre de lancement · 100 places · <span style="text-decoration:line-through;">199€</span> 99€</p>
+    <div class="cta-testimonial">« J'ai hâte que ça commence, je veux ma préparation ! » — <strong>Aude, 34 ans</strong></div>
+  </div>
+</section>
+
+<footer class="footer-brand">
+  <div class="footer-brand-logo">mixt</div>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-left"><div class="fl-logo">mixt</div><div class="fl-tagline">Votre peau, suivie en continu.</div></div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Produit</h4><a href="#how">Comment ça marche</a><a href="#approach">Notre approche</a><a href="#conditions">Pathologies</a></div>
+        <div class="footer-col"><h4>Entreprise</h4><a href="#">Comité scientifique</a><a href="mailto:contact@mixt.care">Contact</a><a href="#">Presse</a></div>
+        <div class="footer-col"><h4>Légal</h4><a href="#">Mentions légales</a><a href="politique-de-confidentialite.html">Données personnelles</a><a href="conditions-generales.html">CGU</a></div>
+        <div class="footer-col"><h4>Design</h4><a href="brand-book.html">Charte couleurs</a><a href="ui-kit.html">UI Kit</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Mixt. Tous droits réservés.</span><span>Fait avec soin à Paris.</span></div>
+  </div>
+</footer>
+
+<script>
+  var heroScroll=document.getElementById('heroScroll'),problemBlock=document.getElementById('problemBlock'),darkBg=document.getElementById('heroDarkBg'),heroVis=document.getElementById('heroVisual');
+  function updateHero(){if(!heroScroll||!problemBlock||!darkBg||!heroVis)return;var sr=heroScroll.getBoundingClientRect(),pr=problemBlock.getBoundingClientRect();darkBg.style.top=(pr.top-sr.top)+'px';darkBg.style.bottom='0';var vh=window.innerHeight;var isMobile=window.innerWidth<=768;var reveal;if(isMobile){var vr=heroVis.getBoundingClientRect();var mid=vh*0.5;var progress=Math.min(1,Math.max(0,(mid-vr.top)/(vr.bottom-vr.top)));reveal=progress*100;}else{var scrolled=Math.max(0,-sr.top),total=sr.height-vh,progress=Math.min(1,scrolled/total);var delay=0.25;reveal=progress<=delay?0:Math.min(1,(progress-delay)/(1-delay))*100;}heroVis.style.setProperty('--reveal',reveal+'%');}
+  window.addEventListener('scroll',updateHero,{passive:true});window.addEventListener('resize',updateHero);updateHero();
+  function switchCondition(idx){document.querySelectorAll('.condition-tab').forEach(function(t,i){t.classList.toggle('active',i===idx)});document.querySelectorAll('.condition-panel').forEach(function(p,i){p.classList.toggle('active',i===idx)});}
+  var obs=new IntersectionObserver(function(e){e.forEach(function(en){if(en.isIntersecting){en.target.querySelectorAll('.step').forEach(function(s){s.classList.add('visible')});obs.unobserve(en.target);}});},{threshold:0.2});var sg=document.getElementById('stepsGrid');if(sg)obs.observe(sg);
+  var viewObs=new IntersectionObserver(function(e){e.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in-view');viewObs.unobserve(en.target);}});},{threshold:0.3});document.querySelectorAll('.ordo, .proof-story').forEach(function(el){viewObs.observe(el);});
+  var howSteps=document.querySelectorAll('.how-step-dark[data-how-img]');var howSlides=document.querySelectorAll('#howVisualDark .how-slide');if(howSteps.length&&howSlides.length){var howObs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var idx=parseInt(e.target.getAttribute('data-how-img'));howSlides.forEach(function(s,i){s.classList.toggle('active',i===idx);});howSteps.forEach(function(s,i){s.classList.toggle('dimmed',i!==idx);s.classList.toggle('active',i===idx);});}});},{rootMargin:'-50% 0px -50% 0px'});howSteps.forEach(function(s){howObs.observe(s);});}
+</script>
+<script src="quiz.js"></script>
+</body>
+</html>
