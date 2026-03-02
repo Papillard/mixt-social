@@ -20,12 +20,12 @@
     --accent: #C85A4A;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background: #0a0a0a; padding: 40px; font-family: 'Geist', sans-serif; }
+  body { background: #fff; padding: 40px; font-family: 'Geist', sans-serif; }
   .label { font-size: 12px; font-weight: 700; color: #444; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 12px; }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; max-width: 1100px; margin: 0 auto 120px; }
   .singles { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 80px; }
-  .post { width: 1080px; height: 1080px; position: relative; overflow: hidden; }
-  .grid .post { width: 100%; height: auto; aspect-ratio: 1; }
+  .post { width: 1080px; height: 1350px; position: relative; overflow: hidden; }
+  .grid .post { width: 100%; height: auto; aspect-ratio: 4/5; }
 
   .it { font-family: 'Newsreader', serif; font-style: italic; font-weight: 500; }
 
@@ -42,7 +42,7 @@
   .p1-badge--l { left: 64px; }
   .p1-badge--r { right: 64px; }
   .p1-grad { position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: linear-gradient(transparent, rgba(0,0,0,0.9)); z-index: 2; }
-  .p1-bottom { position: absolute; bottom: 64px; left: 64px; right: 64px; z-index: 5; display: flex; justify-content: space-between; align-items: flex-end; }
+  .p1-bottom { position: absolute; bottom: 80px; left: 64px; right: 64px; z-index: 5; display: flex; justify-content: space-between; align-items: flex-end; }
   .p1-name { font-size: 76px; font-weight: 800; color: #fff; line-height: 1; }
   .p1-detail { font-size: 40px; font-weight: 500; color: #fff; margin-top: 8px; }
   .p1-logo { font-family: 'Fraunces', serif; font-size: 48px; font-weight: 500; font-variation-settings: 'opsz' 144; color: #fff; }
@@ -50,7 +50,7 @@
   /* ================================================================ */
   /* P2 — "6 MOIS."                                                    */
   /* ================================================================ */
-  .p2 { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; flex-direction: column; justify-content: center; padding: 100px; }
+  .p2 { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; flex-direction: column; justify-content: center; padding: 120px 100px; }
   .p2-num { font-size: 380px; font-weight: 800; color: #fff; line-height: 0.85; letter-spacing: -0.04em; }
   .p2-sub { font-size: 52px; font-weight: 500; color: #fff; margin-top: 48px; line-height: 1.3; }
   .p2-logo { position: absolute; bottom: 64px; right: 80px; font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: var(--blush); }
@@ -59,7 +59,7 @@
   /* P3 — ÉDUCATIF HYPERPIGMENTATION                                   */
   /* ================================================================ */
   .p3 { background: var(--cream); display: flex; flex-direction: column; }
-  .p3-top { padding: 80px 72px 48px; }
+  .p3-top { padding: 100px 72px 48px; }
   .p3-head { font-size: 84px; font-weight: 700; color: var(--deep); line-height: 1.08; letter-spacing: -0.02em; }
   .p3-head .it { font-size: 90px; color: var(--deep); }
   .p3-img { flex: 1; margin: 0 64px 64px; border-radius: 20px; background: url('file:///Users/papillard/code/mixt/mixt-social/images/hyperpigmentation.jpg') center/cover; }
@@ -140,7 +140,7 @@
   /* ================================================================ */
 
   /* A — Deep bordeaux gradient */
-  .v4a { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; align-items: center; padding: 72px; gap: 56px; }
+  .v4a { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; align-items: center; padding: 90px 72px; gap: 56px; }
   .v4a-left { flex: 1; }
   .v4a-head { font-size: 76px; font-weight: 700; color: #fff; line-height: 1.08; letter-spacing: -0.02em; }
   .v4a-head .it { font-size: 82px; color: #fff; }
@@ -151,7 +151,7 @@
   /* TÉLÉCONSULTATION VARIANTS (avec image besthabee-consult-initial.jpeg) */
 
   /* E — Deep bordeaux + image teleconsult */
-  .v4e { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; align-items: center; padding: 72px; gap: 56px; }
+  .v4e { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; align-items: center; padding: 90px 72px; gap: 56px; }
   .v4e-left { flex: 1; }
   .v4e-head { font-size: 72px; font-weight: 700; color: #fff; line-height: 1.1; letter-spacing: -0.02em; }
   .v4e-head .it { font-size: 78px; color: #fff; }
@@ -179,7 +179,7 @@
   /* P5 — PRÉPARATION MAGISTRALE                                       */
   /* ================================================================ */
   .p5 { background: var(--violet-dark); display: flex; flex-direction: column; }
-  .p5-img { height: 594px; flex-shrink: 0; background: url('file:///Users/papillard/code/mixt/mixt-social/images/prep.png') center/cover; position: relative; }
+  .p5-img { height: 742px; flex-shrink: 0; background: url('file:///Users/papillard/code/mixt/mixt-social/images/prep.png') center/cover; position: relative; }
   .p5-img-logo { position: absolute; top: 64px; left: 64px; font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: #fff; }
   .p5-bottom { flex: 1; display: flex; align-items: center; padding: 48px 72px; background: linear-gradient(160deg, var(--violet), var(--violet-dark)); }
   .p5-head { font-size: 64px; font-weight: 700; color: #fff; line-height: 1.12; letter-spacing: -0.02em; }
@@ -200,7 +200,7 @@
   /* P7 — ÉDUCATIF ROSACÉE                                             */
   /* ================================================================ */
   .p7 { display: flex; flex-direction: column; }
-  .p7-top { padding: 80px 72px 48px; background: linear-gradient(160deg, var(--violet), var(--violet-dark)); }
+  .p7-top { padding: 100px 72px 48px; background: linear-gradient(160deg, var(--violet), var(--violet-dark)); }
   .p7-head { font-size: 76px; font-weight: 700; color: #fff; line-height: 1.08; letter-spacing: -0.02em; }
   .p7-head .it { font-size: 82px; color: #fff; }
   .p7-img { flex: 1; margin: 0 64px 64px; border-radius: 20px; background: url('file:///Users/papillard/code/mixt/mixt-social/images/rosacea.png') center/cover; overflow: hidden; }
@@ -208,7 +208,7 @@
   /* ================================================================ */
   /* P8 — CTA DIAGNOSTIC                                               */
   /* ================================================================ */
-  .p8 { background: linear-gradient(160deg, var(--violet), var(--violet-dark)); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 80px; }
+  .p8 { background: linear-gradient(160deg, var(--violet), var(--violet-dark)); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 100px 80px; }
   .p8-head { font-size: 80px; font-weight: 700; color: #fff; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 64px; }
   .p8-head .it { font-size: 86px; color: #fff; }
   .p8-cta { background: #fff; color: var(--deep); font-size: 40px; font-weight: 800; padding: 32px 72px; border-radius: 100px; }
@@ -219,7 +219,7 @@
   /* ================================================================ */
   .banner { background: linear-gradient(160deg, #361822, #1A0B10); }
   .banner-inner {
-    position: absolute; width: 3240px; height: 100%;
+    position: absolute; width: 3240px; height: 1350px;
     display: flex; align-items: center; justify-content: center;
   }
   .banner--l .banner-inner { left: 0; }
@@ -257,9 +257,9 @@
     <div class="p1-bottom" style="bottom:20px;left:20px;right:20px;"><div><div class="p1-name" style="font-size:25px;">Laetitia</div><div class="p1-detail" style="font-size:13px;">Hyperpigmentation</div></div><div class="p1-logo" style="font-size:16px;">mixt</div></div>
   </div>
 
-  <!-- GS2 — 76%. -->
+  <!-- GS2 — 76% -->
   <div class="post p2" style="padding:33px;background:var(--cream);">
-    <div class="p2-num" style="font-size:127px;color:var(--deep);">76%.</div>
+    <div class="p2-num" style="font-size:127px;color:var(--deep);">76%</div>
     <div class="p2-sub" style="font-size:17px;margin-top:16px;color:var(--deep);">de réduction des lésions quand le traitement est suivi et ajusté dans la durée.</div>
     <div class="p2-logo" style="bottom:20px;right:27px;font-size:15px;color:var(--deep);opacity:0.2;">mixt</div>
   </div>
@@ -301,7 +301,7 @@
 
   <!-- GM1 — Actif Acné -->
   <div class="post" style="background:#000;">
-    <div style="position:absolute;top:0;left:0;right:0;height:70%;background:url('../mixt-landing/images/acne-active.jpg') center/cover;"></div>
+    <div style="position:absolute;inset:0;background:url('../mixt-landing/images/acne-active.jpg') center center/cover;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
     <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:2;">
       <div style="font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:8px;">Acné</div>
@@ -323,9 +323,9 @@
 
   <!-- Row 3 -->
 
-  <!-- GS1 — 16M. -->
+  <!-- GS1 — 16M -->
   <div class="post p2" style="padding:33px;background:linear-gradient(160deg, var(--violet), var(--violet-dark));">
-    <div class="p2-num" style="font-size:127px;">16M.</div>
+    <div class="p2-num" style="font-size:127px;">16M</div>
     <div class="p2-sub" style="font-size:17px;margin-top:16px;">de Français vivent avec une condition de peau chronique. La plupart sans diagnostic précis.</div>
     <div class="p2-logo" style="bottom:20px;right:27px;font-size:15px;color:rgba(255,255,255,0.3);">mixt</div>
   </div>
@@ -351,7 +351,7 @@
 
   <!-- GM2 — Actif Rosacée -->
   <div class="post" style="background:#000;">
-    <div style="position:absolute;top:0;left:0;right:0;height:70%;background:url('../mixt-landing/images/rosacea-active.jpg') center/cover;"></div>
+    <div style="position:absolute;inset:0;background:url('../mixt-landing/images/rosacea-active.jpg') center center/cover;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
     <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:2;">
       <div style="font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:8px;">Rosacée</div>
@@ -363,7 +363,7 @@
 
   <!-- GM3 — Actif Hyperpigmentation -->
   <div class="post" style="background:#000;">
-    <div style="position:absolute;top:0;left:0;right:0;height:70%;background:url('../mixt-landing/images/hyperpigmentation-active.jpg') center/cover;"></div>
+    <div style="position:absolute;inset:0;background:url('../mixt-landing/images/hyperpigmentation-active.jpg') center center/cover;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
     <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:2;">
       <div style="font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:8px;">Hyperpigmentation</div>
@@ -432,17 +432,17 @@
       <div class="p1-badge p1-badge--l">Avant</div>
       <div class="p1-badge p1-badge--r">Après</div>
       <div class="p1-bottom">
-        <div><div class="p1-name">Laetitia</div><div class="p1-detail">Hyperpigmentation · 4 mois de traitement</div></div>
+        <div><div class="p1-name">Laetitia</div><div class="p1-detail">Hyperpigmentation</div></div>
         <div class="p1-logo">mixt</div>
       </div>
     </div>
   </div>
 
-  <!-- Post S2 — "76%." -->
+  <!-- Post S2 — "76%" -->
   <div>
-    <div class="label">Post S2 — "76%."</div>
+    <div class="label">Post S2 — "76%"</div>
     <div class="post p2" style="background:var(--cream);">
-      <div class="p2-num" style="color:var(--deep);">76%.</div>
+      <div class="p2-num" style="color:var(--deep);">76%</div>
       <div class="p2-sub" style="color:var(--deep);">de réduction des lésions quand le<br>traitement est suivi et ajusté<br>dans la durée.</div>
       <div class="p2-logo" style="color:var(--deep);opacity:0.2;">mixt</div>
     </div>
@@ -497,14 +497,13 @@
   <div>
     <div class="label">Post M1 — Actif Acné</div>
     <div class="post" style="background:#000;">
-      <div style="position:absolute;top:0;left:0;right:0;height:70%;background:url('../mixt-landing/images/acne-active.jpg') center/cover;"></div>
-      <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
-      <div style="position:absolute;top:64px;left:64px;font-family:'Fraunces',serif;font-size:44px;font-weight:500;font-variation-settings:'opsz' 144;color:#fff;z-index:2;">mixt</div>
-      <div style="position:absolute;bottom:72px;left:72px;right:72px;z-index:2;">
-        <div style="font-size:24px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:16px;">Acné</div>
-        <div class="it" style="font-size:42px;color:#fff;line-height:1.2;margin-bottom:16px;">Adapalène + Peroxyde de benzoyle</div>
-        <div style="font-size:36px;font-weight:700;color:#fff;margin-bottom:12px;">63% de réduction en 12 semaines</div>
-        <div style="height:8px;background:rgba(255,255,255,0.15);border-radius:4px;overflow:hidden;max-width:400px;"><div style="height:100%;width:63%;background:linear-gradient(90deg,var(--warm),var(--blush));border-radius:4px;"></div></div>
+      <div style="position:absolute;inset:0;background:url('../mixt-landing/images/acne-active.jpg') center center/cover;"></div>
+      <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 28%,rgba(0,0,0,0.4) 55%,transparent 75%);"></div>
+      <div style="position:absolute;bottom:100px;left:72px;right:72px;z-index:2;">
+        <div style="font-size:36px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:20px;">Acné</div>
+        <div class="it" style="font-size:56px;color:#fff;line-height:1.2;margin-bottom:20px;">Adapalène + Peroxyde de benzoyle</div>
+        <div style="font-size:48px;font-weight:700;color:#fff;margin-bottom:16px;">63% de réduction en 12 semaines</div>
+        <div style="height:10px;background:rgba(255,255,255,0.15);border-radius:5px;overflow:hidden;max-width:500px;"><div style="height:100%;width:63%;background:linear-gradient(90deg,var(--warm),var(--blush));border-radius:5px;"></div></div>
       </div>
     </div>
   </div>
@@ -514,8 +513,8 @@
     <div class="label">Téléconsult E — Deep bordeaux + photo iPhone</div>
     <div class="post v4e">
       <div class="v4e-left">
-        <div class="v4e-head"><strong>Médecin.</strong><br><strong>Pharmacien.</strong><br><strong>Suivi.</strong></div>
-        <div class="it" style="font-size:56px;color:rgba(255,255,255,0.85);margin-top:24px;">C'est Mixt.</div>
+        <div class="v4e-head" style="font-size:88px;"><strong>Médecin.</strong><br><strong>Pharmacien.</strong><br><strong>Suivi.</strong></div>
+        <div class="it" style="font-size:72px;color:rgba(255,255,255,0.85);margin-top:32px;">C'est Mixt.</div>
         <div class="v4e-logo">mixt</div>
       </div>
       <div class="phone">
@@ -526,12 +525,12 @@
 
   <!-- ROW 3 -->
 
-  <!-- Post S1 — "16M." -->
+  <!-- Post S1 — "16M" -->
   <div>
-    <div class="label">Post S1 — "16M."</div>
+    <div class="label">Post S1 — "16M"</div>
     <div class="post p2" style="background:linear-gradient(160deg, var(--violet), var(--violet-dark));">
-      <div class="p2-num">16M.</div>
-      <div class="p2-sub">de Français vivent avec une condition<br>de peau chronique. La plupart sans<br>diagnostic précis.</div>
+      <div class="p2-num">16M</div>
+      <div class="p2-sub">de Français vivent avec une condition de peau chronique. La plupart sans diagnostic précis.</div>
       <div class="p2-logo" style="color:rgba(255,255,255,0.3);">mixt</div>
     </div>
   </div>
@@ -542,11 +541,11 @@
     <div class="post" style="background:#000;">
       <div style="position:absolute;inset:0;background:url('../mixt-landing/images/lab-3.jpg') center/cover;"></div>
       <div style="position:absolute;bottom:0;left:0;right:0;height:50%;background:linear-gradient(transparent,rgba(245,230,218,0.97));"></div>
-      <div style="position:absolute;bottom:72px;left:72px;right:72px;z-index:2;">
+      <div style="position:absolute;bottom:90px;left:72px;right:72px;z-index:2;">
         <div style="font-size:76px;font-weight:700;color:var(--deep);line-height:1.08;letter-spacing:-0.02em;">Votre traitement n'existe pas en rayon.</div>
-        <div class="it" style="font-size:76px;color:var(--deep);line-height:1.08;letter-spacing:-0.02em;margin-top:8px;">Il est fabriqué pour vous, sur ordonnance.</div>
+        <div class="it" style="font-size:76px;color:var(--deep);line-height:1.08;letter-spacing:-0.02em;margin-top:28px;">Il est fabriqué pour vous, sur ordonnance.</div>
       </div>
-      <div style="position:absolute;bottom:72px;right:80px;font-family:'Fraunces',serif;font-size:44px;font-weight:500;font-variation-settings:'opsz' 144;color:var(--deep);opacity:0.3;z-index:2;">mixt</div>
+      <div style="position:absolute;bottom:90px;right:80px;font-family:'Fraunces',serif;font-size:44px;font-weight:500;font-variation-settings:'opsz' 144;color:var(--deep);opacity:0.3;z-index:2;">mixt</div>
     </div>
   </div>
 
@@ -554,7 +553,7 @@
   <div>
     <div class="label">Post 8 — CTA Diagnostic</div>
     <div class="post p8">
-      <div class="p8-head">Faites votre<br><span class="it" style="font-size:140px;">bilan peau.</span></div>
+      <div class="p8-head" style="font-size:100px;">Faites votre<br><span class="it" style="font-size:160px;display:inline-block;margin-top:16px;">bilan peau.</span></div>
       <div class="p8-cta">Commencer →</div>
       <div class="p8-logo">mixt</div>
     </div>
@@ -566,14 +565,13 @@
   <div>
     <div class="label">Post M2 — Actif Rosacée</div>
     <div class="post" style="background:#000;">
-      <div style="position:absolute;top:0;left:0;right:0;height:70%;background:url('../mixt-landing/images/rosacea-active.jpg') center/cover;"></div>
-      <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
-      <div style="position:absolute;top:64px;left:64px;font-family:'Fraunces',serif;font-size:44px;font-weight:500;font-variation-settings:'opsz' 144;color:#fff;z-index:2;">mixt</div>
-      <div style="position:absolute;bottom:72px;left:72px;right:72px;z-index:2;">
-        <div style="font-size:24px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:16px;">Rosacée</div>
-        <div class="it" style="font-size:42px;color:#fff;line-height:1.2;margin-bottom:16px;">Ivermectine 1%</div>
-        <div style="font-size:36px;font-weight:700;color:#fff;margin-bottom:12px;">72% de réduction en 16 semaines</div>
-        <div style="height:8px;background:rgba(255,255,255,0.15);border-radius:4px;overflow:hidden;max-width:400px;"><div style="height:100%;width:72%;background:linear-gradient(90deg,var(--warm),var(--blush));border-radius:4px;"></div></div>
+      <div style="position:absolute;inset:0;background:url('../mixt-landing/images/rosacea-active.jpg') center center/cover;"></div>
+      <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 28%,rgba(0,0,0,0.4) 55%,transparent 75%);"></div>
+      <div style="position:absolute;bottom:100px;left:72px;right:72px;z-index:2;">
+        <div style="font-size:36px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:20px;">Rosacée</div>
+        <div class="it" style="font-size:56px;color:#fff;line-height:1.2;margin-bottom:20px;">Ivermectine 1%</div>
+        <div style="font-size:48px;font-weight:700;color:#fff;margin-bottom:16px;">72% de réduction en 16 semaines</div>
+        <div style="height:10px;background:rgba(255,255,255,0.15);border-radius:5px;overflow:hidden;max-width:500px;"><div style="height:100%;width:72%;background:linear-gradient(90deg,var(--warm),var(--blush));border-radius:5px;"></div></div>
       </div>
     </div>
   </div>
@@ -582,14 +580,13 @@
   <div>
     <div class="label">Post M3 — Actif Hyperpigmentation</div>
     <div class="post" style="background:#000;">
-      <div style="position:absolute;top:0;left:0;right:0;height:70%;background:url('../mixt-landing/images/hyperpigmentation-active.jpg') center/cover;"></div>
-      <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
-      <div style="position:absolute;top:64px;left:64px;font-family:'Fraunces',serif;font-size:44px;font-weight:500;font-variation-settings:'opsz' 144;color:#fff;z-index:2;">mixt</div>
-      <div style="position:absolute;bottom:72px;left:72px;right:72px;z-index:2;">
-        <div style="font-size:24px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:16px;">Hyperpigmentation</div>
-        <div class="it" style="font-size:38px;color:#fff;line-height:1.2;margin-bottom:16px;">Triple combinaison HQ + Trétinoïne + Fluocinolone</div>
-        <div style="font-size:36px;font-weight:700;color:#fff;margin-bottom:12px;">61% de réduction en 8-12 semaines</div>
-        <div style="height:8px;background:rgba(255,255,255,0.15);border-radius:4px;overflow:hidden;max-width:400px;"><div style="height:100%;width:61%;background:linear-gradient(90deg,var(--cream),#fff);border-radius:4px;"></div></div>
+      <div style="position:absolute;inset:0;background:url('../mixt-landing/images/hyperpigmentation-active.jpg') center center/cover;"></div>
+      <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 28%,rgba(0,0,0,0.4) 55%,transparent 75%);"></div>
+      <div style="position:absolute;bottom:100px;left:72px;right:72px;z-index:2;">
+        <div style="font-size:36px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:20px;">Hyperpigmentation</div>
+        <div class="it" style="font-size:50px;color:#fff;line-height:1.2;margin-bottom:20px;">Triple combinaison HQ + Trétinoïne + Fluocinolone</div>
+        <div style="font-size:48px;font-weight:700;color:#fff;margin-bottom:16px;">61% de réduction en 8-12 semaines</div>
+        <div style="height:10px;background:rgba(255,255,255,0.15);border-radius:5px;overflow:hidden;max-width:500px;"><div style="height:100%;width:61%;background:linear-gradient(90deg,var(--cream),#fff);border-radius:5px;"></div></div>
       </div>
     </div>
   </div>
@@ -631,5 +628,30 @@
   </div>
 
 </div>
+
+<!-- ==================== BANNER — 3 posts séparés pour screenshot ==================== -->
+<!-- Poste dans l'ordre : 1 → 2 → 3. Grille affiche : [1][2][3] -->
+
+<div class="label" style="max-width:1080px;margin:80px auto 12px;">▶ Poste 1er — GAUCHE dans la grille</div>
+<div style="width:1080px;height:1350px;margin:0 auto 40px;position:relative;overflow:hidden;">
+  <div style="position:absolute;top:0;left:0;width:3240px;height:1350px;background:linear-gradient(160deg, #361822, #1A0B10);display:flex;align-items:center;justify-content:center;">
+    <span style="font-family:'Fraunces',serif;font-size:1400px;font-weight:500;color:#fff;font-variation-settings:'opsz' 144;letter-spacing:0.06em;line-height:1;white-space:nowrap;">mixt</span>
+  </div>
+</div>
+
+<div class="label" style="max-width:1080px;margin:0 auto 12px;">▶ Poste 2ème — CENTRE dans la grille</div>
+<div style="width:1080px;height:1350px;margin:0 auto 40px;position:relative;overflow:hidden;">
+  <div style="position:absolute;top:0;left:-1080px;width:3240px;height:1350px;background:linear-gradient(160deg, #361822, #1A0B10);display:flex;align-items:center;justify-content:center;">
+    <span style="font-family:'Fraunces',serif;font-size:1400px;font-weight:500;color:#fff;font-variation-settings:'opsz' 144;letter-spacing:0.06em;line-height:1;white-space:nowrap;">mixt</span>
+  </div>
+</div>
+
+<div class="label" style="max-width:1080px;margin:0 auto 12px;">▶ Poste 3ème — DROITE dans la grille</div>
+<div style="width:1080px;height:1350px;margin:0 auto;position:relative;overflow:hidden;">
+  <div style="position:absolute;top:0;left:-2160px;width:3240px;height:1350px;background:linear-gradient(160deg, #361822, #1A0B10);display:flex;align-items:center;justify-content:center;">
+    <span style="font-family:'Fraunces',serif;font-size:1400px;font-weight:500;color:#fff;font-variation-settings:'opsz' 144;letter-spacing:0.06em;line-height:1;white-space:nowrap;">mixt</span>
+  </div>
+</div>
+
 </body>
 </html>
