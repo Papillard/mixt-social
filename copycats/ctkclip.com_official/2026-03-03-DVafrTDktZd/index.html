@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixt — Hyperpigmentation Trend Carousel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../brand/brand.css">
+<link rel="stylesheet" href="../../../brand/animations.css">
+<link rel="stylesheet" href="../../../carousels/carousel.css">
+<style>
+  body {
+    background: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  /* ============================================
+     SLIDE 1 — Cover: photo + stat
+     ============================================ */
+  .s1 {
+    background: #000;
+  }
+  .s1-photo {
+    position: absolute;
+    inset: 0;
+    background: url('../../../images/conditions/hyperpigmentation.jpg') center/cover;
+  }
+  .s1-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      0deg,
+      rgba(54,24,34,0.95) 0%,
+      rgba(54,24,34,0.7) 35%,
+      rgba(0,0,0,0.15) 65%,
+      transparent 100%
+    );
+  }
+  .s1-badge {
+    position: absolute;
+    top: 64px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 26px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    padding: 12px 36px;
+    border-radius: 100px;
+  }
+  /* Override pulse transform-origin for centered badge */
+  .s1-badge.anim-pulse {
+    transform-origin: center center;
+    animation: pulseBadge 2s ease-in-out infinite;
+  }
+  @keyframes pulseBadge {
+    0%, 100% {
+      transform: translateX(-50%) scale(1);
+      filter: drop-shadow(0 0 0 transparent);
+    }
+    50% {
+      transform: translateX(-50%) scale(1.05);
+      filter: drop-shadow(0 4px 20px rgba(212, 160, 138, 0.35));
+    }
+  }
+  .s1-content {
+    position: absolute;
+    bottom: 80px;
+    left: 80px;
+    right: 80px;
+    text-align: center;
+  }
+  .s1-stat {
+    font-size: 180px;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 12px;
+  }
+  .s1-stat span {
+    font-size: 100px;
+    vertical-align: super;
+    color: var(--blush);
+  }
+  .s1-headline {
+    font-size: 64px;
+    font-weight: 800;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    margin-bottom: 24px;
+  }
+  .s1-sub {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 36px;
+    color: rgba(255,255,255,0.5);
+  }
+  .s1-logo {
+    position: absolute;
+    bottom: 64px;
+    right: 72px;
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 144;
+    font-size: 40px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.2);
+  }
+
+  /* ============================================
+     SLIDE 2 — Google Trends data
+     ============================================ */
+  .s2 {
+    background: linear-gradient(180deg, #1A0B10, #361822);
+    display: flex;
+    flex-direction: column;
+    padding: 92px 80px 80px;
+  }
+  .s2-brand {
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--blush);
+    margin-bottom: 20px;
+  }
+  .s2-headline {
+    font-size: 64px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin-bottom: 48px;
+  }
+  .s2-headline em {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 68px;
+  }
+
+  /* Search bar mockup */
+  .s2-searchbar {
+    background: #fff;
+    border-radius: 40px;
+    padding: 20px 36px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .s2-searchbar svg {
+    width: 28px;
+    height: 28px;
+    color: #9A8A80;
+    flex-shrink: 0;
+  }
+  .s2-searchbar span {
+    font-size: 28px;
+    color: #9A8A80;
+  }
+
+  /* Search results list */
+  .s2-results {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    padding: 16px 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .s2-row {
+    display: flex;
+    align-items: center;
+    padding: 22px 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .s2-row:last-child {
+    border-bottom: none;
+  }
+  .s2-query {
+    flex: 1;
+    font-size: 32px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.75);
+  }
+  .s2-growth {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--blush);
+    white-space: nowrap;
+  }
+
+  .s2-source {
+    font-size: 24px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.3);
+    text-align: center;
+    margin-top: 28px;
+  }
+
+  .s2-footer {
+    margin-top: auto;
+    padding-top: 40px;
+  }
+  .s2-footer p {
+    font-size: 30px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.45;
+    text-align: center;
+  }
+  .s2-footer strong {
+    color: #fff;
+    font-weight: 700;
+  }
+  .s2-logo {
+    position: absolute;
+    bottom: 64px;
+    right: 72px;
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 144;
+    font-size: 40px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.15);
+  }
+</style>
+</head>
+<body>
+
+<div class="ig-phone">
+  <div class="ig-header">
+    <div class="ig-avatar">m</div>
+    <span class="ig-username">mixt.care</span>
+    <span class="ig-dots">•••</span>
+  </div>
+
+  <div class="ig-carousel" id="carousel">
+    <div class="ig-counter" style="display:none"><span id="counter-current">1</span>/2</div>
+    <button class="ig-nav ig-nav--prev" id="prev" disabled style="display:none">‹</button>
+    <button class="ig-nav ig-nav--next" id="next" style="display:none">›</button>
+
+    <div class="ig-track" id="track">
+
+      <!-- SLIDE 1 — Cover photo + stat -->
+      <div class="ig-slide">
+        <div class="post s1">
+          <div class="s1-photo anim-ken-burns"></div>
+          <div class="s1-gradient"></div>
+          <div class="magnify-glass" style="--from-x:25%; --from-y:28%; --to-x:55%; --to-y:22%; --img: url('../../../images/conditions/hyperpigmentation.jpg');"></div>
+          <div class="s1-badge anim-pulse">Tendance</div>
+          <div class="s1-content anim-fade-up">
+            <div class="s1-stat" style="--i:0" data-count-target="350" data-prefix="+" data-suffix="% ↑">+0% ↑</div>
+            <div class="s1-headline" style="--i:1">De recherches sur l'hyperpigmentation</div>
+            <div class="s1-sub" style="--i:2">Au-delà du teint unifiant</div>
+          </div>
+          <div class="s1-logo">mixt</div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 — Google Trends data -->
+      <div class="ig-slide">
+        <div class="post s2">
+          <div class="s2-brand">mixt.care</div>
+          <div class="s2-headline anim-fade-up">
+            <span style="--i:0">Un signal fort : <em>l'hyperpigmentation</em> explose sur Google</span>
+          </div>
+
+          <div class="s2-searchbar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span>hyperpigmentation…</span>
+          </div>
+
+          <div class="s2-results anim-fade-up">
+            <div class="s2-row" style="--i:0">
+              <span class="s2-query">qu'est-ce que l'hyperpigmentation</span>
+              <span class="s2-growth" data-count-target="80" data-prefix="↑ " data-suffix=" %">↑ 0 %</span>
+            </div>
+            <div class="s2-row" style="--i:1">
+              <span class="s2-query">enlever les taches du visage</span>
+              <span class="s2-growth" data-count-target="350" data-prefix="↑ " data-suffix=" %">↑ 0 %</span>
+            </div>
+            <div class="s2-row" style="--i:2">
+              <span class="s2-query">traitement hyperpigmentation</span>
+              <span class="s2-growth" data-count-target="160" data-prefix="↑ " data-suffix=" %">↑ 0 %</span>
+            </div>
+            <div class="s2-row" style="--i:3">
+              <span class="s2-query">acide tranexamique hyperpigmentation</span>
+              <span class="s2-growth" data-count-target="320" data-prefix="↑ " data-suffix=" %">↑ 0 %</span>
+            </div>
+            <div class="s2-row" style="--i:4">
+              <span class="s2-query">niacinamide</span>
+              <span class="s2-growth" data-count-target="190" data-prefix="↑ " data-suffix=" %">↑ 0 %</span>
+            </div>
+          </div>
+
+          <div class="s2-source">Source : Google Trends (2025)</div>
+
+          <div class="s2-footer">
+            <p>Le marché passe <strong>du teint unifiant instantané au traitement de fond.</strong><br>Les patients cherchent des actifs, des causes, des solutions médicales.</p>
+          </div>
+          <div class="s2-logo">mixt</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="ig-indicators" id="dots">
+    <div class="ig-dot active"></div>
+    <div class="ig-dot"></div>
+  </div>
+
+  <div class="ig-actions">
+    <span class="ig-action">♡</span>
+    <span class="ig-action">💬</span>
+    <span class="ig-action">↗</span>
+    <span class="ig-action ig-action--save">☆</span>
+  </div>
+
+  <div class="ig-caption">
+    <strong>mixt.care</strong> +350% de recherches sur l'hyperpigmentation. Les patients ne cherchent plus à masquer — ils veulent comprendre et traiter. 🎯<br>#hyperpigmentation #dermatologie #skincare #mixt
+  </div>
+</div>
+
+<div class="kb-hint">
+  <kbd>←</kbd> <kbd>→</kbd> pour naviguer &nbsp;·&nbsp; cliquer les flèches ou swiper
+</div>
+
+<script src="../../../brand/animations.js"></script>
+<script src="../../../carousels/carousel.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixt — Before/After Animation Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../brand/brand.css">
+<link rel="stylesheet" href="../../brand/animations.css">
+<style>
+  body {
+    background: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  .demo-frame {
+    width: 420px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.6);
+    position: relative;
+  }
+
+  .demo-frame .anim-before-after {
+    transform-origin: top left;
+    transform: scale(calc(420 / 1080));
+  }
+
+  .logo {
+    position: absolute;
+    bottom: 52px;
+    right: 72px;
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 144;
+    font-size: 44px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.3);
+    z-index: 10;
+  }
+
+  .title-overlay {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    z-index: 10;
+  }
+
+  .title-overlay h1 {
+    font-size: 56px;
+    font-weight: 800;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-shadow: 0 2px 16px rgba(0,0,0,0.5);
+  }
+
+  .kb-hint {
+    margin-top: 24px;
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-frame">
+  <div class="anim-before-after">
+    <img src="../../images/before-after/laetitia-before.png" class="layer-before" alt="Avant">
+    <div class="layer-after">
+      <img src="../../images/before-after/laetitia-after.png" alt="Après">
+    </div>
+    <div class="slider-line">
+      <div class="slider-handle"></div>
+    </div>
+    <div class="title-overlay">
+      <h1>Résultat à 3 mois</h1>
+    </div>
+    <span class="ba-label ba-label--before">Avant</span>
+    <span class="ba-label ba-label--after">Après</span>
+    <div class="logo">mixt</div>
+  </div>
+</div>
+
+<div class="kb-hint">
+  Animation auto — screen-record 6-8s pour export MP4
+</div>
+
+</body>
+</html>

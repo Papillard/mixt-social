@@ -7,27 +7,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../brand/brand.css">
 <style>
-  :root {
-    --deep: #361822;
-    --rich: #6B3D32;
-    --warm: #B07460;
-    --violet: #5E3A6E;
-    --violet-dark: #462858;
-    --blush: #D4A08A;
-    --cream: #F5E6DA;
-    --base: #FFF8F2;
-    --accent: #C85A4A;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background: #fff; padding: 40px; font-family: 'Geist', sans-serif; }
+  body { background: #fff; padding: 40px; }
   .label { font-size: 12px; font-weight: 700; color: #444; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 12px; }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; max-width: 1100px; margin: 0 auto 120px; }
   .singles { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 80px; }
   .post { width: 1080px; height: 1350px; position: relative; overflow: hidden; }
   .grid .post { width: 100%; height: auto; aspect-ratio: 4/5; }
-
-  .it { font-family: 'Newsreader', serif; font-style: italic; font-weight: 500; }
 
   /* ================================================================ */
   /* P1 — AVANT/APRÈS LAETITIA                                        */
@@ -35,8 +22,8 @@
   .p1 { background: #000; }
   .p1-photos { position: absolute; inset: 0; display: flex; }
   .p1-half { flex: 1; background-size: cover; background-position: center 15%; }
-  .p1-half--l { background-image: url('file:///Users/papillard/code/mixt/mixt-social/images/laetitia-before.png'); }
-  .p1-half--r { background-image: url('file:///Users/papillard/code/mixt/mixt-social/images/laetitia-after.png'); }
+  .p1-half--l { background-image: url('../images/before-after/laetitia-before.png'); }
+  .p1-half--r { background-image: url('../images/before-after/laetitia-after.png'); }
   .p1-divider { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 6px; height: 100%; background: #fff; z-index: 3; }
   .p1-badge { position: absolute; top: 64px; z-index: 5; background: #fff; color: var(--deep); font-size: 32px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; padding: 16px 40px; border-radius: 8px; }
   .p1-badge--l { left: 64px; }
@@ -62,7 +49,7 @@
   .p3-top { padding: 100px 72px 48px; }
   .p3-head { font-size: 84px; font-weight: 700; color: var(--deep); line-height: 1.08; letter-spacing: -0.02em; }
   .p3-head .it { font-size: 90px; color: var(--deep); }
-  .p3-img { flex: 1; margin: 0 64px 64px; border-radius: 20px; background: url('file:///Users/papillard/code/mixt/mixt-social/images/hyperpigmentation.jpg') center/cover; }
+  .p3-img { flex: 1; margin: 0 64px 64px; border-radius: 20px; background: url('../images/conditions/hyperpigmentation.jpg') center/cover; }
 
   /* ================================================================ */
   /* SHARED PHONE + DASHBOARD                                          */
@@ -103,8 +90,8 @@
     flex: 1; aspect-ratio: 1; border-radius: 14px; overflow: hidden;
     position: relative; background-size: cover; background-position: center 15%;
   }
-  .dash-photo--before { background-image: url('file:///Users/papillard/code/mixt/mixt-social/images/laetitia-before.png'); }
-  .dash-photo--after { background-image: url('file:///Users/papillard/code/mixt/mixt-social/images/laetitia-after.png'); }
+  .dash-photo--before { background-image: url('../images/before-after/laetitia-before.png'); }
+  .dash-photo--after { background-image: url('../images/before-after/laetitia-after.png'); }
   .dash-photo-ov {
     position: absolute; bottom: 0; left: 0; right: 0;
     padding: 10px; background: linear-gradient(transparent, rgba(0,0,0,0.7));
@@ -148,8 +135,6 @@
   .v4a-logo { font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: var(--blush); opacity: 0.4; margin-top: 40px; }
   .v4a .phone { box-shadow: 0 32px 80px rgba(0,0,0,0.5); }
 
-  /* TÉLÉCONSULTATION VARIANTS (avec image besthabee-consult-initial.jpeg) */
-
   /* E — Deep bordeaux + image teleconsult */
   .v4e { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; align-items: center; padding: 90px 72px; gap: 56px; }
   .v4e-left { flex: 1; }
@@ -157,7 +142,7 @@
   .v4e-head .it { font-size: 78px; color: #fff; }
   .v4e-logo { font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: var(--blush); opacity: 0.4; margin-top: 40px; }
   .v4e .phone { box-shadow: 0 32px 80px rgba(0,0,0,0.5); }
-  .v4e .phone-screen-img { position: absolute; inset: 0; border-radius: 44px; overflow: hidden; background: url('../mixt-landing/images/besthabee-consult-initial.jpeg') center/cover; }
+  .v4e .phone-screen-img { position: absolute; inset: 0; border-radius: 44px; overflow: hidden; background: url('../images/brand/besthabee-consult-initial.jpeg') center/cover; }
 
   /* D — Bold split: deep left, cream right */
   .v4d { display: flex; }
@@ -179,7 +164,7 @@
   /* P5 — PRÉPARATION MAGISTRALE                                       */
   /* ================================================================ */
   .p5 { background: var(--violet-dark); display: flex; flex-direction: column; }
-  .p5-img { height: 742px; flex-shrink: 0; background: url('file:///Users/papillard/code/mixt/mixt-social/images/prep.png') center/cover; position: relative; }
+  .p5-img { height: 742px; flex-shrink: 0; background: url('../images/brand/prep.png') center/cover; position: relative; }
   .p5-img-logo { position: absolute; top: 64px; left: 64px; font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: #fff; }
   .p5-bottom { flex: 1; display: flex; align-items: center; padding: 48px 72px; background: linear-gradient(160deg, var(--violet), var(--violet-dark)); }
   .p5-head { font-size: 64px; font-weight: 700; color: #fff; line-height: 1.12; letter-spacing: -0.02em; }
@@ -189,7 +174,7 @@
   /* P6 — FOUNDER LAETITIA                                             */
   /* ================================================================ */
   .p6 { background: #000; }
-  .p6-photo { position: absolute; inset: 0; background: url('file:///Users/papillard/code/mixt/mixt-social/images/laetitia-after.png') center 10%/cover; }
+  .p6-photo { position: absolute; inset: 0; background: url('../images/before-after/laetitia-after.png') center 10%/cover; }
   .p6-grad { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.5) 35%, transparent 60%); }
   .p6-content { position: absolute; bottom: 72px; left: 72px; right: 72px; z-index: 2; }
   .p6-quote { font-size: 72px; font-weight: 800; color: #fff; line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 24px; }
@@ -203,7 +188,7 @@
   .p7-top { padding: 100px 72px 48px; background: linear-gradient(160deg, var(--violet), var(--violet-dark)); }
   .p7-head { font-size: 76px; font-weight: 700; color: #fff; line-height: 1.08; letter-spacing: -0.02em; }
   .p7-head .it { font-size: 82px; color: #fff; }
-  .p7-img { flex: 1; margin: 0 64px 64px; border-radius: 20px; background: url('file:///Users/papillard/code/mixt/mixt-social/images/rosacea.png') center/cover; overflow: hidden; }
+  .p7-img { flex: 1; margin: 0 64px 64px; border-radius: 20px; background: url('../images/conditions/rosacea.png') center/cover; overflow: hidden; }
 
   /* ================================================================ */
   /* P8 — CTA DIAGNOSTIC                                               */
@@ -301,7 +286,7 @@
 
   <!-- GM1 — Actif Acné -->
   <div class="post" style="background:#000;">
-    <div style="position:absolute;inset:0;background:url('../mixt-landing/images/acne-active.jpg') center center/cover;"></div>
+    <div style="position:absolute;inset:0;background:url('../images/conditions/acne-active.jpg') center center/cover;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
     <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:2;">
       <div style="font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:8px;">Acné</div>
@@ -332,7 +317,7 @@
 
   <!-- G5 — Lab magistral -->
   <div class="post" style="background:#000;">
-    <div style="position:absolute;inset:0;background:url('../mixt-landing/images/lab-3.jpg') center/cover;"></div>
+    <div style="position:absolute;inset:0;background:url('../images/brand/lab-3.jpg') center/cover;"></div>
     <div style="position:absolute;bottom:0;left:0;right:0;height:50%;background:linear-gradient(transparent,rgba(245,230,218,0.97));"></div>
     <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:2;">
       <div style="font-size:25px;font-weight:700;color:var(--deep);line-height:1.1;">Votre traitement n'existe pas en rayon.</div>
@@ -351,7 +336,7 @@
 
   <!-- GM2 — Actif Rosacée -->
   <div class="post" style="background:#000;">
-    <div style="position:absolute;inset:0;background:url('../mixt-landing/images/rosacea-active.jpg') center center/cover;"></div>
+    <div style="position:absolute;inset:0;background:url('../images/conditions/rosacea-active.jpg') center center/cover;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
     <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:2;">
       <div style="font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:8px;">Rosacée</div>
@@ -363,7 +348,7 @@
 
   <!-- GM3 — Actif Hyperpigmentation -->
   <div class="post" style="background:#000;">
-    <div style="position:absolute;inset:0;background:url('../mixt-landing/images/hyperpigmentation-active.jpg') center center/cover;"></div>
+    <div style="position:absolute;inset:0;background:url('../images/conditions/hyperpigmentation-active.jpg') center center/cover;"></div>
     <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 30%,rgba(0,0,0,0.4) 60%,transparent 80%);"></div>
     <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:2;">
       <div style="font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:8px;">Hyperpigmentation</div>
@@ -497,7 +482,7 @@
   <div>
     <div class="label">Post M1 — Actif Acné</div>
     <div class="post" style="background:#000;">
-      <div style="position:absolute;inset:0;background:url('../mixt-landing/images/acne-active.jpg') center center/cover;"></div>
+      <div style="position:absolute;inset:0;background:url('../images/conditions/acne-active.jpg') center center/cover;"></div>
       <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 28%,rgba(0,0,0,0.4) 55%,transparent 75%);"></div>
       <div style="position:absolute;bottom:100px;left:72px;right:72px;z-index:2;">
         <div style="font-size:36px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:20px;">Acné</div>
@@ -539,7 +524,7 @@
   <div>
     <div class="label">Post 5 — Préparation magistrale</div>
     <div class="post" style="background:#000;">
-      <div style="position:absolute;inset:0;background:url('../mixt-landing/images/lab-3.jpg') center/cover;"></div>
+      <div style="position:absolute;inset:0;background:url('../images/brand/lab-3.jpg') center/cover;"></div>
       <div style="position:absolute;bottom:0;left:0;right:0;height:50%;background:linear-gradient(transparent,rgba(245,230,218,0.97));"></div>
       <div style="position:absolute;bottom:90px;left:72px;right:72px;z-index:2;">
         <div style="font-size:76px;font-weight:700;color:var(--deep);line-height:1.08;letter-spacing:-0.02em;">Votre traitement n'existe pas en rayon.</div>
@@ -565,7 +550,7 @@
   <div>
     <div class="label">Post M2 — Actif Rosacée</div>
     <div class="post" style="background:#000;">
-      <div style="position:absolute;inset:0;background:url('../mixt-landing/images/rosacea-active.jpg') center center/cover;"></div>
+      <div style="position:absolute;inset:0;background:url('../images/conditions/rosacea-active.jpg') center center/cover;"></div>
       <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 28%,rgba(0,0,0,0.4) 55%,transparent 75%);"></div>
       <div style="position:absolute;bottom:100px;left:72px;right:72px;z-index:2;">
         <div style="font-size:36px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:20px;">Rosacée</div>
@@ -580,7 +565,7 @@
   <div>
     <div class="label">Post M3 — Actif Hyperpigmentation</div>
     <div class="post" style="background:#000;">
-      <div style="position:absolute;inset:0;background:url('../mixt-landing/images/hyperpigmentation-active.jpg') center center/cover;"></div>
+      <div style="position:absolute;inset:0;background:url('../images/conditions/hyperpigmentation-active.jpg') center center/cover;"></div>
       <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,1) 0%,rgba(0,0,0,0.95) 28%,rgba(0,0,0,0.4) 55%,transparent 75%);"></div>
       <div style="position:absolute;bottom:100px;left:72px;right:72px;z-index:2;">
         <div style="font-size:36px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--accent);margin-bottom:20px;">Hyperpigmentation</div>

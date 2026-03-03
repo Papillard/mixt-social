@@ -1,0 +1,267 @@
+/* ============================================
+   Mixt — CSS Animations Library
+   Reusable animation classes for IG posts
+   ============================================ */
+
+/* ============================================
+   1. KEN BURNS — slow zoom on background image
+   Usage: add .anim-ken-burns to any element with background-image
+   ============================================ */
+.anim-ken-burns {
+  animation: kenBurns 6s ease-in-out alternate infinite;
+}
+
+@keyframes kenBurns {
+  from { transform: scale(1); }
+  to   { transform: scale(1.12); }
+}
+
+/* ============================================
+   2. FADE-UP STAGGER — children appear one by one
+   Usage: add .anim-fade-up to parent, set --i on each child
+   e.g. <div class="anim-fade-up">
+          <h1 style="--i:0">...</h1>
+          <p style="--i:1">...</p>
+        </div>
+   ============================================ */
+.anim-fade-up > * {
+  opacity: 0;
+  transform: translateY(24px);
+  animation: fadeUp 0.6s ease-out forwards;
+  animation-delay: calc(var(--i, 0) * 0.15s);
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================
+   3. PULSE — subtle scale + shadow pulse
+   Usage: add .anim-pulse to badges, CTAs, stats
+   ============================================ */
+.anim-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  50% {
+    transform: scale(1.05);
+    filter: drop-shadow(0 4px 20px rgba(212, 160, 138, 0.35));
+  }
+}
+
+/* ============================================
+   4. COUNT-UP — animated counter (JS-driven)
+   Styles only — see animations.js for logic
+   ============================================ */
+[data-count-target] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================
+   5. MAGNIFYING GLASS — floating loupe over photo
+   Usage:
+   <div class="photo-container" style="position:relative; overflow:hidden;">
+     <div class="magnify-glass"
+       style="--from-x:30%; --from-y:40%; --to-x:60%; --to-y:35%;
+              --img: url('photo.jpg');">
+     </div>
+   </div>
+   JS (animations.js) creates .magnify-inner automatically and
+   syncs its position each frame for a true 2.5× zoom effect.
+   ============================================ */
+.magnify-glass {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 8px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  z-index: 10;
+  pointer-events: none;
+  animation: magnifyMove 5s ease-in-out alternate infinite;
+  left: var(--from-x, 30%);
+  top: var(--from-y, 40%);
+}
+
+/* Inner zoomed image — positioned by JS */
+.magnify-inner {
+  position: absolute;
+  width: 2700px;  /* 1080 × 2.5 */
+  height: 3375px; /* 1350 × 2.5 */
+  background-size: cover;
+  pointer-events: none;
+}
+
+/* Shine / highlight on glass */
+.magnify-glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.25) 0%, transparent 50%);
+  z-index: 1;
+}
+
+@keyframes magnifyMove {
+  from {
+    left: var(--from-x, 30%);
+    top: var(--from-y, 40%);
+  }
+  to {
+    left: var(--to-x, 60%);
+    top: var(--to-y, 35%);
+  }
+}
+
+/* ============================================
+   6. BEFORE/AFTER SLIDER — auto-animated reveal
+   Usage:
+   <div class="anim-before-after">
+     <img src="before.jpg" class="layer-before">
+     <div class="layer-after">
+       <img src="after.jpg">
+     </div>
+     <div class="slider-line">
+       <div class="slider-handle"></div>
+     </div>
+     <span class="ba-label ba-label--before">Avant</span>
+     <span class="ba-label ba-label--after">Après</span>
+   </div>
+   ============================================ */
+.anim-before-after {
+  position: relative;
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+}
+
+.anim-before-after .layer-before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.anim-before-after .layer-after {
+  position: absolute;
+  inset: 0;
+  animation: baClip 4s ease-in-out alternate infinite;
+}
+
+.anim-before-after .layer-after img {
+  width: 1080px;
+  height: 1350px;
+  object-fit: cover;
+}
+
+@keyframes baClip {
+  from { clip-path: inset(0 0 0 30%); }
+  to   { clip-path: inset(0 0 0 70%); }
+}
+
+/* Slider line */
+.anim-before-after .slider-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  z-index: 5;
+  animation: baLine 4s ease-in-out alternate infinite;
+}
+
+@keyframes baLine {
+  from { left: 30%; }
+  to   { left: 70%; }
+}
+
+/* Slider handle */
+.slider-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Handle arrows */
+.slider-handle::before {
+  content: '◂ ▸';
+  font-size: 10px;
+  color: #666;
+  letter-spacing: 2px;
+}
+
+/* Labels */
+.ba-label {
+  position: absolute;
+  bottom: 80px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 10px 28px;
+  border-radius: 100px;
+  z-index: 6;
+}
+
+.ba-label--before {
+  left: 60px;
+}
+
+.ba-label--after {
+  right: 60px;
+}
+
+/* ============================================
+   7. FLOAT & ROTATE — floating ingredients
+   Usage: add .anim-float to elements, use --i for stagger
+   Variants: .anim-float--slow (8s), .anim-float--fast (3s)
+   ============================================ */
+.anim-float {
+  animation: float 5s ease-in-out alternate infinite;
+  animation-delay: calc(var(--i, 0) * 0.6s);
+}
+
+.anim-float--slow {
+  animation-duration: 8s;
+}
+
+.anim-float--fast {
+  animation-duration: 3s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-8px) rotate(3deg);
+    opacity: 1;
+  }
+}

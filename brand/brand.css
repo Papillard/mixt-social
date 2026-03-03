@@ -1,0 +1,81 @@
+/* ============================================
+   Mixt — Brand CSS
+   Shared variables, reset, fonts, helpers
+   ============================================ */
+
+/* Google Fonts are loaded via <link> in each HTML file */
+
+:root {
+  --deep: #361822;
+  --deep-hover: #2B1018;
+  --rich: #6B3D32;
+  --warm: #B07460;
+  --violet: #5E3A6E;
+  --violet-dark: #462858;
+  --violet-light: #C0A8CC;
+  --violet-bg: #F0EAF4;
+  --blush: #D4A08A;
+  --cream: #F5E6DA;
+  --base: #FFF8F2;
+  --accent: #C85A4A;
+  --text: #1A1210;
+  --text-2: #6B5B52;
+  --text-3: #9A8A80;
+  --border: rgba(0,0,0,0.06);
+  --r: 6px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Geist', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================
+   Helpers
+   ============================================ */
+
+.it {
+  font-family: 'Newsreader', serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.logo-tr {
+  position: absolute;
+  top: 48px;
+  right: 60px;
+  font-family: 'Fraunces', serif;
+  font-variation-settings: 'opsz' 144;
+  font-size: 40px;
+  font-weight: 500;
+  z-index: 10;
+}
+.logo-tr--light { color: rgba(255,255,255,0.3); }
+.logo-tr--dark { color: rgba(54,24,34,0.18); }
+
+.logo-br {
+  position: absolute;
+  bottom: 52px;
+  right: 72px;
+  font-family: 'Fraunces', serif;
+  font-variation-settings: 'opsz' 144;
+  font-size: 44px;
+  font-weight: 400;
+}
+
+.frost {
+  background: rgba(255,255,255,0.85);
+  border-radius: 24px;
+  padding: 32px 40px;
+  backdrop-filter: blur(12px);
+}
+
+.frost-dark {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 28px 36px;
+  backdrop-filter: blur(12px);
+}

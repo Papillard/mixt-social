@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixt — Floating Ingredients Animation Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../brand/brand.css">
+<link rel="stylesheet" href="../../brand/animations.css">
+<style>
+  body {
+    background: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  .demo-frame {
+    width: 420px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.6);
+    position: relative;
+  }
+
+  .post {
+    width: 1080px;
+    height: 1350px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform-origin: top left;
+    transform: scale(calc(420 / 1080));
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 80px;
+  }
+
+  .post-title {
+    font-size: 72px;
+    font-weight: 800;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .post-subtitle {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 40px;
+    color: rgba(255,255,255,0.45);
+    text-align: center;
+    margin-bottom: 80px;
+  }
+
+  .ingredients-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    width: 100%;
+    max-width: 800px;
+  }
+
+  .ingredient {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .ingredient img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 24px;
+    border: 2px solid rgba(255,255,255,0.08);
+  }
+
+  .ingredient-name {
+    font-size: 30px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.8);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    text-align: center;
+  }
+
+  .logo {
+    position: absolute;
+    bottom: 52px;
+    right: 72px;
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 144;
+    font-size: 44px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.15);
+  }
+
+  .kb-hint {
+    margin-top: 24px;
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-frame">
+  <div class="post">
+    <div class="post-title">Nos actifs</div>
+    <div class="post-subtitle">La science derrière votre formule</div>
+
+    <div class="ingredients-grid">
+      <div class="ingredient anim-float" style="--i:0">
+        <img src="../../images/ingredients/adapalene.jpg" alt="Adapalène">
+        <span class="ingredient-name">Adapalène</span>
+      </div>
+      <div class="ingredient anim-float" style="--i:1">
+        <img src="../../images/ingredients/tretinoine.jpg" alt="Trétinoïne">
+        <span class="ingredient-name">Trétinoïne</span>
+      </div>
+      <div class="ingredient anim-float anim-float--slow" style="--i:2">
+        <img src="../../images/ingredients/hydroquinone.jpg" alt="Hydroquinone">
+        <span class="ingredient-name">Hydroquinone</span>
+      </div>
+      <div class="ingredient anim-float" style="--i:3">
+        <img src="../../images/ingredients/ivermectine.jpg" alt="Ivermectine">
+        <span class="ingredient-name">Ivermectine</span>
+      </div>
+    </div>
+
+    <div class="logo">mixt</div>
+  </div>
+</div>
+
+<div class="kb-hint">
+  Animation auto — screen-record 6-8s pour export MP4
+</div>
+
+</body>
+</html>
