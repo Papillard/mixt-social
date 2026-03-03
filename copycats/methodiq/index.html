@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixt — Quiz Hyperpigmentation Carousel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../brand/brand.css">
+<link rel="stylesheet" href="../../brand/animations.css">
+<link rel="stylesheet" href="../../carousels/carousel.css">
+<style>
+  body {
+    background: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  /* =============================================
+     SLIDE 1 — Cover intro
+     ============================================= */
+  .s-cover {
+    background: var(--base);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0 80px;
+    position: relative;
+  }
+  .cover-badge {
+    background: var(--cream);
+    color: var(--warm);
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    padding: 12px 32px;
+    border-radius: 100px;
+    margin-bottom: 44px;
+  }
+  .cover-title {
+    font-size: 88px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.0;
+    letter-spacing: -0.04em;
+    margin-bottom: 32px;
+  }
+  .cover-sub {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-size: 36px;
+    color: var(--text-2);
+  }
+  .cover-footer {
+    position: absolute;
+    bottom: 60px;
+    left: 80px;
+    right: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .cover-logo {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 144;
+    font-size: 36px;
+    font-weight: 500;
+    color: var(--text-3);
+  }
+  .cover-arrow {
+    font-size: 42px;
+    color: var(--text-3);
+  }
+
+  /* =============================================
+     QUIZ SLIDES — Shared
+     ============================================= */
+  .quiz-slide {
+    background: var(--base);
+    position: relative;
+  }
+
+  /* Phone wireframe — thin, tall, centered */
+  .phone {
+    position: absolute;
+    width: 520px;
+    height: 1100px;
+    left: 50%;
+    top: 100px;
+    transform: translateX(-50%);
+    border: 1.5px solid rgba(154,138,128,0.3);
+    border-radius: 44px;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .ph-notch {
+    width: 110px;
+    height: 26px;
+    background: rgba(154,138,128,0.25);
+    border-radius: 0 0 14px 14px;
+    flex-shrink: 0;
+  }
+  .ph-screen {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 260px 40px 40px;
+    gap: 16px;
+    overflow: visible;
+  }
+  .ph-homebar {
+    width: 100px;
+    height: 4px;
+    background: rgba(154,138,128,0.25);
+    border-radius: 100px;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+  }
+
+  /* Title overlapping top-left of phone */
+  .q-title {
+    position: absolute;
+    left: 56px;
+    top: 180px;
+    z-index: 5;
+    font-size: 72px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    max-width: 580px;
+  }
+
+  /* Arrow — bottom-right of slide */
+  .slide-arrow {
+    position: absolute;
+    bottom: 48px;
+    right: 60px;
+    font-size: 42px;
+    color: var(--text-3);
+    z-index: 5;
+  }
+
+  /* =============================================
+     Option cards — stacked right, big text
+     ============================================= */
+  .opt {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    border: 1.5px solid rgba(0,0,0,0.06);
+    border-radius: 16px;
+    padding: 24px 28px;
+    background: #fff;
+    align-self: flex-end;
+    max-width: 92%;
+  }
+  .opt-marker {
+    font-size: 24px;
+    color: var(--text-3);
+    line-height: 1.4;
+    flex-shrink: 0;
+  }
+  .opt-label {
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.25;
+  }
+  .opt-sub {
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--text-2);
+    margin-top: 4px;
+    line-height: 1.25;
+  }
+  .opt.active {
+    background: var(--cream);
+    border-color: var(--blush);
+    align-self: flex-end;
+  }
+  .opt.active .opt-marker {
+    color: var(--warm);
+  }
+
+  /* =============================================
+     Tags (slide 3) — stacked right, big text
+     ============================================= */
+  .tag {
+    display: inline-flex;
+    border: 1.5px solid rgba(0,0,0,0.06);
+    border-radius: 100px;
+    padding: 18px 36px;
+    background: #fff;
+    font-size: 32px;
+    font-weight: 400;
+    color: var(--text);
+    align-self: flex-end;
+  }
+  .tag.active {
+    background: var(--cream);
+    border-color: var(--blush);
+    font-size: 36px;
+    font-weight: 700;
+    align-self: flex-end;
+  }
+
+  /* Subtle pulse on highlighted elements */
+  .opt.active,
+  .tag.active {
+    animation: optPulse 2.5s ease-in-out infinite;
+  }
+  @keyframes optPulse {
+    0%, 100% { box-shadow: 0 0 0 0 transparent; }
+    50% { box-shadow: 0 2px 20px rgba(212,160,138,0.25); }
+  }
+
+  /* =============================================
+     SLIDE 6 — Scan
+     ============================================= */
+  .s-scan .phone {
+    overflow: hidden;
+    background: #000;
+  }
+  .s-scan .ph-screen {
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+    justify-content: flex-start;
+  }
+  .scan-img {
+    position: absolute;
+    inset: 0;
+    background: url('../../images/conditions/hyperpigmentation.jpg') center/cover;
+  }
+  .scan-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+  }
+  .scan-zone {
+    position: absolute;
+    border: 2.5px solid rgba(212,160,138,0.8);
+    border-radius: 50%;
+    background: rgba(212,160,138,0.15);
+  }
+  .scan-label {
+    position: absolute;
+    background: rgba(0,0,0,0.65);
+    border: 1px solid rgba(212,160,138,0.5);
+    border-radius: 12px;
+    padding: 14px 24px;
+    font-size: 36px;
+    font-weight: 700;
+    color: #fff;
+    z-index: 3;
+    white-space: nowrap;
+  }
+  .scan-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--blush), transparent);
+    z-index: 3;
+    animation: scanDown 3s ease-in-out infinite;
+  }
+  @keyframes scanDown {
+    0% { top: 0; opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+  }
+  .scan-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 28px 32px;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    z-index: 4;
+  }
+  .scan-bar-label {
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .scan-bar-progress {
+    flex: 1;
+    height: 5px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .scan-bar-fill {
+    height: 100%;
+    background: var(--blush);
+    border-radius: 4px;
+    animation: scanFill 3s ease-in-out infinite;
+  }
+  @keyframes scanFill {
+    0% { width: 0%; }
+    100% { width: 100%; }
+  }
+
+  /* =============================================
+     SLIDE 7 — Analysis dashboard
+     ============================================= */
+  .s-analysis .ph-screen {
+    padding: 260px 36px 20px;
+    gap: 0;
+    overflow: hidden;
+  }
+  .an-header {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--warm);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 20px;
+  }
+  .an-section {
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .an-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+  .an-label {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-3);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 8px;
+  }
+  .an-value {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .an-bar {
+    height: 8px;
+    background: rgba(0,0,0,0.04);
+    border-radius: 8px;
+    margin-top: 10px;
+    overflow: hidden;
+  }
+  .an-bar-fill {
+    height: 100%;
+    border-radius: 8px;
+    background: linear-gradient(90deg, var(--cream), var(--blush));
+  }
+  .an-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+  }
+  .an-tag {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--text);
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 6px 16px;
+  }
+  .an-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+  }
+  .an-row-label {
+    font-size: 22px;
+    color: var(--text-2);
+  }
+  .an-row-value {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  /* =============================================
+     SLIDE 8 — CTA final
+     ============================================= */
+  .s-cta {
+    background: var(--cream);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  .cta-line {
+    height: 4px;
+    background: var(--text);
+  }
+  .cta-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 80px 72px;
+  }
+  .cta-title {
+    font-size: 96px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.0;
+    letter-spacing: -0.04em;
+  }
+  .cta-footer {
+    padding: 0 72px 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .cta-meta {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-2);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    line-height: 1.6;
+  }
+  .cta-logo {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: 'opsz' 144;
+    font-size: 56px;
+    font-weight: 500;
+    color: var(--deep);
+  }
+</style>
+</head>
+<body>
+
+<div class="ig-phone">
+  <div class="ig-header">
+    <div class="ig-avatar">m</div>
+    <span class="ig-username">mixt.care</span>
+    <span class="ig-dots">•••</span>
+  </div>
+
+  <div class="ig-carousel" id="carousel">
+    <div class="ig-counter"><span id="counter-current">1</span>/8</div>
+    <button class="ig-nav ig-nav--prev" id="prev" disabled>‹</button>
+    <button class="ig-nav ig-nav--next" id="next">›</button>
+
+    <div class="ig-track" id="track">
+
+      <!-- SLIDE 1 — Cover -->
+      <div class="ig-slide">
+        <div class="post s-cover">
+          <div class="cover-badge anim-fade-up"><span style="--i:0">Diagnostic</span></div>
+          <div class="cover-title anim-fade-up"><span style="--i:1">Analysez votre hyperpigmentation</span></div>
+          <div class="cover-sub anim-fade-up"><span style="--i:2">5 questions · 1 scan · vos résultats</span></div>
+          <div class="cover-footer">
+            <div class="cover-logo">mixt</div>
+            <div class="cover-arrow">→</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 — Q1: Décrivez votre peau -->
+      <div class="ig-slide">
+        <div class="post quiz-slide">
+          <div class="q-title anim-fade-up"><span style="--i:0">Décrivez votre peau en ce moment</span></div>
+          <div class="phone">
+            <div class="ph-notch"></div>
+            <div class="ph-screen anim-fade-up">
+              <div class="opt" style="--i:1">
+                <span class="opt-marker">—</span>
+                <div><div class="opt-label">Des premières taches</div><div class="opt-sub">Apparition récente, peu visibles</div></div>
+              </div>
+              <div class="opt" style="--i:2">
+                <span class="opt-marker">✦</span>
+                <div><div class="opt-label">Hyperpigmentation installée</div><div class="opt-sub">Présente depuis plusieurs mois</div></div>
+              </div>
+              <div class="opt active" style="--i:3">
+                <span class="opt-marker">✦</span>
+                <div><div class="opt-label">Taches persistantes</div><div class="opt-sub">Résistantes aux traitements classiques</div></div>
+              </div>
+              <div class="opt" style="--i:4">
+                <span class="opt-marker">—</span>
+                <div><div class="opt-label">Pas encore de taches</div><div class="opt-sub">Prévention et suivi</div></div>
+              </div>
+            </div>
+            <div class="ph-homebar"></div>
+          </div>
+          <div class="slide-arrow">→</div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3 — Q2: Type d'hyperpigmentation -->
+      <div class="ig-slide">
+        <div class="post quiz-slide">
+          <div class="q-title anim-fade-up"><span style="--i:0">Quel type d'hyperpigmentation&nbsp;?</span></div>
+          <div class="phone">
+            <div class="ph-notch"></div>
+            <div class="ph-screen anim-fade-up">
+              <div class="tag" style="--i:1">Taches solaires</div>
+              <div class="tag active" style="--i:2">Mélasma</div>
+              <div class="tag active" style="--i:3">Post-acné</div>
+              <div class="tag" style="--i:4">Rougeurs résiduelles</div>
+              <div class="tag" style="--i:5">Teint irrégulier</div>
+            </div>
+            <div class="ph-homebar"></div>
+          </div>
+          <div class="slide-arrow">→</div>
+        </div>
+      </div>
+
+      <!-- SLIDE 4 — Q3: Préférences d'actifs -->
+      <div class="ig-slide">
+        <div class="post quiz-slide">
+          <div class="q-title anim-fade-up"><span style="--i:0">Des préférences d'actifs&nbsp;?</span></div>
+          <div class="phone">
+            <div class="ph-notch"></div>
+            <div class="ph-screen anim-fade-up">
+              <div class="opt" style="--i:1">
+                <span class="opt-marker">—</span>
+                <div><div class="opt-label">Hydroquinone</div></div>
+              </div>
+              <div class="opt" style="--i:2">
+                <span class="opt-marker">—</span>
+                <div><div class="opt-label">Trétinoïne</div></div>
+              </div>
+              <div class="opt" style="--i:3">
+                <span class="opt-marker">—</span>
+                <div><div class="opt-label">Vitamine C</div></div>
+              </div>
+              <div class="opt active" style="--i:4">
+                <span class="opt-marker">✦</span>
+                <div><div class="opt-label">Pas sûr·e — je fais confiance à mon dermatologue</div></div>
+              </div>
+            </div>
+            <div class="ph-homebar"></div>
+          </div>
+          <div class="slide-arrow">→</div>
+        </div>
+      </div>
+
+      <!-- SLIDE 5 — Q4: Sensibilité -->
+      <div class="ig-slide">
+        <div class="post quiz-slide">
+          <div class="q-title anim-fade-up"><span style="--i:0">Votre peau est-elle sensible&nbsp;?</span></div>
+          <div class="phone">
+            <div class="ph-notch"></div>
+            <div class="ph-screen anim-fade-up">
+              <div class="opt" style="--i:1">
+                <span class="opt-marker">—</span>
+                <div><div class="opt-label">Peu sensible</div><div class="opt-sub">Faible risque d'irritation</div></div>
+              </div>
+              <div class="opt active" style="--i:2">
+                <span class="opt-marker">✦</span>
+                <div><div class="opt-label">Modérément sensible</div><div class="opt-sub">Peut réagir à certains actifs</div></div>
+              </div>
+              <div class="opt" style="--i:3">
+                <span class="opt-marker">—</span>
+                <div><div class="opt-label">Très sensible</div><div class="opt-sub">Risque élevé de réaction</div></div>
+              </div>
+            </div>
+            <div class="ph-homebar"></div>
+          </div>
+          <div class="slide-arrow">→</div>
+        </div>
+      </div>
+
+      <!-- SLIDE 6 — Scan -->
+      <div class="ig-slide">
+        <div class="post quiz-slide s-scan">
+          <div class="q-title anim-fade-up" style="color:#fff; text-shadow:0 2px 24px rgba(0,0,0,0.6)"><span style="--i:0">Prenez une photo</span></div>
+          <div class="phone">
+            <div class="ph-notch"></div>
+            <div class="ph-screen">
+              <div class="scan-img anim-ken-burns"></div>
+              <div class="scan-overlay">
+                <div class="scan-zone" style="width:140px;height:95px;top:22%;left:14%"></div>
+                <div class="scan-zone" style="width:110px;height:75px;top:20%;right:16%"></div>
+                <div class="scan-zone" style="width:160px;height:80px;top:42%;left:24%"></div>
+                <div class="scan-label" style="top:16%;right:8%">Sévérité&nbsp;: 78&nbsp;%</div>
+                <div class="scan-label" style="top:50%;left:10%">Mélasma détecté</div>
+              </div>
+              <div class="scan-line"></div>
+              <div class="scan-bar">
+                <div class="scan-bar-label">Analyse en cours…</div>
+                <div class="scan-bar-progress"><div class="scan-bar-fill"></div></div>
+              </div>
+            </div>
+            <div class="ph-homebar"></div>
+          </div>
+          <div class="slide-arrow" style="color:rgba(255,255,255,0.5)">→</div>
+        </div>
+      </div>
+
+      <!-- SLIDE 7 — Analysis -->
+      <div class="ig-slide">
+        <div class="post quiz-slide s-analysis">
+          <div class="q-title anim-fade-up"><span style="--i:0">Votre analyse hyperpigmentation</span></div>
+          <div class="phone">
+            <div class="ph-notch"></div>
+            <div class="ph-screen anim-fade-up">
+              <div class="an-header" style="--i:0">Résultats</div>
+              <div class="an-section" style="--i:1">
+                <div class="an-label">Sévérité</div>
+                <div class="an-value">Modérée</div>
+                <div class="an-bar"><div class="an-bar-fill" style="width:55%"></div></div>
+              </div>
+              <div class="an-section" style="--i:2">
+                <div class="an-label">Type détecté</div>
+                <div class="an-tags">
+                  <div class="an-tag">Mélasma</div>
+                  <div class="an-tag">Taches solaires</div>
+                </div>
+              </div>
+              <div class="an-section" style="--i:3">
+                <div class="an-label">Zone affectée</div>
+                <div class="an-row"><span class="an-row-label">Surface du visage</span><span class="an-row-value">18 %</span></div>
+                <div class="an-row"><span class="an-row-label">Zones principales</span><span class="an-row-value">Joues, front</span></div>
+              </div>
+              <div class="an-section" style="--i:4">
+                <div class="an-label">Profil &amp; préférences</div>
+                <div class="an-row"><span class="an-row-label">Sensibilité</span><span class="an-row-value">Modérée</span></div>
+                <div class="an-row"><span class="an-row-label">Actifs</span><span class="an-row-value">Au choix du dermato</span></div>
+              </div>
+            </div>
+            <div class="ph-homebar"></div>
+          </div>
+          <div class="slide-arrow">→</div>
+        </div>
+      </div>
+
+      <!-- SLIDE 8 — CTA -->
+      <div class="ig-slide">
+        <div class="post s-cta">
+          <div class="cta-line"></div>
+          <div class="cta-content anim-fade-up">
+            <div class="cta-title" style="--i:0">Faites-vous analyser. Trouvez votre traitement.</div>
+          </div>
+          <div class="cta-footer">
+            <div class="cta-meta">Sur prescription · mixt.care</div>
+            <div class="cta-logo">mixt</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="ig-indicators" id="dots">
+    <div class="ig-dot active"></div>
+    <div class="ig-dot"></div>
+    <div class="ig-dot"></div>
+    <div class="ig-dot"></div>
+    <div class="ig-dot"></div>
+    <div class="ig-dot"></div>
+    <div class="ig-dot"></div>
+    <div class="ig-dot"></div>
+  </div>
+
+  <div class="ig-actions">
+    <span class="ig-action">♡</span>
+    <span class="ig-action">💬</span>
+    <span class="ig-action">↗</span>
+    <span class="ig-action ig-action--save">☆</span>
+  </div>
+
+  <div class="ig-caption">
+    <strong>mixt.care</strong> Votre peau analysée. Votre traitement personnalisé. Sur prescription, guidé par votre dermatologue.<br>#hyperpigmentation #melasma #dermatologie #mixt
+  </div>
+</div>
+
+<div class="kb-hint">
+  <kbd>←</kbd> <kbd>→</kbd> pour naviguer &nbsp;·&nbsp; cliquer les flèches ou swiper
+</div>
+
+<script src="../../brand/animations.js"></script>
+<script src="../../carousels/carousel.js"></script>
+
+</body>
+</html>
