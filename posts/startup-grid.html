@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixt — Grille de démarrage Instagram (6 posts)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../brand/brand.css">
+<style>
+  body { background: #fff; padding: 40px; font-family: 'Geist', sans-serif; }
+  .label { font-size: 12px; font-weight: 700; color: #444; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; max-width: 1100px; margin: 0 auto 120px; }
+  .singles { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 80px; }
+  .post { width: 1080px; height: 1350px; position: relative; overflow: hidden; }
+  .grid .post { width: 100%; height: auto; aspect-ratio: 4/5; }
+
+  /* Caption block under each individual post */
+  .caption {
+    max-width: 1080px; margin-top: 16px; padding: 20px 24px;
+    background: #f8f8f8; border-radius: 12px; font-size: 14px;
+    color: #333; line-height: 1.6;
+  }
+  .caption strong { color: #000; }
+  .caption .hashtags { color: #1a6fbf; margin-top: 8px; display: block; }
+
+  /* ================================================================ */
+  /* P1 — AVANT/APRÈS LAETITIA                                        */
+  /* ================================================================ */
+  .p1 { background: #000; }
+  .p1-photos { position: absolute; inset: 0; display: flex; }
+  .p1-half { flex: 1; background-size: cover; background-position: center 15%; }
+  .p1-half--l { background-image: url('../images/before-after/laetitia-before.png'); }
+  .p1-half--r { background-image: url('../images/before-after/laetitia-after.png'); }
+  .p1-divider { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 6px; height: 100%; background: #fff; z-index: 3; }
+  .p1-badge { position: absolute; top: 64px; z-index: 5; background: #fff; color: var(--deep); font-size: 32px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; padding: 16px 40px; border-radius: 8px; }
+  .p1-badge--l { left: 64px; }
+  .p1-badge--r { right: 64px; }
+  .p1-grad { position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: linear-gradient(transparent, rgba(0,0,0,0.9)); z-index: 2; }
+  .p1-bottom { position: absolute; bottom: 80px; left: 64px; right: 64px; z-index: 5; display: flex; justify-content: space-between; align-items: flex-end; }
+  .p1-name { font-size: 76px; font-weight: 800; color: #fff; line-height: 1; }
+  .p1-detail { font-size: 40px; font-weight: 500; color: #fff; margin-top: 8px; }
+  .p1-logo { font-family: 'Fraunces', serif; font-size: 48px; font-weight: 500; font-variation-settings: 'opsz' 144; color: #fff; }
+
+  /* ================================================================ */
+  /* P2 — STAT (gros chiffre)                                          */
+  /* ================================================================ */
+  .p2 { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; flex-direction: column; justify-content: center; padding: 120px 100px; }
+  .p2-num { font-size: 380px; font-weight: 800; color: #fff; line-height: 0.85; letter-spacing: -0.04em; }
+  .p2-sub { font-size: 52px; font-weight: 500; color: #fff; margin-top: 48px; line-height: 1.3; }
+  .p2-logo { position: absolute; bottom: 64px; right: 80px; font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: var(--blush); }
+
+  /* ================================================================ */
+  /* V4A — DASHBOARD SUIVI                                             */
+  /* ================================================================ */
+  .phone {
+    width: 360px; height: 740px; flex-shrink: 0;
+    border-radius: 52px; background: #1a1a1a; padding: 8px;
+    position: relative; box-shadow: 0 32px 80px rgba(0,0,0,0.3);
+  }
+  .phone-screen { width: 100%; height: 100%; border-radius: 44px; overflow: hidden; background: var(--base); position: relative; }
+  .phone-island { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 100px; height: 28px; background: #1a1a1a; border-radius: 20px; z-index: 5; }
+  .dash { padding: 52px 20px 20px; height: 100%; display: flex; flex-direction: column; gap: 14px; }
+  .dash-header { display: flex; justify-content: space-between; align-items: center; }
+  .dash-logo { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 500; font-variation-settings: 'opsz' 144; color: var(--deep); }
+  .dash-tab { font-size: 13px; font-weight: 600; color: var(--warm); background: var(--cream); padding: 5px 14px; border-radius: 100px; }
+  .dash-photos { display: flex; gap: 10px; }
+  .dash-photo { flex: 1; aspect-ratio: 1; border-radius: 14px; overflow: hidden; position: relative; background-size: cover; background-position: center 15%; }
+  .dash-photo--before { background-image: url('../images/before-after/laetitia-before.png'); }
+  .dash-photo--after { background-image: url('../images/before-after/laetitia-after.png'); }
+  .dash-photo-ov { position: absolute; bottom: 0; left: 0; right: 0; padding: 10px; background: linear-gradient(transparent, rgba(0,0,0,0.7)); border-radius: 0 0 14px 14px; }
+  .dash-photo-label { font-size: 11px; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 0.05em; }
+  .dash-photo-date { font-size: 10px; color: rgba(255,255,255,0.8); margin-top: 1px; }
+  .dash-status { display: flex; align-items: center; gap: 10px; }
+  .dash-badge { background: #1B7A3D; color: #fff; font-size: 10px; font-weight: 700; padding: 5px 14px; border-radius: 100px; letter-spacing: 0.06em; }
+  .dash-name { font-size: 12px; color: var(--deep); font-weight: 500; }
+  .dash-metrics { display: flex; gap: 8px; }
+  .dash-metric { flex: 1; background: var(--cream); border-radius: 12px; padding: 12px; }
+  .dash-metric-label { font-size: 9px; color: var(--warm); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+  .dash-metric-val { font-size: 18px; font-weight: 800; color: var(--deep); margin-top: 4px; }
+  .dash-metric-arrow { font-size: 10px; color: #1B7A3D; font-weight: 700; margin-top: 2px; }
+  .dash-progress { background: var(--cream); border-radius: 12px; padding: 12px; }
+  .dash-progress-label { font-size: 9px; color: var(--warm); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+  .dash-progress-track { height: 8px; background: rgba(0,0,0,0.06); border-radius: 4px; overflow: hidden; }
+  .dash-progress-fill { height: 100%; width: 80%; background: linear-gradient(90deg, var(--warm), var(--blush)); border-radius: 4px; }
+  .dash-goal { font-size: 12px; font-weight: 700; color: #1B7A3D; text-align: center; margin-top: auto; }
+
+  .v4a { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; align-items: center; padding: 90px 72px; gap: 56px; }
+  .v4a-left { flex: 1; }
+  .v4a-head { font-size: 76px; font-weight: 700; color: #fff; line-height: 1.08; letter-spacing: -0.02em; }
+  .v4a-head .it { font-size: 82px; color: #fff; }
+  .v4a-sub { font-size: 42px; font-weight: 500; color: var(--blush); margin-top: 24px; line-height: 1.3; }
+  .v4a-logo { font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: var(--blush); opacity: 0.4; margin-top: 40px; }
+  .v4a .phone { box-shadow: 0 32px 80px rgba(0,0,0,0.5); }
+
+  /* ================================================================ */
+  /* V4E — TÉLÉCONSULT                                                 */
+  /* ================================================================ */
+  .v4e { background: linear-gradient(160deg, #361822, #1A0B10); display: flex; align-items: center; padding: 90px 72px; gap: 56px; }
+  .v4e-left { flex: 1; }
+  .v4e-head { font-size: 72px; font-weight: 700; color: #fff; line-height: 1.1; letter-spacing: -0.02em; }
+  .v4e-head .it { font-size: 78px; color: #fff; }
+  .v4e-logo { font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: var(--blush); opacity: 0.4; margin-top: 40px; }
+  .v4e .phone { box-shadow: 0 32px 80px rgba(0,0,0,0.5); }
+  .v4e .phone-screen-img { position: absolute; inset: 0; border-radius: 44px; overflow: hidden; background: url('../images/brand/besthabee-consult-initial.jpeg') center/cover; }
+
+  /* ================================================================ */
+  /* P8 — CTA DIAGNOSTIC                                               */
+  /* ================================================================ */
+  .p8 { background: linear-gradient(160deg, var(--violet), var(--violet-dark)); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 100px 80px; }
+  .p8-head { font-size: 80px; font-weight: 700; color: #fff; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 64px; }
+  .p8-head .it { font-size: 86px; color: #fff; }
+  .p8-cta { background: #fff; color: var(--deep); font-size: 40px; font-weight: 800; padding: 32px 72px; border-radius: 100px; }
+  .p8-logo { position: absolute; bottom: 64px; left: 50%; transform: translateX(-50%); font-family: 'Fraunces', serif; font-size: 44px; font-weight: 500; font-variation-settings: 'opsz' 144; color: rgba(255,255,255,0.25); }
+</style>
+</head>
+<body>
+
+<!-- ==================== GRILLE 3×2 ==================== -->
+<div class="label" style="max-width:1100px;margin:0 auto 12px;">Grille de démarrage Instagram (3×2) — lecture ← → ↓</div>
+<div class="grid">
+
+  <!-- Row 1 -->
+
+  <!-- G1 — Avant/après Laetitia -->
+  <div class="post p1">
+    <div class="p1-photos"><div class="p1-half p1-half--l"></div><div class="p1-divider" style="width:2px;"></div><div class="p1-half p1-half--r"></div></div>
+    <div class="p1-grad"></div>
+    <div class="p1-badge p1-badge--l" style="font-size:11px;padding:5px 13px;top:20px;left:20px;border-radius:3px;">Avant</div>
+    <div class="p1-badge p1-badge--r" style="font-size:11px;padding:5px 13px;top:20px;right:20px;border-radius:3px;">Après</div>
+    <div class="p1-bottom" style="bottom:20px;left:20px;right:20px;"><div><div class="p1-name" style="font-size:25px;">Laetitia</div><div class="p1-detail" style="font-size:13px;">Hyperpigmentation · 4 mois</div></div><div class="p1-logo" style="font-size:16px;">mixt</div></div>
+  </div>
+
+  <!-- G2 — 76% -->
+  <div class="post p2" style="padding:33px;background:var(--cream);">
+    <div class="p2-num" style="font-size:127px;color:var(--deep);">76%</div>
+    <div class="p2-sub" style="font-size:17px;margin-top:16px;color:var(--deep);">de réduction des lésions quand le traitement est suivi et ajusté dans la durée.</div>
+    <div class="p2-logo" style="bottom:20px;right:27px;font-size:15px;color:var(--deep);opacity:0.2;">mixt</div>
+  </div>
+
+  <!-- G3 — Dashboard suivi -->
+  <div class="post v4a" style="padding:24px;gap:16px;">
+    <div style="flex:1;"><div class="v4a-head" style="font-size:26px;">Votre peau change.<br><span class="it" style="font-size:28px;">On le voit.</span></div><div class="v4a-sub" style="font-size:15px;margin-top:8px;">Suivi photo, métriques,<br>ajustement selon vos résultats.</div><div class="v4a-logo" style="font-size:15px;margin-top:12px;">mixt</div></div>
+    <div class="phone" style="width:120px;height:247px;border-radius:17px;padding:3px;box-shadow:0 8px 24px rgba(0,0,0,0.4);">
+      <div class="phone-screen" style="border-radius:14px;">
+        <div class="phone-island" style="width:34px;height:9px;top:4px;border-radius:7px;"></div>
+        <div class="dash" style="padding:16px 6px 6px;gap:4px;">
+          <div class="dash-header"><span class="dash-logo" style="font-size:7px;">mixt</span><span class="dash-tab" style="font-size:5px;padding:2px 5px;">Suivi</span></div>
+          <div class="dash-photos" style="gap:3px;">
+            <div class="dash-photo dash-photo--before" style="border-radius:4px;"><div class="dash-photo-ov" style="padding:3px;"><div class="dash-photo-label" style="font-size:4px;">Avant</div><div class="dash-photo-date" style="font-size:3px;">16 juin</div></div></div>
+            <div class="dash-photo dash-photo--after" style="border-radius:4px;"><div class="dash-photo-ov" style="padding:3px;"><div class="dash-photo-label" style="font-size:4px;">Actuel</div><div class="dash-photo-date" style="font-size:3px;">14 oct</div></div></div>
+          </div>
+          <div class="dash-status" style="gap:3px;"><span class="dash-badge" style="font-size:4px;padding:2px 5px;">ON TRACK</span><span class="dash-name" style="font-size:4px;">Laetitia, 41 ans</span></div>
+          <div class="dash-metrics" style="gap:3px;">
+            <div class="dash-metric" style="padding:4px;border-radius:4px;"><div class="dash-metric-label" style="font-size:4px;">Sévérité</div><div class="dash-metric-val" style="font-size:6px;">Modérée</div><div class="dash-metric-arrow" style="font-size:4px;">↓ amélioré</div></div>
+            <div class="dash-metric" style="padding:4px;border-radius:4px;"><div class="dash-metric-label" style="font-size:4px;">Zone touchée</div><div class="dash-metric-val" style="font-size:6px;">12%</div><div class="dash-metric-arrow" style="font-size:4px;">↓ de 32%</div></div>
+          </div>
+          <div class="dash-progress" style="padding:4px;border-radius:4px;"><div class="dash-progress-label" style="font-size:4px;margin-bottom:2px;">Objectif réduction 40%</div><div class="dash-progress-track" style="height:3px;"><div class="dash-progress-fill"></div></div></div>
+          <div class="dash-goal" style="font-size:4px;">✓ Objectif atteint</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Row 2 -->
+
+  <!-- G4 — Médecin. Pharmacien. Suivi. C'est Mixt. -->
+  <div class="post v4e" style="padding:24px;gap:16px;">
+    <div style="flex:1;">
+      <div class="v4e-head" style="font-size:28px;"><strong>Médecin.</strong><br><strong>Pharmacien.</strong><br><strong>Suivi.</strong></div>
+      <div class="it" style="font-size:30px;color:rgba(255,255,255,0.85);margin-top:10px;">C'est Mixt.</div>
+      <div class="v4e-logo" style="font-size:15px;margin-top:14px;">mixt</div>
+    </div>
+    <div class="phone" style="width:120px;height:247px;border-radius:17px;padding:3px;box-shadow:0 8px 24px rgba(0,0,0,0.4);"><div class="phone-screen" style="border-radius:14px;"><div class="phone-island" style="width:34px;height:9px;top:4px;border-radius:7px;"></div><div class="phone-screen-img"></div></div></div>
+  </div>
+
+  <!-- G5 — Lab magistrale -->
+  <div class="post" style="background:#000;">
+    <div style="position:absolute;inset:0;background:url('../images/brand/lab-3.jpg') center/cover;"></div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:50%;background:linear-gradient(transparent,rgba(245,230,218,0.97));"></div>
+    <div style="position:absolute;bottom:24px;left:24px;right:24px;z-index:2;">
+      <div style="font-size:25px;font-weight:700;color:var(--deep);line-height:1.1;">Votre traitement n'existe pas en rayon.</div>
+      <div class="it" style="font-size:25px;color:var(--deep);line-height:1.1;margin-top:4px;">Il est fabriqué pour vous, sur ordonnance.</div>
+    </div>
+    <div style="position:absolute;bottom:24px;right:24px;font-family:'Fraunces',serif;font-size:15px;font-weight:500;font-variation-settings:'opsz' 144;color:var(--deep);opacity:0.3;z-index:2;">mixt</div>
+  </div>
+
+  <!-- G6 — CTA diagnostic -->
+  <div class="post p8" style="padding:27px;">
+    <div class="p8-head" style="font-size:27px;margin-bottom:16px;">Faites votre<br><span class="it" style="font-size:47px;">bilan peau.</span></div>
+    <div class="p8-cta" style="font-size:13px;padding:10px 24px;">Commencer →</div>
+  </div>
+
+</div>
+
+<!-- ==================== VERSIONS INDIVIDUELLES 1080×1350 + CAPTIONS ==================== -->
+<div class="singles">
+
+  <!-- Post 1 — Avant/Après Laetitia -->
+  <div>
+    <div class="label">Post 1 — Avant/Après Laetitia</div>
+    <div class="post p1" id="post-1">
+      <div class="p1-photos"><div class="p1-half p1-half--l"></div><div class="p1-divider"></div><div class="p1-half p1-half--r"></div></div>
+      <div class="p1-grad"></div>
+      <div class="p1-badge p1-badge--l">Avant</div>
+      <div class="p1-badge p1-badge--r">Après</div>
+      <div class="p1-bottom">
+        <div><div class="p1-name">Laetitia</div><div class="p1-detail">Hyperpigmentation · 4 mois</div></div>
+        <div class="p1-logo">mixt</div>
+      </div>
+    </div>
+    <div class="caption">
+      <strong>mixt.care</strong> Laetitia, 41 ans. Hyperpigmentation. 4 mois de traitement.
+      <br><br>
+      Pas de filtre. Pas de complément alimentaire. Une formule prescrite par un dermatologue, fabriquée en pharmacie pour sa peau — et un suivi qui a duré jusqu'aux résultats.
+      <br><br>
+      C'est ça, la dermatologie qui fonctionne.
+      <span class="hashtags">#hyperpigmentation #tachesbrunes #dermatologie #traitementsurmesure #avantaprès #mixt</span>
+    </div>
+  </div>
+
+  <!-- Post 2 — 76% -->
+  <div>
+    <div class="label">Post 2 — Stat "76%"</div>
+    <div class="post p2" id="post-2" style="background:var(--cream);">
+      <div class="p2-num" style="color:var(--deep);">76%</div>
+      <div class="p2-sub" style="color:var(--deep);">de réduction des lésions quand le<br>traitement est suivi et ajusté<br>dans la durée.</div>
+      <div class="p2-logo" style="color:var(--deep);opacity:0.2;">mixt</div>
+    </div>
+    <div class="caption">
+      <strong>mixt.care</strong> 76% de réduction des lésions.
+      <br><br>
+      Pas en achetant la bonne crème. En ayant un traitement adapté à sa peau — et ajusté quand c'est nécessaire.
+      <br><br>
+      La plupart des gens abandonnent avant d'arriver là. Pas parce que ça ne marche pas. Parce que personne ne les a accompagnés.
+      <span class="hashtags">#dermatologie #peausaine #rosacée #acné #hyperpigmentation #mixt</span>
+    </div>
+  </div>
+
+  <!-- Post 3 — Dashboard suivi -->
+  <div>
+    <div class="label">Post 3 — Dashboard suivi</div>
+    <div class="post v4a" id="post-3">
+      <div class="v4a-left">
+        <div class="v4a-head">Votre peau<br>change.<br><span class="it">On le voit.</span></div>
+        <div class="v4a-sub">Suivi photo, métriques,<br>ajustement selon vos résultats.</div>
+        <div class="v4a-logo">mixt</div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="phone-island"></div>
+          <div class="dash">
+            <div class="dash-header"><span class="dash-logo">mixt</span><span class="dash-tab">Suivi</span></div>
+            <div class="dash-photos">
+              <div class="dash-photo dash-photo--before"><div class="dash-photo-ov"><div class="dash-photo-label">Avant</div><div class="dash-photo-date">16 juin</div></div></div>
+              <div class="dash-photo dash-photo--after"><div class="dash-photo-ov"><div class="dash-photo-label">Actuel</div><div class="dash-photo-date">14 oct</div></div></div>
+            </div>
+            <div class="dash-status"><span class="dash-badge">ON TRACK</span><span class="dash-name">Laetitia, 41 ans</span></div>
+            <div class="dash-metrics">
+              <div class="dash-metric"><div class="dash-metric-label">Sévérité</div><div class="dash-metric-val">Modérée</div><div class="dash-metric-arrow">↓ amélioré</div></div>
+              <div class="dash-metric"><div class="dash-metric-label">Zone touchée</div><div class="dash-metric-val">12%</div><div class="dash-metric-arrow">↓ de 32%</div></div>
+            </div>
+            <div class="dash-progress"><div class="dash-progress-label">Objectif réduction 40%</div><div class="dash-progress-track"><div class="dash-progress-fill"></div></div></div>
+            <div class="dash-goal">✓ Objectif atteint</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="caption">
+      <strong>mixt.care</strong> "Soyez patient·e." C'est souvent tout ce qu'on vous dit après une ordonnance.
+      <br><br>
+      Chez mixt, chaque étape est visible : photos comparatives, évolution des métriques, ajustement du traitement selon vos résultats réels.
+      <br><br>
+      Vous savez si ça marche. Et on agit si ça ne suffit pas.
+      <span class="hashtags">#suividermato #dermatologie #skincare #traitementpersonnalisé #mixt</span>
+    </div>
+  </div>
+
+  <!-- Post 4 — Médecin. Pharmacien. Suivi. -->
+  <div>
+    <div class="label">Post 4 — Médecin. Pharmacien. Suivi.</div>
+    <div class="post v4e" id="post-4">
+      <div class="v4e-left">
+        <div class="v4e-head" style="font-size:88px;"><strong>Médecin.</strong><br><strong>Pharmacien.</strong><br><strong>Suivi.</strong></div>
+        <div class="it" style="font-size:72px;color:rgba(255,255,255,0.85);margin-top:32px;">C'est Mixt.</div>
+        <div class="v4e-logo">mixt</div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen"><div class="phone-island"></div><div class="phone-screen-img"></div></div>
+      </div>
+    </div>
+    <div class="caption">
+      <strong>mixt.care</strong> Un diagnostic médical. Une formule fabriquée pour vous. Un suivi qui dure.
+      <br><br>
+      Pas trois choses séparées. Un seul programme, coordonné de bout en bout.
+      <br><br>
+      C'est mixt.
+      <span class="hashtags">#dermatologie #téléconsultation #pharmaciefrançaise #préparationmagistrale #mixt</span>
+    </div>
+  </div>
+
+  <!-- Post 5 — Lab magistrale -->
+  <div>
+    <div class="label">Post 5 — Lab magistrale</div>
+    <div class="post" id="post-5" style="background:#000;">
+      <div style="position:absolute;inset:0;background:url('../images/brand/lab-3.jpg') center/cover;"></div>
+      <div style="position:absolute;bottom:0;left:0;right:0;height:50%;background:linear-gradient(transparent,rgba(245,230,218,0.97));"></div>
+      <div style="position:absolute;bottom:90px;left:72px;right:72px;z-index:2;">
+        <div style="font-size:76px;font-weight:700;color:var(--deep);line-height:1.08;letter-spacing:-0.02em;">Votre traitement n'existe pas en rayon.</div>
+        <div class="it" style="font-size:76px;color:var(--deep);line-height:1.08;letter-spacing:-0.02em;margin-top:28px;">Il est fabriqué pour vous, sur ordonnance.</div>
+      </div>
+      <div style="position:absolute;bottom:90px;right:80px;font-family:'Fraunces',serif;font-size:44px;font-weight:500;font-variation-settings:'opsz' 144;color:var(--deep);opacity:0.3;z-index:2;">mixt</div>
+    </div>
+    <div class="caption">
+      <strong>mixt.care</strong> Votre traitement n'existe pas en rayon.
+      <br><br>
+      Il est fabriqué à la pharmacie selon une formule prescrite pour vous — votre condition, votre phototype, votre historique. C'est ce qu'on appelle une préparation magistrale.
+      <br><br>
+      Rare. Précis. Efficace.
+      <span class="hashtags">#préparationmagistrale #pharmacie #dermatologie #surmesure #mixt</span>
+    </div>
+  </div>
+
+  <!-- Post 6 — CTA diagnostic -->
+  <div>
+    <div class="label">Post 6 — CTA diagnostic</div>
+    <div class="post p8" id="post-6">
+      <div class="p8-head" style="font-size:100px;">Faites votre<br><span class="it" style="font-size:160px;display:inline-block;margin-top:16px;">bilan peau.</span></div>
+      <div class="p8-cta">Commencer →</div>
+      <div class="p8-logo">mixt</div>
+    </div>
+    <div class="caption">
+      <strong>mixt.care</strong> Vous avez des rougeurs chroniques, des taches, ou une acné qui revient ? Avant de chercher la bonne crème, commencez par comprendre ce que vous avez vraiment.
+      <br><br>
+      Notre bilan peau en ligne prend 2 minutes. C'est gratuit. Et ça change l'approche.
+      <br><br>
+      🔗 Lien en bio.
+      <span class="hashtags">#bilanpeau #rosacée #acné #hyperpigmentation #dermatologie #mixt</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
